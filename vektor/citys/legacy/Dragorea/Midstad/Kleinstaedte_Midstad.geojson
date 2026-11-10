@@ -1,0 +1,413 @@
+{
+  "type": "FeatureCollection",
+  "source": "Local Splitterglobus settlement KML snapshot",
+  "license_reference": "http://www.splitterglobus.de/lizenz/",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Midstad/Kleinstaedte_Midstad.kml#1",
+      "properties": {
+        "Name": "Halsing",
+        "wiki_title": "Halsing",
+        "display_name": "Halsing",
+        "category": "kleinstaedte",
+        "region": "Midstad",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Kleinstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Kleinstadt-h",
+        "icon": "vektor/citys/icons/ESK.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Midstad/Kleinstaedte_Midstad.kml",
+        "source_record": 1,
+        "source_coordinates": "-19.828699,  34.828701"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -19.828699,
+          34.828701
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Midstad/Kleinstaedte_Midstad.kml#2",
+      "properties": {
+        "Name": "Fiskhaven",
+        "wiki_title": "Fiskhaven",
+        "display_name": "Fiskhaven",
+        "category": "kleinstaedte",
+        "region": "Midstad",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Kleinstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Kleinstadt-h",
+        "icon": "vektor/citys/icons/ESK.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Midstad/Kleinstaedte_Midstad.kml",
+        "source_record": 2,
+        "source_coordinates": "-18.740684,  34.386018"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -18.740684,
+          34.386018
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Midstad/Kleinstaedte_Midstad.kml#3",
+      "properties": {
+        "Name": "Rovening",
+        "wiki_title": "Rovening",
+        "display_name": "Rovening",
+        "category": "kleinstaedte",
+        "region": "Midstad",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Kleinstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Kleinstadt-h",
+        "icon": "vektor/citys/icons/ESK.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Midstad/Kleinstaedte_Midstad.kml",
+        "source_record": 3,
+        "source_coordinates": "-19.859315, 34.145466"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -19.859315,
+          34.145466
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Midstad/Kleinstaedte_Midstad.kml#4",
+      "properties": {
+        "Name": "Drosping",
+        "wiki_title": "Drosping",
+        "display_name": "Drosping",
+        "category": "kleinstaedte",
+        "region": "Midstad",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Kleinstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Kleinstadt-h",
+        "icon": "vektor/citys/icons/ESK.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Midstad/Kleinstaedte_Midstad.kml",
+        "source_record": 4,
+        "source_coordinates": "-19.050347, 33.807013"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -19.050347,
+          33.807013
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Midstad/Kleinstaedte_Midstad.kml#5",
+      "properties": {
+        "Name": "Gladsfeld",
+        "wiki_title": "Gladsfeld",
+        "display_name": "Gladsfeld",
+        "category": "kleinstaedte",
+        "region": "Midstad",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Kleinstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Kleinstadt-h",
+        "icon": "vektor/citys/icons/ESK.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Midstad/Kleinstaedte_Midstad.kml",
+        "source_record": 5,
+        "source_coordinates": "-20.282447, 33.403449"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -20.282447,
+          33.403449
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Midstad/Kleinstaedte_Midstad.kml#6",
+      "properties": {
+        "Name": "Grafensee",
+        "wiki_title": "Grafensee",
+        "display_name": "Grafensee",
+        "category": "kleinstaedte",
+        "region": "Midstad",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Kleinstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Kleinstadt-h",
+        "icon": "vektor/citys/icons/ESK.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Midstad/Kleinstaedte_Midstad.kml",
+        "source_record": 6,
+        "source_coordinates": "-19.077544, 33.354922"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -19.077544,
+          33.354922
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Midstad/Kleinstaedte_Midstad.kml#7",
+      "properties": {
+        "Name": "Hertefeld",
+        "wiki_title": "Hertefeld",
+        "display_name": "Hertefeld",
+        "category": "kleinstaedte",
+        "region": "Midstad",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Kleinstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Kleinstadt-h",
+        "icon": "vektor/citys/icons/ESK.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Midstad/Kleinstaedte_Midstad.kml",
+        "source_record": 7,
+        "source_coordinates": "-19.046995, 32.835653"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -19.046995,
+          32.835653
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Midstad/Kleinstaedte_Midstad.kml#8",
+      "properties": {
+        "Name": "Sudring",
+        "wiki_title": "Sudring",
+        "display_name": "Sudring",
+        "category": "kleinstaedte",
+        "region": "Midstad",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Kleinstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Kleinstadt-h",
+        "icon": "vektor/citys/icons/ESK.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Midstad/Kleinstaedte_Midstad.kml",
+        "source_record": 8,
+        "source_coordinates": "-19.539329, 32.535117"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -19.539329,
+          32.535117
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Midstad/Kleinstaedte_Midstad.kml#9",
+      "properties": {
+        "Name": "Waldmark",
+        "wiki_title": "Waldmark",
+        "display_name": "Waldmark",
+        "category": "kleinstaedte",
+        "region": "Midstad",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Kleinstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Kleinstadt-h",
+        "icon": "vektor/citys/icons/ESK.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Midstad/Kleinstaedte_Midstad.kml",
+        "source_record": 9,
+        "source_coordinates": "-18.547399, 32.404629"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -18.547399,
+          32.404629
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Midstad/Kleinstaedte_Midstad.kml#10",
+      "properties": {
+        "Name": "Kunginsroden",
+        "wiki_title": "Kunginsroden",
+        "display_name": "Kunginsroden",
+        "category": "kleinstaedte",
+        "region": "Midstad",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Kleinstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Kleinstadt-h",
+        "icon": "vektor/citys/icons/ESK.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Midstad/Kleinstaedte_Midstad.kml",
+        "source_record": 10,
+        "source_coordinates": "-20.388441, 32.146626"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -20.388441,
+          32.146626
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Midstad/Kleinstaedte_Midstad.kml#11",
+      "properties": {
+        "Name": "Sudering",
+        "wiki_title": "Sudering",
+        "display_name": "Sudering",
+        "category": "kleinstaedte",
+        "region": "Midstad",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Kleinstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Kleinstadt-h",
+        "icon": "vektor/citys/icons/ESK.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Midstad/Kleinstaedte_Midstad.kml",
+        "source_record": 11,
+        "source_coordinates": "-19.324379,31.112414"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -19.324379,
+          31.112414
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Midstad/Kleinstaedte_Midstad.kml#12",
+      "properties": {
+        "Name": "Varnetrutz",
+        "wiki_title": "Varnetrutz",
+        "display_name": "Varnetrutz",
+        "category": "kleinstaedte",
+        "region": "Midstad",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Kleinstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Kleinstadt-h",
+        "icon": "vektor/citys/icons/ESK.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Midstad/Kleinstaedte_Midstad.kml",
+        "source_record": 12,
+        "source_coordinates": "-18.699924, 30.927858"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -18.699924,
+          30.927858
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Midstad/Kleinstaedte_Midstad.kml#13",
+      "properties": {
+        "Name": "Karing",
+        "wiki_title": "Karing",
+        "display_name": "Karing",
+        "category": "kleinstaedte",
+        "region": "Midstad",
+        "description": "<b>Bevölkerung:</b> 14000\n<br>(50% Menschen, 20% Alben, 15% Varge, 10% Zwerge, 5% Gnome)\n<br></br><b>Abenteuer:</b></br><a href=\"http://www.splitterwiki.de/wiki/Der Fluch der Hexenkönigin\">Der Fluch der Hexenkönigin</a> (Offiziell) </br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Kleinstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Kleinstadt-h",
+        "icon": "vektor/citys/icons/ESK.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Midstad/Kleinstaedte_Midstad.kml",
+        "source_record": 13,
+        "source_coordinates": "-18.377783, 32.783685"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -18.377783,
+          32.783685
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Midstad/Kleinstaedte_Midstad.kml#14",
+      "properties": {
+        "Name": "Salrast",
+        "wiki_title": "Salrast",
+        "display_name": "Salrast",
+        "category": "kleinstaedte",
+        "region": "Midstad",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Kleinstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Kleinstadt-h",
+        "icon": "vektor/citys/icons/ESK.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Midstad/Kleinstaedte_Midstad.kml",
+        "source_record": 14,
+        "source_coordinates": "-18.779593, 33.353365"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -18.779593,
+          33.353365
+        ]
+      }
+    }
+  ]
+}

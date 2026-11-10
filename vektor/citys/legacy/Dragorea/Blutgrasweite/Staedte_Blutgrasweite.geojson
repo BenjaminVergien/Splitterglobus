@@ -1,0 +1,123 @@
+{
+  "type": "FeatureCollection",
+  "source": "Local Splitterglobus settlement KML snapshot",
+  "license_reference": "http://www.splitterglobus.de/lizenz/",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Blutgrasweite/Staedte_Blutgrasweite.kml#1",
+      "properties": {
+        "Name": "Garstal",
+        "wiki_title": "Garstal",
+        "display_name": "Garstal",
+        "category": "staedte",
+        "region": "Blutgrasweite",
+        "description": "<b>Bevölkerung:</b> 16000\n<br>(65% Menschen, 15% Varge, 10% Zwerge, 10% Gnome)\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Blutgrasweite/Staedte_Blutgrasweite.kml",
+        "source_record": 1,
+        "source_coordinates": "-13.007935, 21.196109"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.007935,
+          21.196109
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Blutgrasweite/Staedte_Blutgrasweite.kml#2",
+      "properties": {
+        "Name": "Fulguria",
+        "wiki_title": "Fulguria",
+        "display_name": "Fulguria",
+        "category": "staedte",
+        "region": "Blutgrasweite",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Blutgrasweite/Staedte_Blutgrasweite.kml",
+        "source_record": 2,
+        "source_coordinates": "-24.205133, 25.580555"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -24.205133,
+          25.580555
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Blutgrasweite/Staedte_Blutgrasweite.kml#3",
+      "properties": {
+        "Name": "Seolihta",
+        "wiki_title": "Seolihta",
+        "display_name": "Seolihta",
+        "category": "festungen",
+        "region": "Blutgrasweite",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festungstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festungstadt-h",
+        "icon": "vektor/citys/icons/EBS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Blutgrasweite/Staedte_Blutgrasweite.kml",
+        "source_record": 3,
+        "source_coordinates": "-11.694922, 23.044456"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -11.694922,
+          23.044456
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Blutgrasweite/Staedte_Blutgrasweite.kml#4",
+      "properties": {
+        "Name": "Donnerkliff",
+        "wiki_title": "Donnerkliff",
+        "display_name": "Donnerkliff",
+        "category": "festungen",
+        "region": "Blutgrasweite",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festungstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festungstadt-h",
+        "icon": "vektor/citys/icons/EBS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Blutgrasweite/Staedte_Blutgrasweite.kml",
+        "source_record": 4,
+        "source_coordinates": "-10.248580, 21.914582"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.24858,
+          21.914582
+        ]
+      }
+    }
+  ]
+}

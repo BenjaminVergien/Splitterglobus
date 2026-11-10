@@ -1,0 +1,65 @@
+{
+  "type": "FeatureCollection",
+  "source": "Local Splitterglobus settlement KML snapshot",
+  "license_reference": "http://www.splitterglobus.de/lizenz/",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Grossstaedte_Zwingard.kml#1",
+      "properties": {
+        "Name": "Bergkönigreich Blauschlucht",
+        "wiki_title": "Bergkönigreich Blauschlucht",
+        "display_name": "Bergkönigreich Blauschlucht",
+        "category": "grossstaedte",
+        "region": "Zwingard",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt-h",
+        "icon": "vektor/citys/icons/EGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Grossstaedte_Zwingard.kml",
+        "source_record": 1,
+        "source_coordinates": "-20.125433, 27.359537"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -20.125433,
+          27.359537
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Grossstaedte_Zwingard.kml#2",
+      "properties": {
+        "Name": "Bariu",
+        "wiki_title": "Bariu",
+        "display_name": "Bariu",
+        "category": "grossstaedte",
+        "region": "Zwingard",
+        "description": "<b>Bevölkerung:</b> 25.000\n<br>Vindarai\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt-h",
+        "icon": "vektor/citys/icons/EGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Grossstaedte_Zwingard.kml",
+        "source_record": 2,
+        "source_coordinates": "-9.861672, 28.007731"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.861672,
+          28.007731
+        ]
+      }
+    }
+  ]
+}

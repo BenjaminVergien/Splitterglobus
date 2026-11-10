@@ -1,0 +1,181 @@
+{
+  "type": "FeatureCollection",
+  "source": "Local Splitterglobus settlement KML snapshot",
+  "license_reference": "http://www.splitterglobus.de/lizenz/",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Festungen_Farukan.kml#1",
+      "properties": {
+        "Name": "Katrash",
+        "wiki_title": "Katrash",
+        "display_name": "Katrash",
+        "category": "festungen",
+        "region": "Farukan",
+        "description": "11,2 Millionen Farukanis (70% Menschen, 17% Varge, 5% Zwerge, je 4% Alben und Gnome), 900.000 gnomische Keshabid, 900.000 Badashiris in Badashan, 450.000 Dalmarier in Shahandir, einige Zehntausend Tarr im Grenzgebiet zur Surmakar, einige Tausend Feuerläufer im Grenzgebiet zur Flammensenke\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung_Orientalisch-h",
+        "icon": "vektor/citys/icons/PFG.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Festungen_Farukan.kml",
+        "source_record": 1,
+        "source_coordinates": "18.721310, 23.295555"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.72131,
+          23.295555
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Festungen_Farukan.kml#2",
+      "properties": {
+        "Name": "Yell Tahar",
+        "wiki_title": "Yell Tahar",
+        "display_name": "Yell Tahar",
+        "category": "festungen",
+        "region": "Farukan",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung_Orientalisch-h",
+        "icon": "vektor/citys/icons/PFG.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Festungen_Farukan.kml",
+        "source_record": 2,
+        "source_coordinates": "21.486138, 25.524570"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.486138,
+          25.52457
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Festungen_Farukan.kml#3",
+      "properties": {
+        "Name": "Daralwusallab",
+        "wiki_title": "Daralwusallab",
+        "display_name": "Daralwusallab",
+        "category": "festungen",
+        "region": "Farukan",
+        "description": "<b>Bevölkerung:</b> 1150\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung_Orientalisch-h",
+        "icon": "vektor/citys/icons/PFG.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Festungen_Farukan.kml",
+        "source_record": 3,
+        "source_coordinates": "10.375459, 36.540626"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.375459,
+          36.540626
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Festungen_Farukan.kml#4",
+      "properties": {
+        "Name": "Falkenburg",
+        "wiki_title": "Falkenburg",
+        "display_name": "Falkenburg",
+        "category": "festungen",
+        "region": "Farukan",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung_Orientalisch-h",
+        "icon": "vektor/citys/icons/PFG.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Festungen_Farukan.kml",
+        "source_record": 4,
+        "source_coordinates": "9.874449, 23.323107"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.874449,
+          23.323107
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Festungen_Farukan.kml#5",
+      "properties": {
+        "Name": "Garushs Faust",
+        "wiki_title": "Garushs Faust",
+        "display_name": "Garushs Faust",
+        "category": "festungen",
+        "region": "Farukan",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung_Orientalisch-h",
+        "icon": "vektor/citys/icons/PFG.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Festungen_Farukan.kml",
+        "source_record": 5,
+        "source_coordinates": "15.186745, 31.755335"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.186745,
+          31.755335
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Festungen_Farukan.kml#6",
+      "properties": {
+        "Name": "Zorwath",
+        "wiki_title": "Zorwath",
+        "display_name": "Zorwath",
+        "category": "festungen",
+        "region": "Farukan",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung_Orientalisch-h",
+        "icon": "vektor/citys/icons/PFG.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Festungen_Farukan.kml",
+        "source_record": 6,
+        "source_coordinates": "23.957337, 27.832579"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.957337,
+          27.832579
+        ]
+      }
+    }
+  ]
+}

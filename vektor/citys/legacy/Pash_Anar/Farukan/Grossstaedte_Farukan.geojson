@@ -1,0 +1,355 @@
+{
+  "type": "FeatureCollection",
+  "source": "Local Splitterglobus settlement KML snapshot",
+  "license_reference": "http://www.splitterglobus.de/lizenz/",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Grossstaedte_Farukan.kml#1",
+      "properties": {
+        "Name": "Aynarin",
+        "wiki_title": "Aynarin",
+        "display_name": "Aynarin",
+        "category": "grossstaedte",
+        "region": "Farukan",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Grossstaedte_Farukan.kml",
+        "source_record": 1,
+        "source_coordinates": "12.631769, 25.451948"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.631769,
+          25.451948
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Grossstaedte_Farukan.kml#2",
+      "properties": {
+        "Name": "Usturahab",
+        "wiki_title": "Usturahab",
+        "display_name": "Usturahab",
+        "category": "grossstaedte",
+        "region": "Farukan",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Grossstaedte_Farukan.kml",
+        "source_record": 2,
+        "source_coordinates": "16.674072, 25.483345"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.674072,
+          25.483345
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Grossstaedte_Farukan.kml#3",
+      "properties": {
+        "Name": "Omashtab",
+        "wiki_title": "Omashtab",
+        "display_name": "Omashtab",
+        "category": "grossstaedte",
+        "region": "Farukan",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Grossstaedte_Farukan.kml",
+        "source_record": 3,
+        "source_coordinates": "8.911659,  27.141361"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.911659,
+          27.141361
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Grossstaedte_Farukan.kml#4",
+      "properties": {
+        "Name": "Farukhur",
+        "wiki_title": "Farukhur",
+        "display_name": "Farukhur",
+        "category": "grossstaedte",
+        "region": "Farukan",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Grossstaedte_Farukan.kml",
+        "source_record": 4,
+        "source_coordinates": "11.310586,  27.438880"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.310586,
+          27.43888
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Grossstaedte_Farukan.kml#5",
+      "properties": {
+        "Name": "Zhabash",
+        "wiki_title": "Zhabash",
+        "display_name": "Zhabash",
+        "category": "grossstaedte",
+        "region": "Farukan",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Grossstaedte_Farukan.kml",
+        "source_record": 5,
+        "source_coordinates": "12.989187,29.049781"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.989187,
+          29.049781
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Grossstaedte_Farukan.kml#6",
+      "properties": {
+        "Name": "Numaradh",
+        "wiki_title": "Numaradh",
+        "display_name": "Numaradh",
+        "category": "grossstaedte",
+        "region": "Farukan",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Grossstaedte_Farukan.kml",
+        "source_record": 6,
+        "source_coordinates": "19.320252, 29.310589"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.320252,
+          29.310589
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Grossstaedte_Farukan.kml#7",
+      "properties": {
+        "Name": "Boushat",
+        "wiki_title": "Boushat",
+        "display_name": "Boushat",
+        "category": "grossstaedte",
+        "region": "Farukan",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Grossstaedte_Farukan.kml",
+        "source_record": 7,
+        "source_coordinates": "20.339491,31.913386"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.339491,
+          31.913386
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Grossstaedte_Farukan.kml#8",
+      "properties": {
+        "Name": "Qundaflaar",
+        "wiki_title": "Qundaflaar",
+        "display_name": "Qundaflaar",
+        "category": "grossstaedte",
+        "region": "Farukan",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Grossstaedte_Farukan.kml",
+        "source_record": 8,
+        "source_coordinates": "5.908724,29.695870"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.908724,
+          29.69587
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Grossstaedte_Farukan.kml#9",
+      "properties": {
+        "Name": "Hayranaad",
+        "wiki_title": "Hayranaad",
+        "display_name": "Hayranaad",
+        "category": "grossstaedte",
+        "region": "Farukan",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Grossstaedte_Farukan.kml",
+        "source_record": 9,
+        "source_coordinates": "8.239741, 32.898226"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.239741,
+          32.898226
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Grossstaedte_Farukan.kml#10",
+      "properties": {
+        "Name": "Khahamriyaad",
+        "wiki_title": "Khahamriyaad",
+        "display_name": "Khahamriyaad",
+        "category": "grossstaedte",
+        "region": "Farukan",
+        "description": "<b>Bevölkerung:</b> 26000\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Grossstaedte_Farukan.kml",
+        "source_record": 10,
+        "source_coordinates": "10.190554,34.399527"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.190554,
+          34.399527
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Grossstaedte_Farukan.kml#11",
+      "properties": {
+        "Name": "Zirahya",
+        "wiki_title": "Zirahya",
+        "display_name": "Zirahya",
+        "category": "grossstaedte",
+        "region": "Farukan",
+        "description": "<b>Bevölkerung:</b> 31000\n<br></br><b>Abenteuer:</b></br><a href=\"http://www.splitterwiki.de/wiki/Die Federn des Feiglings\">Die Federn des Feiglings</a> (Offiziell) </br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Grossstaedte_Farukan.kml",
+        "source_record": 11,
+        "source_coordinates": "6.921062,35.647467"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.921062,
+          35.647467
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Grossstaedte_Farukan.kml#12",
+      "properties": {
+        "Name": "Lanrim",
+        "wiki_title": "Lanrim",
+        "display_name": "Lanrim",
+        "category": "grossstaedte",
+        "region": "Farukan",
+        "description": "<b>Bevölkerung:</b> 27000\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Grossstaedte_Farukan.kml",
+        "source_record": 12,
+        "source_coordinates": "16.239475,  35.988219"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.239475,
+          35.988219
+        ]
+      }
+    }
+  ]
+}

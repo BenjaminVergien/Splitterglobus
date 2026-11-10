@@ -1,0 +1,413 @@
+{
+  "type": "FeatureCollection",
+  "source": "Local Splitterglobus settlement KML snapshot",
+  "license_reference": "http://www.splitterglobus.de/lizenz/",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Staedte_Zwingard.kml#1",
+      "properties": {
+        "Name": "Heriwahta",
+        "wiki_title": "Heriwahta",
+        "display_name": "Heriwahta",
+        "category": "staedte",
+        "region": "Zwingard",
+        "description": "<b>Bevölkerung:</b> 19000\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Staedte_Zwingard.kml",
+        "source_record": 1,
+        "source_coordinates": "-16.487606, 24.192204"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.487606,
+          24.192204
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Staedte_Zwingard.kml#2",
+      "properties": {
+        "Name": "Westhaga",
+        "wiki_title": "Westhaga",
+        "display_name": "Westhaga",
+        "category": "festungen",
+        "region": "Zwingard",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festungstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festungstadt-h",
+        "icon": "vektor/citys/icons/EBS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Staedte_Zwingard.kml",
+        "source_record": 2,
+        "source_coordinates": "-19.065372, 30.174481"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -19.065372,
+          30.174481
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Staedte_Zwingard.kml#3",
+      "properties": {
+        "Name": "Harpyastig",
+        "wiki_title": "Harpyastig",
+        "display_name": "Harpyastig",
+        "category": "festungen",
+        "region": "Zwingard",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festungstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festungstadt-h",
+        "icon": "vektor/citys/icons/EBS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Staedte_Zwingard.kml",
+        "source_record": 3,
+        "source_coordinates": "-12.380831, 31.071688"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -12.380831,
+          31.071688
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Staedte_Zwingard.kml#4",
+      "properties": {
+        "Name": "Bruggawaht",
+        "wiki_title": "Bruggawaht",
+        "display_name": "Bruggawaht",
+        "category": "festungen",
+        "region": "Zwingard",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festungstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festungstadt-h",
+        "icon": "vektor/citys/icons/EBS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Staedte_Zwingard.kml",
+        "source_record": 4,
+        "source_coordinates": "-14.109081,29.135111"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -14.109081,
+          29.135111
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Staedte_Zwingard.kml#5",
+      "properties": {
+        "Name": "Sunning",
+        "wiki_title": "Sunning",
+        "display_name": "Sunning",
+        "category": "festungen",
+        "region": "Zwingard",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festungstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festungstadt-h",
+        "icon": "vektor/citys/icons/EBS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Staedte_Zwingard.kml",
+        "source_record": 5,
+        "source_coordinates": "-14.185654, 28.306006"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -14.185654,
+          28.306006
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Staedte_Zwingard.kml#6",
+      "properties": {
+        "Name": "Grifisbura",
+        "wiki_title": "Grifisbura",
+        "display_name": "Grifisbura",
+        "category": "festungen",
+        "region": "Zwingard",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festungstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festungstadt-h",
+        "icon": "vektor/citys/icons/EBS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Staedte_Zwingard.kml",
+        "source_record": 6,
+        "source_coordinates": "-18.074977, 30.127563"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -18.074977,
+          30.127563
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Staedte_Zwingard.kml#7",
+      "properties": {
+        "Name": "Gruntanna",
+        "wiki_title": "Gruntanna",
+        "display_name": "Gruntanna",
+        "category": "festungen",
+        "region": "Zwingard",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festungstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festungstadt-h",
+        "icon": "vektor/citys/icons/EBS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Staedte_Zwingard.kml",
+        "source_record": 7,
+        "source_coordinates": "-18.878200, 28.267081"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -18.8782,
+          28.267081
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Staedte_Zwingard.kml#8",
+      "properties": {
+        "Name": "Lewenblick",
+        "wiki_title": "Lewenblick",
+        "display_name": "Lewenblick",
+        "category": "festungen",
+        "region": "Zwingard",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festungstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festungstadt-h",
+        "icon": "vektor/citys/icons/EBS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Staedte_Zwingard.kml",
+        "source_record": 8,
+        "source_coordinates": "-16.503516, 26.811035"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.503516,
+          26.811035
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Staedte_Zwingard.kml#9",
+      "properties": {
+        "Name": "Adalwahta",
+        "wiki_title": "Adalwahta",
+        "display_name": "Adalwahta",
+        "category": "festungen",
+        "region": "Zwingard",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festungstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festungstadt-h",
+        "icon": "vektor/citys/icons/EBS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Staedte_Zwingard.kml",
+        "source_record": 9,
+        "source_coordinates": "-17.450507, 26.374538"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.450507,
+          26.374538
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Staedte_Zwingard.kml#10",
+      "properties": {
+        "Name": "Ehufest",
+        "wiki_title": "Ehufest",
+        "display_name": "Ehufest",
+        "category": "festungen",
+        "region": "Zwingard",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festungstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festungstadt-h",
+        "icon": "vektor/citys/icons/EBS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Staedte_Zwingard.kml",
+        "source_record": 10,
+        "source_coordinates": "-16.285623, 25.388003"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.285623,
+          25.388003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Staedte_Zwingard.kml#11",
+      "properties": {
+        "Name": "Ehirfelis",
+        "wiki_title": "Ehirfelis",
+        "display_name": "Ehirfelis",
+        "category": "festungen",
+        "region": "Zwingard",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festungstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festungstadt-h",
+        "icon": "vektor/citys/icons/EBS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Staedte_Zwingard.kml",
+        "source_record": 11,
+        "source_coordinates": "-15.070249, 25.181095"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.070249,
+          25.181095
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Staedte_Zwingard.kml#12",
+      "properties": {
+        "Name": "Laurelies Feuer",
+        "wiki_title": "Laurelies Feuer",
+        "display_name": "Laurelies Feuer",
+        "category": "festungen",
+        "region": "Zwingard",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festungstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festungstadt-h",
+        "icon": "vektor/citys/icons/EBS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Staedte_Zwingard.kml",
+        "source_record": 12,
+        "source_coordinates": "-14.870298, 24.508136"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -14.870298,
+          24.508136
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Staedte_Zwingard.kml#13",
+      "properties": {
+        "Name": "Wesantis",
+        "wiki_title": "Wesantis",
+        "display_name": "Wesantis",
+        "category": "festungen",
+        "region": "Zwingard",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festungstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festungstadt-h",
+        "icon": "vektor/citys/icons/EBS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Staedte_Zwingard.kml",
+        "source_record": 13,
+        "source_coordinates": "-18.172049, 24.003141"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -18.172049,
+          24.003141
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Staedte_Zwingard.kml#14",
+      "properties": {
+        "Name": "Todtenschar",
+        "wiki_title": "Todtenschar",
+        "display_name": "Todtenschar",
+        "category": "festungen",
+        "region": "Zwingard",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festungstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festungstadt-h",
+        "icon": "vektor/citys/icons/EBS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Staedte_Zwingard.kml",
+        "source_record": 14,
+        "source_coordinates": "-16.643388, 23.005078"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.643388,
+          23.005078
+        ]
+      }
+    }
+  ]
+}

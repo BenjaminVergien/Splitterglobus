@@ -1,0 +1,65 @@
+{
+  "type": "FeatureCollection",
+  "source": "Local Splitterglobus settlement KML snapshot",
+  "license_reference": "http://www.splitterglobus.de/lizenz/",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Flammensenke/Festungen_Flammensenke.kml#1",
+      "properties": {
+        "Name": "Xurangur",
+        "wiki_title": "Xurangur",
+        "display_name": "Xurangur",
+        "category": "festungen",
+        "region": "Flammensenke",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung_Orientalisch-h",
+        "icon": "vektor/citys/icons/PFG.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Flammensenke/Festungen_Flammensenke.kml",
+        "source_record": 1,
+        "source_coordinates": "23.042801, 24.682772"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.042801,
+          24.682772
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Flammensenke/Festungen_Flammensenke.kml#2",
+      "properties": {
+        "Name": "Thaybur",
+        "wiki_title": "Thaybur",
+        "display_name": "Thaybur",
+        "category": "festungen",
+        "region": "Flammensenke",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung_Orientalisch-h",
+        "icon": "vektor/citys/icons/PFG.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Flammensenke/Festungen_Flammensenke.kml",
+        "source_record": 2,
+        "source_coordinates": "23.525543, 23.277941"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.525543,
+          23.277941
+        ]
+      }
+    }
+  ]
+}

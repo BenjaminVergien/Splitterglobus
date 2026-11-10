@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <title>Splitterglobus · Lorakis entdecken</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="https://unpkg.com/maplibre-gl@6.11.2/dist/maplibre-gl.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body, html { margin: 0; padding: 0; height: 100%; }
+    #map { width: 100%; height: 100%; }
+    #coords {
+      position: absolute;
+      bottom: 10px;
+      left: 10px;
+      background: rgba(255, 255, 255, 0.85);
+      padding: 4px 8px;
+      font-family: monospace;
+      font-size: 14px;
+      border-radius: 4px;
+      z-index: 1;
+    }
+    .political-view .marker-container > * {
+      opacity: 0.45;
+      filter: saturate(0.55);
+    }
+    .country-label {
+      color: #fff;
+      font-family: Georgia, "Palatino Linotype", "Book Antiqua", serif;
+      font-weight: 600;
+      font-variant: small-caps;
+      line-height: 1.15;
+      letter-spacing: 0.045em;
+      text-align: center;
+      text-wrap: balance;
+      max-width: 260px;
+      text-shadow: 0 2px 3px rgba(0, 0, 0, 0.95),
+                   0 0 7px rgba(0, 0, 0, 0.85),
+                   0 0 2px #000;
+      pointer-events: auto;
+      cursor: pointer;
+      user-select: none;
+      z-index: 2;
+    }
+  </style>
+</head>
+<body>
+  <div id="map"></div>
+  <div id="coords">Lon: 0.0000, Lat: 0.0000</div>
+  <div id="distance" class="distance-container"></div>
+  
+
+  
+  <script src="https://cdn.jsdelivr.net/npm/@turf/turf@7/turf.min.js"></script>
+
+  <script type="module">
+    import * as maplibregl from 'https://unpkg.com/maplibre-gl@6.11.2/dist/maplibre-gl.mjs';
+    import { createWikiSidebar } from './wiki-sidebar.js';
+    import { createLayerBar } from './layer-bar.js';
+    import { createLandscapeLayers, LANDSCAPE_CATEGORIES, SPECIAL_PLACE_CATEGORIES } from './landscape-layers.js';
+
+    const params = new URLSearchParams(window.location.search);
+    const guiEnabled = params.get('gui')?.toLowerCase() !== 'false';
+    document.body.classList.toggle('widget-mode', !guiEnabled);
+    const latlong = params.get("latlong");
+    // The raster artwork occupies only part of the world tile. Fill the
+    // viewport with that artwork, rather than starting at a fixed world zoom.
+    function artworkCamera(width, height) {
+      // Non-transparent extent of tiles/0/0/0.png in normalized Mercator units.
+      const left = 93 / 256, right = 173 / 256;
+      const top = 69 / 256, bottom = 133 / 256;
+      const x = (left + right) / 2, y = (top + bottom) / 2;
+      return {
+        center: [x * 360 - 180, Math.atan(Math.sinh(Math.PI * (1 - 2 * y))) * 180 / Math.PI],
+        // Cover the screen; a small inset avoids transparent edge pixels.
+        zoom: Math.min(10, Math.max(0, Math.log2(Math.max(
+          width / (512 * (right - left)),
+          height / (512 * (bottom - top))
+        )) + 0.02))
+      };
+    }
+    const startingView = artworkCamera(window.innerWidth, window.innerHeight);
+    const requestedZoom = parseFloat(params.get('zoom'));
+    const zoom = Number.isFinite(requestedZoom) ? Math.max(0, Math.min(10, requestedZoom)) : startingView.zoom;
+    const politischeAnsicht = params.get('ansicht') === 'politisch';
+    const strassenAnsicht = params.get('strassen') === 'true';
+    const mondpfadeAnsicht = params.get('mondpfade') === 'true';
+    document.body.classList.add('borders-hidden');
+    const gliederung = ['selenia', 'farukan', 'zhoujiang'].includes(params.get('gliederung'))
+      ? params.get('gliederung') : null;
+
+    let center = startingView.center;
+    if (latlong) {
+      const parts = latlong.split(",");
+      if (parts.length === 2) {
+        const lon = parseFloat(parts[0]);
+        const lat = parseFloat(parts[1]);
+        if (!isNaN(lon) && !isNaN(lat)) {
+          center = [lon, lat];
+        }
+      }
+    }
+
+    const map = new maplibregl.Map({
+      container: 'map',
+      style: {
+        version: 8,
+		glyphs: "https://demotiles.maplibre.org/font/{fontstack}/{range}.pbf",
+        sources: {
+          rastertiles: {
+            type: "raster",
+            tiles: ["https://maps.splitterwiki.de/tiles/{z}/{x}/{y}.png"],
+            tileSize: 256,
+            minzoom: 0,
+            maxzoom: 10
+          }
+        },
+        layers: [{
+          id: "raster-layer",
+          type: "raster",
+          source: "rastertiles",
+          minzoom: 0,
+          maxzoom: 10
+        }]
+      },
+      center: center,
+      zoom: zoom,
+      maxZoom: 10
+    });
+    const wikiSidebar = guiEnabled ? createWikiSidebar(map) : null;
+
+    function bindWikiItem(element, title) {
+      if (!guiEnabled) return;
+      element.tabIndex = 0;
+      element.setAttribute('role', 'button');
+      element.setAttribute('aria-label', `${title}: Informationen öffnen`);
+      element.addEventListener('click', event => {
+        event.stopPropagation();
+        wikiSidebar.open(title, element);
+      });
+      element.addEventListener('keydown', event => {
+        if (event.key === 'Enter' || event.key === ' ') {
+          event.preventDefault();
+          event.stopPropagation();
+          wikiSidebar.open(title, element);
+        }
+      });
+    }
+
+map.addControl(new maplibregl.ScaleControl({
+  maxWidth: 150,
+  unit: 'metric'
+}), 'bottom-right');
+
+
+map.on('load', () => {
+
+  let politicalLoad;
+  let roadsLoad;
+  const landscapeLayers = createLandscapeLayers(map, {bindWikiItem, turf,
+    Marker: maplibregl.Marker, interactive: guiEnabled});
+  const specialPlaces = createLandscapeLayers(map, {bindWikiItem, turf,
+    Marker: maplibregl.Marker, interactive: guiEnabled, categories: SPECIAL_PLACE_CATEGORIES,
+    dataUrl: 'vektor/besondere-orte/alle.geojson', sourceId: 'besondere-orte', name: 'Besondere Orte',
+    maxFillOpacity: 0.12, deduplicateLabels: false, showUnnamed: true});
+  const countryLabels = new Map();
+  let politicalMarkers = [];
+  let resizePoliticalLabels;
+  const moonPathLabels = new Map();
+  const moonPathMarkers = [];
+  let moonPathsVisible = false;
+  map.on('zoom', updateMoonPathLabels);
+  const layerSettings = {
+    onSpecialPlacesChange(state) {
+      return specialPlaces.set(state);
+    },
+    onLandscapeChange(state) {
+      return landscapeLayers.set(state);
+    },
+    onCitiesChange(visible) {
+      document.body.classList.toggle('cities-hidden', !visible);
+    },
+    async onRoadsChange(visible) {
+      await setRouteVisibility('strassen', visible);
+    },
+    async onMoonPathsChange(visible) {
+      await setRouteVisibility('mondpfade', visible);
+    },
+    async onBordersChange(visible) {
+      if (visible) {
+        politicalLoad ||= loadPoliticalLayers().catch(error => {
+          politicalLoad = null;
+          throw error;
+        });
+        await politicalLoad;
+      }
+      for (const id of ['politisch-flaechen', 'politisch-grenzen']) {
+        if (map.getLayer(id)) map.setLayoutProperty(id, 'visibility', visible ? 'visible' : 'none');
+      }
+      document.body.classList.toggle('political-view', visible);
+      document.body.classList.toggle('borders-hidden', !visible);
+    }
+  };
+  const layerBar = guiEnabled ? createLayerBar(layerSettings) : null;
+  const placesParam = params.get('orte') || '';
+  if (placesParam) {
+    const selected = Object.fromEntries(SPECIAL_PLACE_CATEGORIES.map(c => [c.id,
+      placesParam === 'true' || placesParam.split(',').includes(c.id)]));
+    if (layerBar) void layerBar.setSpecialPlaces(selected);
+    else void specialPlaces.set(selected).catch(error => console.warn('Besondere Orte konnten nicht geladen werden:', error));
+  }
+  const landscapeParam = params.get('landschaft') || '';
+  if (landscapeParam) {
+    const selected = Object.fromEntries(LANDSCAPE_CATEGORIES.map(c => [c.id,
+      landscapeParam === 'true' || landscapeParam.split(',').includes(c.id)]));
+    if (layerBar) void layerBar.setLandscape(selected);
+    else void landscapeLayers.set(selected).catch(error => console.warn('Landschaft konnte nicht geladen werden:', error));
+  }
+  if (strassenAnsicht) {
+    if (layerBar) void layerBar.setRoads(true);
+    else void layerSettings.onRoadsChange(true).catch(error => {
+      console.warn('Straßen konnten nicht geladen werden:', error);
+    });
+  }
+  if (mondpfadeAnsicht) {
+    if (layerBar) void layerBar.setMoonPaths(true);
+    else void layerSettings.onMoonPathsChange(true).catch(error => {
+      console.warn('Mondpfade konnten nicht geladen werden:', error);
+    });
+  }
+  // Existing political-view links still enable this layer on arrival.
+  if (politischeAnsicht) {
+    if (layerBar) void layerBar.setBorders(true);
+    else void layerSettings.onBordersChange(true).catch(error => {
+      console.warn('Politische Kartenebene konnte nicht geladen werden:', error);
+    });
+  }
+
+  async function setRouteVisibility(prefix, visible) {
+    if (visible) {
+      roadsLoad ||= loadRoadLayers().catch(error => {
+        roadsLoad = null;
+        throw error;
+      });
+      await roadsLoad;
+    }
+    for (const suffix of ['kontur', 'linien']) {
+      const id = `${prefix}-${suffix}`;
+      if (map.getLayer(id)) map.setLayoutProperty(id, 'visibility', visible ? 'visible' : 'none');
+    }
+    if (prefix === 'mondpfade') {
+      moonPathsVisible = visible;
+      updateMoonPathLabels();
+    }
+  }
+
+  function updateMoonPathLabels() {
+    for (const label of moonPathLabels.values()) label.hidden = !moonPathsVisible || map.getZoom() < 2;
+  }
+
+  function moonPathAt(point) {
+    if (!guiEnabled || !moonPathsVisible || map.getZoom() < 2 || !map.getLayer('mondpfade-linien')) return null;
+    // A small hit tolerance makes thin lines practical to select.
+    return map.queryRenderedFeatures([[point.x - 6, point.y - 6], [point.x + 6, point.y + 6]], {
+      layers: ['mondpfade-linien']
+    })[0];
+  }
+
+  async function loadRoadLayers() {
+    const response = await fetch('vektor/strassen/alle.geojson', {signal: AbortSignal.timeout(18000)});
+    if (!response.ok) throw new Error(`Straßen: HTTP ${response.status}`);
+    const data = await response.json();
+    if (data.type !== 'FeatureCollection' || !Array.isArray(data.features)) throw new Error('Ungültige Straßen-Daten');
+    if (!map.getSource('strassen')) map.addSource('strassen', {
+      type: 'geojson', data, attribution: 'Straßen: Splitterglobus'
+    });
+    const before = map.getLayer('measure-points') ? 'measure-points' : undefined;
+    for (const [prefix, category, minzoom] of [['strassen', 'strasse', 5.2], ['mondpfade', 'mondpfad', 2]]) {
+      for (const casing of [true, false]) {
+        const id = `${prefix}-${casing ? 'kontur' : 'linien'}`;
+        if (map.getLayer(id)) continue;
+        map.addLayer({
+          id, type: 'line', source: 'strassen', minzoom,
+          filter: ['==', ['get', 'category'], category],
+          layout: {'visibility': 'none', 'line-cap': 'round', 'line-join': 'round'},
+          paint: {
+            'line-color': casing ? '#3d3425' : ['get', 'stroke'],
+            'line-opacity': casing ? 0.55 : ['get', 'stroke-opacity'],
+            'line-width': ['interpolate', ['linear'], ['zoom'],
+              2, casing ? 2.5 : 1,
+              5.2, casing ? 3.5 : 2,
+              10, casing ? 6 : ['get', 'stroke-width']]
+          }
+        }, before);
+      }
+    }
+    for (const feature of data.features.filter(f => f.properties.category === 'mondpfad')) {
+      const title = feature.properties.wiki_title || feature.properties.name;
+      if (!title || moonPathLabels.has(title)) continue;
+      const parts = feature.geometry.type === 'MultiLineString'
+        ? feature.geometry.coordinates : [feature.geometry.coordinates];
+      const line = parts.map(coords => turf.lineString(coords))
+        .sort((a, b) => turf.length(b) - turf.length(a))[0];
+      const midpoint = turf.along(line, turf.length(line) / 2);
+      const label = document.createElement('div');
+      label.className = 'moonpath-label';
+      label.textContent = feature.properties.name;
+      label.style.setProperty('--path-color', feature.properties.stroke);
+      label.hidden = true;
+      bindWikiItem(label, title);
+      moonPathLabels.set(title, label);
+      moonPathMarkers.push(new maplibregl.Marker({element: label, anchor: 'center'})
+        .setLngLat(midpoint.geometry.coordinates).addTo(map));
+    }
+    updateMoonPathLabels();
+  }
+
+  async function loadPoliticalLayers() {
+    async function readLayer(name) {
+      const urls = new Set([
+        new URL(`vektor/politisch/${name}.geojson`, window.location.href).href,
+        `https://maps.splitterwiki.de/vektor/politisch/${name}.geojson`
+      ]);
+      let lastError;
+      for (const url of urls) {
+        try {
+          const response = await fetch(url, {signal: AbortSignal.timeout(18000)});
+          if (!response.ok) throw new Error(`${name}: HTTP ${response.status}`);
+          const data = await response.json();
+          if (data.type !== 'FeatureCollection' || !Array.isArray(data.features)) {
+            throw new Error(`Ungueltiges GeoJSON: ${name}`);
+          }
+          return data;
+        } catch (error) { lastError = error; }
+      }
+      throw lastError;
+    }
+    const [countries, selenia, farukan, zhoujiang] = await Promise.all([
+      readLayer('laender'),
+      readLayer('selenia'), readLayer('farukan'), readLayer('zhoujiang')
+    ]);
+    const subdivisions = {selenia, farukan, zhoujiang};
+    const parentNames = {selenia: 'Selenia', farukan: 'Farukan', zhoujiang: 'Zhoujiang'};
+    if (!map.getSource('politisch')) map.addSource('politisch', {
+      type: 'geojson', data: countries,
+      attribution: 'Politische Flaechen: Splitterglobus'
+    });
+    // Political fills stay below landscape, special places, and roads in any load order.
+    const before = map.getStyle().layers.find(layer =>
+      /^(landschaft-|besondere-orte-|strassen-kontur$|measure-points$)/.test(layer.id))?.id;
+    if (!map.getLayer('politisch-flaechen')) map.addLayer({
+      id: 'politisch-flaechen', type: 'fill', source: 'politisch',
+      layout: {visibility: 'none'},
+      paint: {
+        'fill-color': ['get', 'fill'],
+        'fill-opacity': ['get', 'fill-opacity']
+      }
+    }, before);
+    if (!map.getLayer('politisch-grenzen')) map.addLayer({
+      id: 'politisch-grenzen', type: 'line', source: 'politisch',
+      layout: {visibility: 'none'},
+      paint: {
+        'line-color': ['get', 'stroke'],
+        'line-opacity': ['get', 'stroke-opacity'],
+        'line-width': ['interpolate', ['linear'], ['zoom'], 2, 0.6, 8, 2]
+      }
+    }, before);
+    let currentDetail;
+    function updatePoliticalDetail() {
+      // KML minLodPixels=6144 over its 110.7° × 69° Region corresponds
+      // to about MapLibre zoom 5.46. Explicit subdivision links remain pinned.
+      const active = map.getZoom() >= 5.46 ? Object.keys(subdivisions) : (gliederung ? [gliederung] : []);
+      const detail = active.join(',');
+      if (detail === currentDetail) return;
+      const replacedNames = new Set(active.flatMap(name => [
+        parentNames[name], ...subdivisions[name].features.map(f => f.properties.name)
+      ]));
+      const features = countries.features.filter(f => !replacedNames.has(f.properties.name));
+      for (const name of active) features.push(...subdivisions[name].features);
+      // Replace parent fills, rather than blending province colours over them.
+      map.getSource('politisch').setData({type: 'FeatureCollection', features});
+      addCountryLabels(features);
+      currentDetail = detail;
+    }
+    updatePoliticalDetail();
+    map.on('zoom', updatePoliticalDetail);
+  }
+
+  function addCountryLabels(features) {
+    for (const marker of politicalMarkers) marker.remove();
+    politicalMarkers = [];
+    countryLabels.clear();
+    if (resizePoliticalLabels) map.off('zoom', resizePoliticalLabels);
+    // Inseln/Exklaven nicht mehrfach beschriften: groesste Teilflaeche je Land.
+    const largestAreas = new Map();
+    for (const feature of features) {
+      const name = feature.properties.name?.trim();
+      if (!name) continue;
+      const polygons = feature.geometry.type === 'MultiPolygon'
+        ? feature.geometry.coordinates : [feature.geometry.coordinates];
+      for (const coordinates of polygons) {
+        const polygon = turf.polygon(coordinates);
+        const area = turf.area(polygon);
+        if (!largestAreas.has(name) || area > largestAreas.get(name).area) {
+          largestAreas.set(name, {polygon, area, title: feature.properties.wiki_title || name});
+        }
+      }
+    }
+    const elements = [];
+    for (const [name, {polygon, title}] of largestAreas) {
+      let center = turf.centerOfMass(polygon);
+      // Bei konkaven Grenzen kann der Schwerpunkt ausserhalb liegen.
+      if (!turf.booleanPointInPolygon(center, polygon)) {
+        center = turf.pointOnFeature(polygon);
+      }
+      const label = document.createElement('div');
+      label.className = 'country-label';
+      label.textContent = name;
+      countryLabels.set(title, label);
+      bindWikiItem(label, title);
+      const marker = new maplibregl.Marker({element: label, anchor: 'center'})
+        .setLngLat(center.geometry.coordinates)
+        .addTo(map);
+      politicalMarkers.push(marker);
+      elements.push(label);
+    }
+    resizePoliticalLabels = () => {
+      const size = Math.max(16, Math.min(30, 6 + map.getZoom() * 2.5));
+      for (const label of elements) label.style.fontSize = `${size}px`;
+    };
+    resizePoliticalLabels();
+    map.on('zoom', resizePoliticalLabels);
+  }
+
+
+  /* ---------- helper: load one GeoJSON file defensively ---------- */
+const cityStyles = {
+  metropolen: {iconSize: '40px', labelFontSize: '14px', minZoom: 0},
+  grossstaedte: {iconSize: '30px', labelFontSize: '12px', minZoom: 4},
+  staedte: {iconSize: '24px', labelFontSize: '11px', minZoom: 5},
+  kleinstaedte: {iconSize: '20px', labelFontSize: '10px', minZoom: 6},
+  doerfer: {iconSize: '16px', labelFontSize: '10px', minZoom: 7},
+  festungen: {iconSize: '24px', labelFontSize: '10px', minZoom: 6},
+  mondtore: {iconSize: '22px', labelFontSize: '10px', minZoom: 4},
+  orkstaemme: {iconSize: '20px', labelFontSize: '10px', minZoom: 7}
+};
+const cityMarkers = [];
+map.on('zoom', () => {
+  const zoom = map.getZoom();
+  for (const {element, minZoom} of cityMarkers) element.hidden = zoom < minZoom;
+});
+function loadGeojsonLayer(url, style) {
+  fetch(url)
+    .then(res => {
+      if (!res.ok) return;
+      return res.json();
+    })
+    .then(data => {
+      if (!data) return;
+      data.features.forEach(f => {
+        const coords = f.geometry.coordinates;
+        const name = f.properties.display_name || f.properties.Name || 'Ort';
+        const markerStyle = {...style, ...cityStyles[f.properties.category]};
+
+        const container = document.createElement('div');
+        container.className = 'marker-container';
+        // Fortified cities follow their settlement size, rather than small forts.
+        const minZoom = f.properties.style?.startsWith('Festunggrossstadt') ? 4
+          : f.properties.style?.startsWith('Festungstadt') ? 5 : (markerStyle.minZoom ?? 0);
+        container.hidden = map.getZoom() < minZoom;
+        cityMarkers.push({element: container, minZoom});
+
+        const icon = document.createElement('div');
+        icon.className = 'marker';
+        icon.style.backgroundImage = `url(${f.properties.icon || markerStyle.iconUrl})`;
+        icon.style.width  = markerStyle.iconSize || '24px';
+        icon.style.height = markerStyle.iconSize || '24px';
+        icon.style.backgroundSize = markerStyle.backgroundSize || 'cover';
+
+        const label = document.createElement('div');
+        label.className = 'marker-label';
+        label.textContent = name;
+		
+		// Wende Font-Size aus Style an, falls vorhanden
+        if (markerStyle.labelFontSize) {
+          label.style.fontSize = markerStyle.labelFontSize;
+        }
+
+        container.appendChild(icon);
+        container.appendChild(label);
+        const wikiTitle = f.properties.wiki_title === null ? null : (f.properties.wiki_title || f.properties.Name);
+        if (wikiTitle) bindWikiItem(container, wikiTitle);
+        else container.classList.add('marker-without-wiki');
+
+        new maplibregl.Marker({ element: container })
+          .setLngLat(coords)
+          .addTo(map);
+      });
+    }).catch(error => console.warn(`Städteebene konnte nicht geladen werden: ${url}`, error));
+}
+
+loadGeojsonLayer('vektor/citys/alle.geojson', {
+  iconUrl: 'vektor/citys/icons/ES.png', iconSize: '24px', labelFontSize: '11px'
+});
+
+  // Embedded widgets keep pan/zoom and map layers, without UI interactions.
+  if (!guiEnabled) return;
+  const distanceContainer = document.getElementById('distance');
+
+  const geojson = {
+    type: 'FeatureCollection',
+    features: []
+  };
+
+  const linestring = {
+    type: 'Feature',
+    geometry: {
+      type: 'LineString',
+      coordinates: []
+    }
+  };
+
+  map.addSource('geojson-measure', {
+    type: 'geojson',
+    data: geojson
+  });
+
+  map.addLayer({
+    id: 'measure-points',
+    type: 'circle',
+    source: 'geojson-measure',
+    paint: {
+      'circle-radius': 5,
+      'circle-color': '#000'
+    },
+    filter: ['in', '$type', 'Point']
+  });
+
+  map.addLayer({
+    id: 'measure-lines',
+    type: 'line',
+    source: 'geojson-measure',
+    layout: {
+      'line-cap': 'round',
+      'line-join': 'round'
+    },
+    paint: {
+      'line-color': '#000',
+      'line-width': 2.5
+    },
+    filter: ['in', '$type', 'LineString']
+  });
+
+  map.on('click', (e) => {
+    // Moon paths take precedence over any country underneath them.
+    const moonPath = moonPathAt(e.point);
+    const moonTitle = moonPath?.properties?.wiki_title || moonPath?.properties?.name;
+    if (moonTitle) {
+      wikiSidebar.open(moonTitle, moonPathLabels.get(moonTitle));
+      return;
+    }
+    const specialPlace = specialPlaces.featureAt(e.point);
+    const specialTitle = specialPlace?.properties?.wiki_title || specialPlace?.properties?.name;
+    if (specialTitle) {
+      wikiSidebar.open(specialTitle, specialPlaces.labelFor(specialPlace));
+      return;
+    }
+    const landscape = landscapeLayers.featureAt(e.point);
+    const landscapeTitle = landscape?.properties?.wiki_title || landscape?.properties?.name;
+    if (landscapeTitle) {
+      wikiSidebar.open(landscapeTitle, landscapeLayers.labelFor(landscape));
+      return;
+    }
+    // Visible countries open wiki information instead of adding a distance point.
+    if (!document.body.classList.contains('borders-hidden') && map.getLayer('politisch-flaechen')) {
+      const country = map.queryRenderedFeatures(e.point, {
+        layers: ['politisch-flaechen', 'politisch-grenzen']
+      })[0];
+      const title = country?.properties?.wiki_title || country?.properties?.name;
+      if (title) {
+        wikiSidebar.open(title, countryLabels.get(title));
+        return;
+      }
+    }
+    const features = map.queryRenderedFeatures(e.point, {
+      layers: ['measure-points']
+    });
+
+    if (geojson.features.length > 1) geojson.features.pop();
+    distanceContainer.innerHTML = '';
+
+    if (features.length) {
+      const id = features[0].properties.id;
+      geojson.features = geojson.features.filter(pt => pt.properties.id !== id);
+    } else {
+      const point = {
+        type: 'Feature',
+        geometry: {
+          type: 'Point',
+          coordinates: [e.lngLat.lng, e.lngLat.lat]
+        },
+        properties: {
+          id: String(Date.now())
+        }
+      };
+      geojson.features.push(point);
+    }
+
+    if (geojson.features.length > 1) {
+      linestring.geometry.coordinates = geojson.features.map(pt => pt.geometry.coordinates);
+      geojson.features.push(linestring);
+
+      const value = document.createElement('pre');
+      value.textContent = `Distanz: ${turf.length(linestring).toFixed(2)} km`;
+      distanceContainer.appendChild(value);
+    }
+
+    map.getSource('geojson-measure').setData(geojson);
+  });
+
+  map.on('mousemove', (e) => {
+    const features = map.queryRenderedFeatures(e.point, {
+      layers: ['measure-points']
+    });
+    const country = !document.body.classList.contains('borders-hidden') && map.getLayer('politisch-flaechen')
+      && map.queryRenderedFeatures(e.point, {layers: ['politisch-flaechen', 'politisch-grenzen']}).length;
+    map.getCanvas().style.cursor = features.length || moonPathAt(e.point) || specialPlaces.featureAt(e.point) || landscapeLayers.featureAt(e.point) || country ? 'pointer' : 'crosshair';
+  });
+});
+
+ 
+
+    if (guiEnabled) map.on('mousemove', function (e) {
+      const lng = e.lngLat.lng.toFixed(4);
+      const lat = e.lngLat.lat.toFixed(4);
+      document.getElementById('coords').textContent = `Lon: ${lng}, Lat: ${lat}`;
+    });
+  </script>
+</body>
+</html>
+

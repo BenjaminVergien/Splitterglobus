@@ -1,0 +1,36 @@
+{
+  "type": "FeatureCollection",
+  "source": "Local Splitterglobus settlement KML snapshot",
+  "license_reference": "http://www.splitterglobus.de/lizenz/",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Blutgrasweite/Doerfer_Blutgrasweite.kml#1",
+      "properties": {
+        "Name": "Skadali",
+        "wiki_title": "Skadali",
+        "display_name": "Skadali",
+        "category": "doerfer",
+        "region": "Blutgrasweite",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Dorf-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Dorf-h",
+        "icon": "vektor/citys/icons/ET.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Blutgrasweite/Doerfer_Blutgrasweite.kml",
+        "source_record": 1,
+        "source_coordinates": "-12.627794,20.722417"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -12.627794,
+          20.722417
+        ]
+      }
+    }
+  ]
+}

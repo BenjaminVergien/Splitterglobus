@@ -1,0 +1,239 @@
+{
+  "type": "FeatureCollection",
+  "source": "Local Splitterglobus settlement KML snapshot",
+  "license_reference": "http://www.splitterglobus.de/lizenz/",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Flammensenke/Kleinstaedte_Flammensenke.kml#1",
+      "properties": {
+        "Name": "Dzafirad",
+        "wiki_title": "Dzafirad",
+        "display_name": "Dzafirad",
+        "category": "kleinstaedte",
+        "region": "Flammensenke",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Kleinstadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Kleinstadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PKS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Flammensenke/Kleinstaedte_Flammensenke.kml",
+        "source_record": 1,
+        "source_coordinates": "26.384806, 30.598666"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.384806,
+          30.598666
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Flammensenke/Kleinstaedte_Flammensenke.kml#2",
+      "properties": {
+        "Name": "Ashfarim",
+        "wiki_title": "Ashfarim",
+        "display_name": "Ashfarim",
+        "category": "kleinstaedte",
+        "region": "Flammensenke",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Kleinstadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Kleinstadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PKS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Flammensenke/Kleinstaedte_Flammensenke.kml",
+        "source_record": 2,
+        "source_coordinates": "25.484690, 29.104911"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.48469,
+          29.104911
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Flammensenke/Kleinstaedte_Flammensenke.kml#3",
+      "properties": {
+        "Name": "Kultukan",
+        "wiki_title": "Kultukan",
+        "display_name": "Kultukan",
+        "category": "kleinstaedte",
+        "region": "Flammensenke",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Kleinstadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Kleinstadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PKS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Flammensenke/Kleinstaedte_Flammensenke.kml",
+        "source_record": 3,
+        "source_coordinates": "28.089842, 30.310174"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.089842,
+          30.310174
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Flammensenke/Kleinstaedte_Flammensenke.kml#4",
+      "properties": {
+        "Name": "Lurokhale",
+        "wiki_title": "Lurokhale",
+        "display_name": "Lurokhale",
+        "category": "kleinstaedte",
+        "region": "Flammensenke",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Kleinstadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Kleinstadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PKS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Flammensenke/Kleinstaedte_Flammensenke.kml",
+        "source_record": 4,
+        "source_coordinates": "28.935597, 30.070435"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.935597,
+          30.070435
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Flammensenke/Kleinstaedte_Flammensenke.kml#5",
+      "properties": {
+        "Name": "Zairulani",
+        "wiki_title": "Zairulani",
+        "display_name": "Zairulani",
+        "category": "kleinstaedte",
+        "region": "Flammensenke",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Kleinstadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Kleinstadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PKS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Flammensenke/Kleinstaedte_Flammensenke.kml",
+        "source_record": 5,
+        "source_coordinates": "27.434622, 28.448857"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.434622,
+          28.448857
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Flammensenke/Kleinstaedte_Flammensenke.kml#6",
+      "properties": {
+        "Name": "Zarugal",
+        "wiki_title": "Zarugal",
+        "display_name": "Zarugal",
+        "category": "kleinstaedte",
+        "region": "Flammensenke",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Kleinstadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Kleinstadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PKS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Flammensenke/Kleinstaedte_Flammensenke.kml",
+        "source_record": 6,
+        "source_coordinates": "27.187213, 23.190659"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.187213,
+          23.190659
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Flammensenke/Kleinstaedte_Flammensenke.kml#7",
+      "properties": {
+        "Name": "Hakkagal",
+        "wiki_title": "Hakkagal",
+        "display_name": "Hakkagal",
+        "category": "kleinstaedte",
+        "region": "Flammensenke",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Kleinstadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Kleinstadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PKS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Flammensenke/Kleinstaedte_Flammensenke.kml",
+        "source_record": 7,
+        "source_coordinates": "29.868125, 24.149869"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.868125,
+          24.149869
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Flammensenke/Kleinstaedte_Flammensenke.kml#8",
+      "properties": {
+        "Name": "Zalongal",
+        "wiki_title": "Zalongal",
+        "display_name": "Zalongal",
+        "category": "kleinstaedte",
+        "region": "Flammensenke",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Kleinstadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Kleinstadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PKS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Flammensenke/Kleinstaedte_Flammensenke.kml",
+        "source_record": 8,
+        "source_coordinates": "30.950003, 26.047733"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.950003,
+          26.047733
+        ]
+      }
+    }
+  ]
+}

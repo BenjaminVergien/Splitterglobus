@@ -1,0 +1,790 @@
+{
+  "type": "FeatureCollection",
+  "source": "Local Splitterglobus settlement KML snapshot",
+  "license_reference": "http://www.splitterglobus.de/lizenz/",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/GrossstaedteLorakis.kml#1",
+      "properties": {
+        "Name": "Caleria",
+        "wiki_title": "Caleria",
+        "display_name": "Caleria",
+        "category": "grossstaedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 75000\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt-h",
+        "icon": "vektor/citys/icons/EGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/GrossstaedteLorakis.kml",
+        "source_record": 1,
+        "source_coordinates": "-24.843991, 32.808225"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -24.843991,
+          32.808225
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/GrossstaedteLorakis.kml#2",
+      "properties": {
+        "Name": "Sunnafest",
+        "wiki_title": "Sunnafest",
+        "display_name": "Sunnafest",
+        "category": "grossstaedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 44000\n<br>(75% Menschen, 25% Varge, 5% Alben)\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt-h",
+        "icon": "vektor/citys/icons/EGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/GrossstaedteLorakis.kml",
+        "source_record": 2,
+        "source_coordinates": "-13.151959, 29.230143"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.151959,
+          29.230143
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/GrossstaedteLorakis.kml#3",
+      "properties": {
+        "Name": "Beltin",
+        "wiki_title": "Beltin",
+        "display_name": "Beltin",
+        "category": "grossstaedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 28.000\n<br>(78% Menschen, 20% Gnome, 2% andere)\n<br></br><b>Abenteuer:</b></br><a href=\"http://www.splitterwiki.de/wiki/Brüchige Stimmen aus Schutt und Geröll\">Brüchige Stimmen aus Schutt und Geröll</a></br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt-h",
+        "icon": "vektor/citys/icons/EGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/GrossstaedteLorakis.kml",
+        "source_record": 3,
+        "source_coordinates": "-32.507245, 32.489421"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -32.507245,
+          32.489421
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/GrossstaedteLorakis.kml#4",
+      "properties": {
+        "Name": "Alaril",
+        "wiki_title": "Alaril",
+        "display_name": "Alaril",
+        "category": "grossstaedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 60000\n<br>Vindarai, einige Gesandte und Händler aus Mertalia und Pashtar\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt-h",
+        "icon": "vektor/citys/icons/EGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/GrossstaedteLorakis.kml",
+        "source_record": 4,
+        "source_coordinates": "-6.998795, 30.711901"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.998795,
+          30.711901
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/GrossstaedteLorakis.kml#5",
+      "properties": {
+        "Name": "Matandra",
+        "wiki_title": "Matandra",
+        "display_name": "Matandra",
+        "category": "grossstaedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 85000\n<br>(60% Menschen, 25% Zwerge, 8% Gnome, 5% Varge, 2% Alben)\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt-h",
+        "icon": "vektor/citys/icons/EGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/GrossstaedteLorakis.kml",
+        "source_record": 5,
+        "source_coordinates": "0.974306, 44.229898"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.974306,
+          44.229898
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/GrossstaedteLorakis.kml#6",
+      "properties": {
+        "Name": "Latian",
+        "wiki_title": "Latian",
+        "display_name": "Latian",
+        "category": "grossstaedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 30000\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt-h",
+        "icon": "vektor/citys/icons/EGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/GrossstaedteLorakis.kml",
+        "source_record": 6,
+        "source_coordinates": "46.321598, 31.674166"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.321598,
+          31.674166
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/GrossstaedteLorakis.kml#7",
+      "properties": {
+        "Name": "Aandhar",
+        "wiki_title": "Aandhar",
+        "display_name": "Aandhar",
+        "category": "grossstaedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 60.000\n<br>neben Alben vereinzelte Gesandte anderer Völker und der Waldbrut\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt-h",
+        "icon": "vektor/citys/icons/EGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/GrossstaedteLorakis.kml",
+        "source_record": 7,
+        "source_coordinates": "-2.429850,  8.193542"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.42985,
+          8.193542
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/GrossstaedteLorakis.kml#8",
+      "properties": {
+        "Name": "Guadapur",
+        "wiki_title": "Guadapur",
+        "display_name": "Guadapur",
+        "category": "grossstaedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 18000\n<br>überwiegend Menschen und Gnome\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt-h",
+        "icon": "vektor/citys/icons/EGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/GrossstaedteLorakis.kml",
+        "source_record": 8,
+        "source_coordinates": "30.187148,  5.550325"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.187148,
+          5.550325
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/GrossstaedteLorakis.kml#9",
+      "properties": {
+        "Name": "Khanbur",
+        "wiki_title": "Khanbur",
+        "display_name": "Khanbur",
+        "category": "grossstaedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 23000\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt-h",
+        "icon": "vektor/citys/icons/EGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/GrossstaedteLorakis.kml",
+        "source_record": 9,
+        "source_coordinates": "21.744206, 21.677789"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.744206,
+          21.677789
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/GrossstaedteLorakis.kml#10",
+      "properties": {
+        "Name": "Gulongal",
+        "wiki_title": "Gulongal",
+        "display_name": "Gulongal",
+        "category": "grossstaedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 56000\n<br>(vor allem Gulongis aus verschiedensten Sippen; ebenso Händler und Minderheiten aus Farukan, Kungaitan und den Nagasümpfen\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt-h",
+        "icon": "vektor/citys/icons/EGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/GrossstaedteLorakis.kml",
+        "source_record": 10,
+        "source_coordinates": "29.655556, 22.884677"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.655556,
+          22.884677
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/GrossstaedteLorakis.kml#11",
+      "properties": {
+        "Name": "Angalwan",
+        "wiki_title": "Angalwan",
+        "display_name": "Angalwan",
+        "category": "grossstaedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 95000\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt-h",
+        "icon": "vektor/citys/icons/EGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/GrossstaedteLorakis.kml",
+        "source_record": 11,
+        "source_coordinates": "34.063859, 24.608106"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.063859,
+          24.608106
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/GrossstaedteLorakis.kml#12",
+      "properties": {
+        "Name": "Altfeste",
+        "wiki_title": "Altfeste",
+        "display_name": "Altfeste",
+        "category": "grossstaedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 42000\n<br>(70% Zwerge, 20% Menschen, 10% andere)\n<br></br><b>Abenteuer:</b></br><a href=\"http://www.splitterwiki.de/wiki/Felsentief\">Felsentief</a></br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt-h",
+        "icon": "vektor/citys/icons/EGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/GrossstaedteLorakis.kml",
+        "source_record": 12,
+        "source_coordinates": "-37.694806, 39.808054"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -37.694806,
+          39.808054
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/GrossstaedteLorakis.kml#13",
+      "properties": {
+        "Name": "Kaltenwacht",
+        "wiki_title": "Kaltenwacht",
+        "display_name": "Kaltenwacht",
+        "category": "grossstaedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 28.000\n<br>(50% Menschen, 30% Zwerge, 20% andere)\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt-h",
+        "icon": "vektor/citys/icons/EGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/GrossstaedteLorakis.kml",
+        "source_record": 13,
+        "source_coordinates": "-34.490124, 38.305327"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -34.490124,
+          38.305327
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/GrossstaedteLorakis.kml#14",
+      "properties": {
+        "Name": "Harreburg",
+        "wiki_title": "Harreburg",
+        "display_name": "Harreburg",
+        "category": "grossstaedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 32000\n<br>60% Menschen, 20% Gnome, 10% Zwerge, 5% Alben, 5% Varge\n<br></br><b>Abenteuer:</b></br><a href=\"http://www.splitterwiki.de/wiki/Der Fluch der Hexenkönigin\">Der Fluch der Hexenkönigin</a> (Offiziell) </br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt-h",
+        "icon": "vektor/citys/icons/EGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/GrossstaedteLorakis.kml",
+        "source_record": 14,
+        "source_coordinates": "-18.898058,  36.646829"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -18.898058,
+          36.646829
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/GrossstaedteLorakis.kml#15",
+      "properties": {
+        "Name": "Dreybar",
+        "wiki_title": "Dreybar",
+        "display_name": "Dreybar",
+        "category": "grossstaedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 34000\n<br>73% Menschen, 8% Gnome, 7% Zwerge, 6% Alben und Varge\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt-h",
+        "icon": "vektor/citys/icons/EGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/GrossstaedteLorakis.kml",
+        "source_record": 15,
+        "source_coordinates": "-20.952499,36.258149"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -20.952499,
+          36.258149
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/GrossstaedteLorakis.kml#16",
+      "properties": {
+        "Name": "Arwingen",
+        "wiki_title": "Arwingen",
+        "display_name": "Arwingen",
+        "category": "grossstaedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 35000\n<br>(70% Menschen, 15% Gnome, 6% Zwerge, 5% Alben, 4% Varge)\n<br></br><b>Abenteuer:</b></br><a href=\"http://www.splitterwiki.de/wiki/Die Hütte im Sumpf\">Die Hütte im Sumpf</a></br><a href=\"http://www.splitterwiki.de/wiki/Das Geheimnis des Krähenwassers\">Das Geheimnis des Krähenwassers</a> (Offiziell) </br><a href=\"http://www.splitterwiki.de/wiki/Zwist der Geschwister\">Zwist der Geschwister</a> (Offiziell) </br><a href=\"http://www.splitterwiki.de/wiki/Die fantastisch-zauberhaften Stimmen aus dem Reich der Wipfelkönigin\">Die fantastisch-zauberhaften Stimmen aus dem Reich der Wipfelkönigin</a></br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt-h",
+        "icon": "vektor/citys/icons/EGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/GrossstaedteLorakis.kml",
+        "source_record": 16,
+        "source_coordinates": "-7.927381, 38.983818"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.927381,
+          38.983818
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/GrossstaedteLorakis.kml#17",
+      "properties": {
+        "Name": "Draborn",
+        "wiki_title": "Draborn",
+        "display_name": "Draborn",
+        "category": "grossstaedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 32000\n<br>(73% Menschen, 8% Alben, 7% Varge, je 6% Gnome und Zwerge)\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt-h",
+        "icon": "vektor/citys/icons/EGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/GrossstaedteLorakis.kml",
+        "source_record": 17,
+        "source_coordinates": "-11.107345, 41.803810"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -11.107345,
+          41.80381
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/GrossstaedteLorakis.kml#18",
+      "properties": {
+        "Name": "Sentatau",
+        "wiki_title": "Sentatau",
+        "display_name": "Sentatau",
+        "category": "grossstaedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 48000\n<br>überwiegend Menschen, recht hoher Anteil an Zwergen und Alben\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt_Asiatisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt_Asiatisch-h",
+        "icon": "vektor/citys/icons/FGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/GrossstaedteLorakis.kml",
+        "source_record": 18,
+        "source_coordinates": "27.031085, 47.596914"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.031085,
+          47.596914
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/GrossstaedteLorakis.kml#19",
+      "properties": {
+        "Name": "Kanluran",
+        "wiki_title": "Kanluran",
+        "display_name": "Kanluran",
+        "category": "grossstaedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 26000\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt_Asiatisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt_Asiatisch-h",
+        "icon": "vektor/citys/icons/FGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/GrossstaedteLorakis.kml",
+        "source_record": 19,
+        "source_coordinates": "21.111698, 42.838765"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.111698,
+          42.838765
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/GrossstaedteLorakis.kml#20",
+      "properties": {
+        "Name": "Esmoda",
+        "wiki_title": "Esmoda",
+        "display_name": "Esmoda",
+        "category": "grossstaedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 25000\n<br>Untote, wenige Hundert Lebende\n<br></br><b>Abenteuer:</b></br><a href=\"http://www.splitterwiki.de/wiki/Letzter Wille\">Letzter Wille</a> (Offiziell) </br></br><b>Szenario:</b></br><a href=\"http://www.splitterwiki.de/wiki/Splittermond: Die Musik - Das Booklet\">Splittermond: Die Musik - Das Booklet</a> (Offiziell) </br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt_Asiatisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt_Asiatisch-h",
+        "icon": "vektor/citys/icons/FGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/GrossstaedteLorakis.kml",
+        "source_record": 20,
+        "source_coordinates": "19.700654, 38.852018"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.700654,
+          38.852018
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/GrossstaedteLorakis.kml#21",
+      "properties": {
+        "Name": "Aktobar",
+        "wiki_title": "Aktobar",
+        "display_name": "Aktobar",
+        "category": "grossstaedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 25000\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/GrossstaedteLorakis.kml",
+        "source_record": 21,
+        "source_coordinates": "11.463297, 37.340300"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.463297,
+          37.3403
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/GrossstaedteLorakis.kml#22",
+      "properties": {
+        "Name": "Dushat",
+        "wiki_title": "Dushat",
+        "display_name": "Dushat",
+        "category": "grossstaedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 41000\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/GrossstaedteLorakis.kml",
+        "source_record": 22,
+        "source_coordinates": "21.558101,  30.098848"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.558101,
+          30.098848
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/GrossstaedteLorakis.kml#23",
+      "properties": {
+        "Name": "Ankhat",
+        "wiki_title": "Ankhat",
+        "display_name": "Ankhat",
+        "category": "grossstaedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 22000\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/GrossstaedteLorakis.kml",
+        "source_record": 23,
+        "source_coordinates": "19.424241, 28.074952"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.424241,
+          28.074952
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/GrossstaedteLorakis.kml#24",
+      "properties": {
+        "Name": "Shunsarid",
+        "wiki_title": "Shunsarid",
+        "display_name": "Shunsarid",
+        "category": "grossstaedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 47000\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/GrossstaedteLorakis.kml",
+        "source_record": 24,
+        "source_coordinates": "15.320923,  25.244600"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.320923,
+          25.2446
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/GrossstaedteLorakis.kml#25",
+      "properties": {
+        "Name": "Nahashtab",
+        "wiki_title": "Nahashtab",
+        "display_name": "Nahashtab",
+        "category": "grossstaedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 36000\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/GrossstaedteLorakis.kml",
+        "source_record": 25,
+        "source_coordinates": "10.361806, 25.385535"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.361806,
+          25.385535
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/GrossstaedteLorakis.kml#26",
+      "properties": {
+        "Name": "Abshaanbir",
+        "wiki_title": "Abshaanbir",
+        "display_name": "Abshaanbir",
+        "category": "grossstaedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 45000\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/GrossstaedteLorakis.kml",
+        "source_record": 26,
+        "source_coordinates": "8.135780,28.875150"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.13578,
+          28.87515
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/GrossstaedteLorakis.kml#27",
+      "properties": {
+        "Name": "Isafest",
+        "wiki_title": "Isafest",
+        "display_name": "Isafest",
+        "category": "grossstaedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 31000\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt-h",
+        "icon": "vektor/citys/icons/EGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/GrossstaedteLorakis.kml",
+        "source_record": 27,
+        "source_coordinates": "-19.729127, 24.358062"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -19.729127,
+          24.358062
+        ]
+      }
+    }
+  ]
+}

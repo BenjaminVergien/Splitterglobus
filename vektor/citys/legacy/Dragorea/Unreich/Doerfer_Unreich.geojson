@@ -1,0 +1,616 @@
+{
+  "type": "FeatureCollection",
+  "source": "Local Splitterglobus settlement KML snapshot",
+  "license_reference": "http://www.splitterglobus.de/lizenz/",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Unreich/Doerfer_Unreich.kml#1",
+      "properties": {
+        "Name": "Seehus",
+        "wiki_title": "Seehus",
+        "display_name": "Seehus",
+        "category": "doerfer",
+        "region": "Unreich",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Dorf-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Dorf-h",
+        "icon": "vektor/citys/icons/ET.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Unreich/Doerfer_Unreich.kml",
+        "source_record": 1,
+        "source_coordinates": "-24.770547,35.780155"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -24.770547,
+          35.780155
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Unreich/Doerfer_Unreich.kml#2",
+      "properties": {
+        "Name": "Spießhain",
+        "wiki_title": "Spießhain",
+        "display_name": "Spießhain",
+        "category": "doerfer",
+        "region": "Unreich",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Dorf-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Dorf-h",
+        "icon": "vektor/citys/icons/ET.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Unreich/Doerfer_Unreich.kml",
+        "source_record": 2,
+        "source_coordinates": "-25.686279, 36.190105"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -25.686279,
+          36.190105
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Unreich/Doerfer_Unreich.kml#3",
+      "properties": {
+        "Name": "Frystatt",
+        "wiki_title": "Frystatt",
+        "display_name": "Frystatt",
+        "category": "doerfer",
+        "region": "Unreich",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Dorf-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Dorf-h",
+        "icon": "vektor/citys/icons/ET.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Unreich/Doerfer_Unreich.kml",
+        "source_record": 3,
+        "source_coordinates": "-24.672399, 36.529264"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -24.672399,
+          36.529264
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Unreich/Doerfer_Unreich.kml#4",
+      "properties": {
+        "Name": "Zweiranken",
+        "wiki_title": "Zweiranken",
+        "display_name": "Zweiranken",
+        "category": "doerfer",
+        "region": "Unreich",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Dorf-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Dorf-h",
+        "icon": "vektor/citys/icons/ET.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Unreich/Doerfer_Unreich.kml",
+        "source_record": 4,
+        "source_coordinates": "-25.061604, 37.260085"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -25.061604,
+          37.260085
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Unreich/Doerfer_Unreich.kml#5",
+      "properties": {
+        "Name": "Myrquell",
+        "wiki_title": "Myrquell",
+        "display_name": "Myrquell",
+        "category": "doerfer",
+        "region": "Unreich",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Dorf-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Dorf-h",
+        "icon": "vektor/citys/icons/ET.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Unreich/Doerfer_Unreich.kml",
+        "source_record": 5,
+        "source_coordinates": "-25.295197, 37.593442"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -25.295197,
+          37.593442
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Unreich/Doerfer_Unreich.kml#6",
+      "properties": {
+        "Name": "Fort Farnisch",
+        "wiki_title": "Fort Farnisch",
+        "display_name": "Fort Farnisch",
+        "category": "doerfer",
+        "region": "Unreich",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Dorf-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Dorf-h",
+        "icon": "vektor/citys/icons/ET.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Unreich/Doerfer_Unreich.kml",
+        "source_record": 6,
+        "source_coordinates": "-26.738784, 36.024713"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -26.738784,
+          36.024713
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Unreich/Doerfer_Unreich.kml#7",
+      "properties": {
+        "Name": "Klippwart",
+        "wiki_title": "Klippwart",
+        "display_name": "Klippwart",
+        "category": "doerfer",
+        "region": "Unreich",
+        "description": "<b>Bevölkerung:</b> 200\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Dorf-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Dorf-h",
+        "icon": "vektor/citys/icons/ET.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Unreich/Doerfer_Unreich.kml",
+        "source_record": 7,
+        "source_coordinates": "-33.046581, 36.700227"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -33.046581,
+          36.700227
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Unreich/Doerfer_Unreich.kml#8",
+      "properties": {
+        "Name": "Durling",
+        "wiki_title": "Durling",
+        "display_name": "Durling",
+        "category": "doerfer",
+        "region": "Unreich",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Dorf-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Dorf-h",
+        "icon": "vektor/citys/icons/ET.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Unreich/Doerfer_Unreich.kml",
+        "source_record": 8,
+        "source_coordinates": "-35.483245, 38.907159"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.483245,
+          38.907159
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Unreich/Doerfer_Unreich.kml#9",
+      "properties": {
+        "Name": "Storosch",
+        "wiki_title": "Storosch",
+        "display_name": "Storosch",
+        "category": "doerfer",
+        "region": "Unreich",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Dorf-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Dorf-h",
+        "icon": "vektor/citys/icons/ET.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Unreich/Doerfer_Unreich.kml",
+        "source_record": 9,
+        "source_coordinates": "-35.286783, 39.730156"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.286783,
+          39.730156
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Unreich/Doerfer_Unreich.kml#10",
+      "properties": {
+        "Name": "Schattenufer",
+        "wiki_title": "Schattenufer",
+        "display_name": "Schattenufer",
+        "category": "doerfer",
+        "region": "Unreich",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Dorf-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Dorf-h",
+        "icon": "vektor/citys/icons/ET.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Unreich/Doerfer_Unreich.kml",
+        "source_record": 10,
+        "source_coordinates": "-34.794602, 40.292041"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -34.794602,
+          40.292041
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Unreich/Doerfer_Unreich.kml#11",
+      "properties": {
+        "Name": "Schwefeltal",
+        "wiki_title": "Schwefeltal",
+        "display_name": "Schwefeltal",
+        "category": "doerfer",
+        "region": "Unreich",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Dorf-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Dorf-h",
+        "icon": "vektor/citys/icons/ET.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Unreich/Doerfer_Unreich.kml",
+        "source_record": 11,
+        "source_coordinates": "-33.542646, 41.143236"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -33.542646,
+          41.143236
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Unreich/Doerfer_Unreich.kml#12",
+      "properties": {
+        "Name": "Norrwick",
+        "wiki_title": "Norrwick",
+        "display_name": "Norrwick",
+        "category": "doerfer",
+        "region": "Unreich",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Dorf-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Dorf-h",
+        "icon": "vektor/citys/icons/ET.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Unreich/Doerfer_Unreich.kml",
+        "source_record": 12,
+        "source_coordinates": "-35.229622, 42.884108"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.229622,
+          42.884108
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Unreich/Doerfer_Unreich.kml#13",
+      "properties": {
+        "Name": "Wodrahuis",
+        "wiki_title": "Wodrahuis",
+        "display_name": "Wodrahuis",
+        "category": "doerfer",
+        "region": "Unreich",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Dorf-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Dorf-h",
+        "icon": "vektor/citys/icons/ET.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Unreich/Doerfer_Unreich.kml",
+        "source_record": 13,
+        "source_coordinates": "-27.405012, 43.050545"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -27.405012,
+          43.050545
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Unreich/Doerfer_Unreich.kml#14",
+      "properties": {
+        "Name": "Stanith",
+        "wiki_title": "Stanith",
+        "display_name": "Stanith",
+        "category": "doerfer",
+        "region": "Unreich",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Dorf-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Dorf-h",
+        "icon": "vektor/citys/icons/ET.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Unreich/Doerfer_Unreich.kml",
+        "source_record": 14,
+        "source_coordinates": "-26.131581, 42.410656"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -26.131581,
+          42.410656
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Unreich/Doerfer_Unreich.kml#15",
+      "properties": {
+        "Name": "Suthwyck",
+        "wiki_title": "Suthwyck",
+        "display_name": "Suthwyck",
+        "category": "doerfer",
+        "region": "Unreich",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Dorf-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Dorf-h",
+        "icon": "vektor/citys/icons/ET.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Unreich/Doerfer_Unreich.kml",
+        "source_record": 15,
+        "source_coordinates": "-25.451611, 41.284504"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -25.451611,
+          41.284504
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Unreich/Doerfer_Unreich.kml#16",
+      "properties": {
+        "Name": "Dracaham",
+        "wiki_title": "Dracaham",
+        "display_name": "Dracaham",
+        "category": "doerfer",
+        "region": "Unreich",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Dorf-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Dorf-h",
+        "icon": "vektor/citys/icons/ET.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Unreich/Doerfer_Unreich.kml",
+        "source_record": 16,
+        "source_coordinates": "-27.711709, 42.273120"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -27.711709,
+          42.27312
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Unreich/Doerfer_Unreich.kml#17",
+      "properties": {
+        "Name": "Drakby",
+        "wiki_title": "Drakby",
+        "display_name": "Drakby",
+        "category": "doerfer",
+        "region": "Unreich",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Dorf-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Dorf-h",
+        "icon": "vektor/citys/icons/ET.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Unreich/Doerfer_Unreich.kml",
+        "source_record": 17,
+        "source_coordinates": "-24.536991, 39.314565"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -24.536991,
+          39.314565
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Unreich/Doerfer_Unreich.kml#18",
+      "properties": {
+        "Name": "Trutzstedt",
+        "wiki_title": "Trutzstedt",
+        "display_name": "Trutzstedt",
+        "category": "doerfer",
+        "region": "Unreich",
+        "description": "<b>Bevölkerung:</b> 500\n<br></br><b>Abenteuer:</b></br><a href=\"http://www.splitterwiki.de/wiki/Die lange Wacht\">Die lange Wacht</a> (Offiziell) </br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Dorf-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Dorf-h",
+        "icon": "vektor/citys/icons/ET.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Unreich/Doerfer_Unreich.kml",
+        "source_record": 18,
+        "source_coordinates": "-25.234431, 38.844949"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -25.234431,
+          38.844949
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Unreich/Doerfer_Unreich.kml#19",
+      "properties": {
+        "Name": "Angerod",
+        "wiki_title": "Angerod",
+        "display_name": "Angerod",
+        "category": "doerfer",
+        "region": "Unreich",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Dorf-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Dorf-h",
+        "icon": "vektor/citys/icons/ET.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Unreich/Doerfer_Unreich.kml",
+        "source_record": 19,
+        "source_coordinates": "-24.848240, 39.948893"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -24.84824,
+          39.948893
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Unreich/Doerfer_Unreich.kml#20",
+      "properties": {
+        "Name": "Zinnblick",
+        "wiki_title": "Zinnblick",
+        "display_name": "Zinnblick",
+        "category": "doerfer",
+        "region": "Unreich",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Dorf-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Dorf-h",
+        "icon": "vektor/citys/icons/ET.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Unreich/Doerfer_Unreich.kml",
+        "source_record": 20,
+        "source_coordinates": "-27.460099, 40.670043"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -27.460099,
+          40.670043
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Unreich/Doerfer_Unreich.kml#21",
+      "properties": {
+        "Name": "Valsana",
+        "wiki_title": "Valsana",
+        "display_name": "Valsana",
+        "category": "doerfer",
+        "region": "Unreich",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Dorf-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Dorf-h",
+        "icon": "vektor/citys/icons/ET.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Unreich/Doerfer_Unreich.kml",
+        "source_record": 21,
+        "source_coordinates": "-29.830168, 35.337174"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -29.830168,
+          35.337174
+        ]
+      }
+    }
+  ]
+}

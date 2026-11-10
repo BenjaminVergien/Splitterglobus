@@ -1,0 +1,94 @@
+{
+  "type": "FeatureCollection",
+  "source": "Local Splitterglobus settlement KML snapshot",
+  "license_reference": "http://www.splitterglobus.de/lizenz/",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Surmarkar/Doerfer_Surmarkar.kml#1",
+      "properties": {
+        "Name": "Ranrukar",
+        "wiki_title": "Ranrukar",
+        "display_name": "Ranrukar",
+        "category": "doerfer",
+        "region": "Surmarkar",
+        "description": "<b>Bevölkerung:</b> 200\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Dorf-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Dorf-h",
+        "icon": "vektor/citys/icons/ET.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Surmarkar/Doerfer_Surmarkar.kml",
+        "source_record": 1,
+        "source_coordinates": "6.628385, 23.105360"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.628385,
+          23.10536
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Surmarkar/Doerfer_Surmarkar.kml#2",
+      "properties": {
+        "Name": "Ma'an Jadar",
+        "wiki_title": "Ma'an Jadar",
+        "display_name": "Ma'an Jadar",
+        "category": "doerfer",
+        "region": "Surmarkar",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Dorf-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Dorf-h",
+        "icon": "vektor/citys/icons/ET.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Surmarkar/Doerfer_Surmarkar.kml",
+        "source_record": 2,
+        "source_coordinates": "3.721573, 25.283062"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.721573,
+          25.283062
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Surmarkar/Doerfer_Surmarkar.kml#3",
+      "properties": {
+        "Name": "Scharwalls Oase",
+        "wiki_title": "Scharwalls Oase",
+        "display_name": "Scharwalls Oase",
+        "category": "doerfer",
+        "region": "Surmarkar",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Dorf-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Dorf-h",
+        "icon": "vektor/citys/icons/ET.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Surmarkar/Doerfer_Surmarkar.kml",
+        "source_record": 3,
+        "source_coordinates": "-0.436337, 25.959894"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.436337,
+          25.959894
+        ]
+      }
+    }
+  ]
+}

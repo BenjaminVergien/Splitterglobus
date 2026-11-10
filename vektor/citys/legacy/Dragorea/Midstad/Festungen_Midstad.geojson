@@ -1,0 +1,65 @@
+{
+  "type": "FeatureCollection",
+  "source": "Local Splitterglobus settlement KML snapshot",
+  "license_reference": "http://www.splitterglobus.de/lizenz/",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Midstad/Festungen_Midstad.kml#1",
+      "properties": {
+        "Name": "Salurwacht",
+        "wiki_title": "Salurwacht",
+        "display_name": "Salurwacht",
+        "category": "festungen",
+        "region": "Midstad",
+        "description": "<b>Bevölkerung:</b> 1000000\n<br>(60% Menschen, je 10% Gnome, Zwerge, Alben und Varge)\n<br></br><b>Abenteuer:</b></br><a href=\"http://www.splitterwiki.de/wiki/Das Grabmal des Königs\">Das Grabmal des Königs</a></br><a href=\"http://www.splitterwiki.de/wiki/Der Fluch der Hexenkönigin\">Der Fluch der Hexenkönigin</a> (Offiziell) </br><a href=\"http://www.splitterwiki.de/wiki/Ein Funke Mut\">Ein Funke Mut</a> (Offiziell) </br><a href=\"http://www.splitterwiki.de/wiki/In Feindschaft verbunden\">In Feindschaft verbunden</a> (Offiziell) </br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung-h",
+        "icon": "vektor/citys/icons/EF.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Midstad/Festungen_Midstad.kml",
+        "source_record": 1,
+        "source_coordinates": "-18.072813, 32.086758"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -18.072813,
+          32.086758
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Midstad/Festungen_Midstad.kml#2",
+      "properties": {
+        "Name": "Myrberka",
+        "wiki_title": "Myrberka",
+        "display_name": "Myrberka",
+        "category": "festungen",
+        "region": "Midstad",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festunggrossstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festunggrossstadt-h",
+        "icon": "vektor/citys/icons/EBGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Midstad/Festungen_Midstad.kml",
+        "source_record": 2,
+        "source_coordinates": "-18.106217, 31.562232"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -18.106217,
+          31.562232
+        ]
+      }
+    }
+  ]
+}

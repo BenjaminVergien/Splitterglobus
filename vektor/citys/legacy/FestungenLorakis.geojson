@@ -1,0 +1,152 @@
+{
+  "type": "FeatureCollection",
+  "source": "Local Splitterglobus settlement KML snapshot",
+  "license_reference": "http://www.splitterglobus.de/lizenz/",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/FestungenLorakis.kml#1",
+      "properties": {
+        "Name": "Aldentrutz",
+        "wiki_title": "Aldentrutz",
+        "display_name": "Aldentrutz",
+        "category": "festungen",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 500\n<br>(200 Termarker, 300 Bewaffnete aus Nyrdfing und Tir Durghachan)\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festunggross-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festunggross-h",
+        "icon": "vektor/citys/icons/EF.png",
+        "source": "Lorakis/Staedte/Siedlungen/FestungenLorakis.kml",
+        "source_record": 1,
+        "source_coordinates": "-15.714199, 21.181306"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.714199,
+          21.181306
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/FestungenLorakis.kml#2",
+      "properties": {
+        "Name": "Wüstentrutz",
+        "wiki_title": "Wüstentrutz",
+        "display_name": "Wüstentrutz",
+        "category": "festungen",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 6500\n<br>(etwa 3.500 Furgand, 1.500 Tarr, 1 000 Dämmeralben und 500 Einwohner anderer Kulturen; 55% Zwerge, 20% Varge, 15% Alben, 10% Menschen)\n<br></br><b>Abenteuer:</b></br><a href=\"http://www.splitterwiki.de/wiki/Der Quell des Lebens\">Der Quell des Lebens</a> (Offiziell) </br><a href=\"http://www.splitterwiki.de/wiki/Der Abgrund\">Der Abgrund</a> (Offiziell) </br><a href=\"http://www.splitterwiki.de/wiki/Auf Abwegen\">Auf Abwegen</a> (Offiziell) </br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festunggross-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festunggross-h",
+        "icon": "vektor/citys/icons/EF.png",
+        "source": "Lorakis/Staedte/Siedlungen/FestungenLorakis.kml",
+        "source_record": 2,
+        "source_coordinates": "1.470039, 14.454820"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.470039,
+          14.45482
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/FestungenLorakis.kml#3",
+      "properties": {
+        "Name": "Vangaras Faust",
+        "wiki_title": "Vangaras Faust",
+        "display_name": "Vangaras Faust",
+        "category": "festungen",
+        "region": "Lorakis",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung-h",
+        "icon": "vektor/citys/icons/EF.png",
+        "source": "Lorakis/Staedte/Siedlungen/FestungenLorakis.kml",
+        "source_record": 3,
+        "source_coordinates": "-10.056821, 41.714365"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.056821,
+          41.714365
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/FestungenLorakis.kml#4",
+      "properties": {
+        "Name": "Nirdaluk",
+        "wiki_title": "Nirdaluk",
+        "display_name": "Nirdaluk",
+        "category": "festungen",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 15000\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung_Orientalisch-h",
+        "icon": "vektor/citys/icons/PFG.png",
+        "source": "Lorakis/Staedte/Siedlungen/FestungenLorakis.kml",
+        "source_record": 4,
+        "source_coordinates": "22.467489, 27.124788"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.467489,
+          27.124788
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/FestungenLorakis.kml#5",
+      "properties": {
+        "Name": "Dhurul-Bataar",
+        "wiki_title": "Dhurul-Bataar",
+        "display_name": "Dhurul-Bataar",
+        "category": "festungen",
+        "region": "Lorakis",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung_Orientalisch-h",
+        "icon": "vektor/citys/icons/PFG.png",
+        "source": "Lorakis/Staedte/Siedlungen/FestungenLorakis.kml",
+        "source_record": 5,
+        "source_coordinates": "11.845813, 40.135702"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.845813,
+          40.135702
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,500 @@
+{
+  "type": "FeatureCollection",
+  "source": "Local Splitterglobus settlement KML snapshot",
+  "license_reference": "http://www.splitterglobus.de/lizenz/",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/MetropolenLorakis.kml#1",
+      "properties": {
+        "Name": "Ultia",
+        "wiki_title": "Ultia",
+        "display_name": "Ultia",
+        "category": "metropolen",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 215000\n<br>(79% Menschen, 12% Zwerge, 9% andere)\n<br></br><b>Szenario:</b></br><a href=\"http://www.splitterwiki.de/wiki/Bestie vom Gévaudan\">Bestie vom Gévaudan</a></br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Metropole-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Metropole-h",
+        "icon": "vektor/citys/icons/EM.png",
+        "source": "Lorakis/Staedte/Siedlungen/MetropolenLorakis.kml",
+        "source_record": 1,
+        "source_coordinates": "-23.494289, 30.303043"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -23.494289,
+          30.303043
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/MetropolenLorakis.kml#2",
+      "properties": {
+        "Name": "Ioria",
+        "wiki_title": "Ioria",
+        "display_name": "Ioria",
+        "category": "metropolen",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 1100000\n<br></br><b>Abenteuer:</b></br><a href=\"http://www.splitterwiki.de/wiki/Die Schale des Eughos\">Die Schale des Eughos</a></br><a href=\"http://www.splitterwiki.de/wiki/Pashtarische Päckchen\">Pashtarische Päckchen</a> (Offiziell) </br><a href=\"http://www.splitterwiki.de/wiki/Tiefrote Straßen\">Tiefrote Straßen</a></br><a href=\"http://www.splitterwiki.de/wiki/Verheerte Bedrohung\">Verheerte Bedrohung</a></br><a href=\"http://www.splitterwiki.de/wiki/Der Fluch der Hexenkönigin\">Der Fluch der Hexenkönigin</a> (Offiziell) </br></br><b>Szenario:</b></br><a href=\"http://www.splitterwiki.de/wiki/Die 7 Splitter Kampagne\">Die 7 Splitter Kampagne</a></br><a href=\"http://www.splitterwiki.de/wiki/Splittermond: Die Musik - Das Booklet\">Splittermond: Die Musik - Das Booklet</a> (Offiziell) </br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Metropole-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Metropole-h",
+        "icon": "vektor/citys/icons/EM.png",
+        "source": "Lorakis/Staedte/Siedlungen/MetropolenLorakis.kml",
+        "source_record": 2,
+        "source_coordinates": "0.007934,  32.886223"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.007934,
+          32.886223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/MetropolenLorakis.kml#3",
+      "properties": {
+        "Name": "Drevilna",
+        "wiki_title": "Drevilna",
+        "display_name": "Drevilna",
+        "category": "metropolen",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 125000\n<br>davon etwa 6.800 Zwerge, 5.500 Gnome, 2.500 Varge und 2.000 Alben; Rattlinge in den Felsen unter der Stadt\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Metropole-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Metropole-h",
+        "icon": "vektor/citys/icons/EM.png",
+        "source": "Lorakis/Staedte/Siedlungen/MetropolenLorakis.kml",
+        "source_record": 3,
+        "source_coordinates": "-7.209619,  33.022986"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.209619,
+          33.022986
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/MetropolenLorakis.kml#4",
+      "properties": {
+        "Name": "Siprangu",
+        "wiki_title": "Siprangu",
+        "display_name": "Siprangu",
+        "category": "metropolen",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 250000\n<br>(bunt gemischt)\n<br></br><b>Abenteuer:</b></br><a href=\"http://www.splitterwiki.de/wiki/Auf den Spuren der Schildkröte\">Auf den Spuren der Schildkröte</a></br></br><b>Szenario:</b></br><a href=\"http://www.splitterwiki.de/wiki/Der Fluch der Naga\">Der Fluch der Naga</a></br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Metropole-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Metropole-h",
+        "icon": "vektor/citys/icons/EM.png",
+        "source": "Lorakis/Staedte/Siedlungen/MetropolenLorakis.kml",
+        "source_record": 4,
+        "source_coordinates": "41.321954,   10.097424"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.321954,
+          10.097424
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/MetropolenLorakis.kml#5",
+      "properties": {
+        "Name": "Sampera",
+        "wiki_title": "Sampera",
+        "display_name": "Sampera",
+        "category": "metropolen",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 190000\n<br>60% Menschen, 16% Zwerge, 14% Alben, 8% Gnome, 2% Varge\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Metropole-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Metropole-h",
+        "icon": "vektor/citys/icons/EM.png",
+        "source": "Lorakis/Staedte/Siedlungen/MetropolenLorakis.kml",
+        "source_record": 5,
+        "source_coordinates": "-1.813841, 41.105243"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.813841,
+          41.105243
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/MetropolenLorakis.kml#6",
+      "properties": {
+        "Name": "Senrai",
+        "wiki_title": "Senrai",
+        "display_name": "Senrai",
+        "category": "metropolen",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 120000\n<br>(90 % Alben, 10 % Sonstige)\n<br></br><b>Abenteuer:</b></br><a href=\"http://www.splitterwiki.de/wiki/Die Seidene Stadt\">Die Seidene Stadt</a> (Offiziell) </br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Metropole-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Metropole-h",
+        "icon": "vektor/citys/icons/EM.png",
+        "source": "Lorakis/Staedte/Siedlungen/MetropolenLorakis.kml",
+        "source_record": 6,
+        "source_coordinates": "37.865393, 40.325834"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.865393,
+          40.325834
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/MetropolenLorakis.kml#7",
+      "properties": {
+        "Name": "Umkämpfter Pfad",
+        "wiki_title": "Umkämpfter Pfad",
+        "display_name": "Umkämpfter Pfad",
+        "category": "mondtore",
+        "region": "Lorakis",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Bogenblau-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Bogenblau-h",
+        "icon": "vektor/citys/icons/Bogenblau.png",
+        "source": "Lorakis/Staedte/Siedlungen/MetropolenLorakis.kml",
+        "source_record": 7,
+        "source_coordinates": "-15.705042, 21.288645"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.705042,
+          21.288645
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/MetropolenLorakis.kml#8",
+      "properties": {
+        "Name": "Umkämpfter Pfad",
+        "wiki_title": "Umkämpfter Pfad",
+        "display_name": "Umkämpfter Pfad",
+        "category": "mondtore",
+        "region": "Lorakis",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Bogenblau-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Bogenblau-h",
+        "icon": "vektor/citys/icons/Bogenblau.png",
+        "source": "Lorakis/Staedte/Siedlungen/MetropolenLorakis.kml",
+        "source_record": 8,
+        "source_coordinates": "-25.838456, 47.480329"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -25.838456,
+          47.480329
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/MetropolenLorakis.kml#9",
+      "properties": {
+        "Name": "Wildwechsel",
+        "wiki_title": "Wildwechsel",
+        "display_name": "Wildwechsel",
+        "category": "mondtore",
+        "region": "Lorakis",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Bogengrau-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Bogengrau-h",
+        "icon": "vektor/citys/icons/BogenGrau.png",
+        "source": "Lorakis/Staedte/Siedlungen/MetropolenLorakis.kml",
+        "source_record": 9,
+        "source_coordinates": "22.256592, 10.052065"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.256592,
+          10.052065
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/MetropolenLorakis.kml#10",
+      "properties": {
+        "Name": "Wildwechsel",
+        "wiki_title": "Wildwechsel",
+        "display_name": "Wildwechsel",
+        "category": "mondtore",
+        "region": "Lorakis",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Bogengrau-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Bogengrau-h",
+        "icon": "vektor/citys/icons/BogenGrau.png",
+        "source": "Lorakis/Staedte/Siedlungen/MetropolenLorakis.kml",
+        "source_record": 10,
+        "source_coordinates": "-9.192752, 55.704623"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.192752,
+          55.704623
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/MetropolenLorakis.kml#11",
+      "properties": {
+        "Name": "Seidenstrasse",
+        "wiki_title": "Seidenstrasse",
+        "display_name": "Seidenstrasse",
+        "category": "mondtore",
+        "region": "Lorakis",
+        "description": "</br><b>Abenteuer:</b></br><a href=\"http://www.splitterwiki.de/wiki/Der Schatten von Palitan\">Der Schatten von Palitan</a> (Offiziell) </br></br><b>Szenario:</b></br><a href=\"http://www.splitterwiki.de/wiki/Neulich auf der Seidenstraße…\">Neulich auf der Seidenstraße…</a></br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Bogengruen-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Bogengruen-h",
+        "icon": "vektor/citys/icons/Bogengruen.png",
+        "source": "Lorakis/Staedte/Siedlungen/MetropolenLorakis.kml",
+        "source_record": 11,
+        "source_coordinates": "-16.773406, 40.595740"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.773406,
+          40.59574
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/MetropolenLorakis.kml#12",
+      "properties": {
+        "Name": "Seidenstrasse",
+        "wiki_title": "Seidenstrasse",
+        "display_name": "Seidenstrasse",
+        "category": "mondtore",
+        "region": "Lorakis",
+        "description": "</br><b>Abenteuer:</b></br><a href=\"http://www.splitterwiki.de/wiki/Der Schatten von Palitan\">Der Schatten von Palitan</a> (Offiziell) </br></br><b>Szenario:</b></br><a href=\"http://www.splitterwiki.de/wiki/Neulich auf der Seidenstraße…\">Neulich auf der Seidenstraße…</a></br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Bogengruen-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Bogengruen-h",
+        "icon": "vektor/citys/icons/Bogengruen.png",
+        "source": "Lorakis/Staedte/Siedlungen/MetropolenLorakis.kml",
+        "source_record": 12,
+        "source_coordinates": "39.081203, 42.453524"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.081203,
+          42.453524
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/MetropolenLorakis.kml#13",
+      "properties": {
+        "Name": "Pfad der Sehenden",
+        "wiki_title": "Pfad der Sehenden",
+        "display_name": "Pfad der Sehenden",
+        "category": "mondtore",
+        "region": "Lorakis",
+        "description": "</br><b>Abenteuer:</b></br><a href=\"http://www.splitterwiki.de/wiki/Auf Abwegen\">Auf Abwegen</a> (Offiziell) </br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Bogenorange-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Bogenorange-h",
+        "icon": "vektor/citys/icons/BogenOrange.png",
+        "source": "Lorakis/Staedte/Siedlungen/MetropolenLorakis.kml",
+        "source_record": 13,
+        "source_coordinates": "1.496712, 14.748564"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.496712,
+          14.748564
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/MetropolenLorakis.kml#14",
+      "properties": {
+        "Name": "Pfad der Sehenden",
+        "wiki_title": "Pfad der Sehenden",
+        "display_name": "Pfad der Sehenden",
+        "category": "mondtore",
+        "region": "Lorakis",
+        "description": "</br><b>Abenteuer:</b></br><a href=\"http://www.splitterwiki.de/wiki/Auf Abwegen\">Auf Abwegen</a> (Offiziell) </br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Bogenorange-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Bogenorange-h",
+        "icon": "vektor/citys/icons/BogenOrange.png",
+        "source": "Lorakis/Staedte/Siedlungen/MetropolenLorakis.kml",
+        "source_record": 14,
+        "source_coordinates": "-37.695908, 39.825562"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -37.695908,
+          39.825562
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/MetropolenLorakis.kml#15",
+      "properties": {
+        "Name": "Ultia",
+        "wiki_title": "Ultia",
+        "display_name": "Ultia",
+        "category": "mondtore",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 215000\n<br>(79% Menschen, 12% Zwerge, 9% andere)\n<br></br><b>Szenario:</b></br><a href=\"http://www.splitterwiki.de/wiki/Bestie vom Gévaudan\">Bestie vom Gévaudan</a></br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Bogenweiss-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Bogenweiss-h",
+        "icon": "vektor/citys/icons/Bogenweiss.png",
+        "source": "Lorakis/Staedte/Siedlungen/MetropolenLorakis.kml",
+        "source_record": 15,
+        "source_coordinates": "-23.499408, 30.327823"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -23.499408,
+          30.327823
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/MetropolenLorakis.kml#16",
+      "properties": {
+        "Name": "Orakelpfad",
+        "wiki_title": "Orakelpfad",
+        "display_name": "Orakelpfad",
+        "category": "mondtore",
+        "region": "Lorakis",
+        "description": "</br><b>Abenteuer:</b></br><a href=\"http://www.splitterwiki.de/wiki/Auf den Spuren der Schildkröte\">Auf den Spuren der Schildkröte</a></br><a href=\"http://www.splitterwiki.de/wiki/Der Fluch der Hexenkönigin\">Der Fluch der Hexenkönigin</a> (Offiziell) </br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Bogengelb-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Bogengelb-h",
+        "icon": "vektor/citys/icons/Bogengelb.png",
+        "source": "Lorakis/Staedte/Siedlungen/MetropolenLorakis.kml",
+        "source_record": 16,
+        "source_coordinates": "0.011699, 32.888922"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.011699,
+          32.888922
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/MetropolenLorakis.kml#17",
+      "properties": {
+        "Name": "Orakelpfad",
+        "wiki_title": "Orakelpfad",
+        "display_name": "Orakelpfad",
+        "category": "mondtore",
+        "region": "Lorakis",
+        "description": "</br><b>Abenteuer:</b></br><a href=\"http://www.splitterwiki.de/wiki/Auf den Spuren der Schildkröte\">Auf den Spuren der Schildkröte</a></br><a href=\"http://www.splitterwiki.de/wiki/Der Fluch der Hexenkönigin\">Der Fluch der Hexenkönigin</a> (Offiziell) </br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Bogengelb-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Bogengelb-h",
+        "icon": "vektor/citys/icons/Bogengelb.png",
+        "source": "Lorakis/Staedte/Siedlungen/MetropolenLorakis.kml",
+        "source_record": 17,
+        "source_coordinates": "41.319003, 10.110000"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.319003,
+          10.11
+        ]
+      }
+    }
+  ]
+}

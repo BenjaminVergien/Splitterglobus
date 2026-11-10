@@ -1,0 +1,790 @@
+{
+  "type": "FeatureCollection",
+  "source": "Local Splitterglobus settlement KML snapshot",
+  "license_reference": "http://www.splitterglobus.de/lizenz/",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Staedte_Farukan.kml#1",
+      "properties": {
+        "Name": "Daraanshir",
+        "wiki_title": "Daraanshir",
+        "display_name": "Daraanshir",
+        "category": "staedte",
+        "region": "Farukan",
+        "description": "11,2 Millionen Farukanis (70% Menschen, 17% Varge, 5% Zwerge, je 4% Alben und Gnome), 900.000 gnomische Keshabid, 900.000 Badashiris in Badashan, 450.000 Dalmarier in Shahandir, einige Zehntausend Tarr im Grenzgebiet zur Surmakar, einige Tausend Feuerläufer im Grenzgebiet zur Flammensenke\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Staedte_Farukan.kml",
+        "source_record": 1,
+        "source_coordinates": "3.334925, 31.776598"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.334925,
+          31.776598
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Staedte_Farukan.kml#2",
+      "properties": {
+        "Name": "Kiahanaar",
+        "wiki_title": "Kiahanaar",
+        "display_name": "Kiahanaar",
+        "category": "staedte",
+        "region": "Farukan",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Staedte_Farukan.kml",
+        "source_record": 2,
+        "source_coordinates": "4.836599, 30.880959"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.836599,
+          30.880959
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Staedte_Farukan.kml#3",
+      "properties": {
+        "Name": "Kharantab",
+        "wiki_title": "Kharantab",
+        "display_name": "Kharantab",
+        "category": "staedte",
+        "region": "Farukan",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Staedte_Farukan.kml",
+        "source_record": 3,
+        "source_coordinates": "8.738482, 28.272363"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.738482,
+          28.272363
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Staedte_Farukan.kml#4",
+      "properties": {
+        "Name": "Pashruran",
+        "wiki_title": "Pashruran",
+        "display_name": "Pashruran",
+        "category": "staedte",
+        "region": "Farukan",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Staedte_Farukan.kml",
+        "source_record": 4,
+        "source_coordinates": "10.446871, 31.894647"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.446871,
+          31.894647
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Staedte_Farukan.kml#5",
+      "properties": {
+        "Name": "Furshabahd",
+        "wiki_title": "Furshabahd",
+        "display_name": "Furshabahd",
+        "category": "staedte",
+        "region": "Farukan",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Staedte_Farukan.kml",
+        "source_record": 5,
+        "source_coordinates": "7.924952, 34.724674"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.924952,
+          34.724674
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Staedte_Farukan.kml#6",
+      "properties": {
+        "Name": "Ulbazaad",
+        "wiki_title": "Ulbazaad",
+        "display_name": "Ulbazaad",
+        "category": "staedte",
+        "region": "Farukan",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Staedte_Farukan.kml",
+        "source_record": 6,
+        "source_coordinates": "12.616142, 32.826455"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.616142,
+          32.826455
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Staedte_Farukan.kml#7",
+      "properties": {
+        "Name": "Tushanir",
+        "wiki_title": "Tushanir",
+        "display_name": "Tushanir",
+        "category": "staedte",
+        "region": "Farukan",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Staedte_Farukan.kml",
+        "source_record": 7,
+        "source_coordinates": "9.943058, 35.367712"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.943058,
+          35.367712
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Staedte_Farukan.kml#8",
+      "properties": {
+        "Name": "Bezansir",
+        "wiki_title": "Bezansir",
+        "display_name": "Bezansir",
+        "category": "staedte",
+        "region": "Farukan",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Staedte_Farukan.kml",
+        "source_record": 8,
+        "source_coordinates": "12.922359, 31.080861"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.922359,
+          31.080861
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Staedte_Farukan.kml#9",
+      "properties": {
+        "Name": "Djasatir",
+        "wiki_title": "Djasatir",
+        "display_name": "Djasatir",
+        "category": "staedte",
+        "region": "Farukan",
+        "description": "<b>Bevölkerung:</b> 17000\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Staedte_Farukan.kml",
+        "source_record": 9,
+        "source_coordinates": "13.755444, 30.310074"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.755444,
+          30.310074
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Staedte_Farukan.kml#10",
+      "properties": {
+        "Name": "Choarakil",
+        "wiki_title": "Choarakil",
+        "display_name": "Choarakil",
+        "category": "staedte",
+        "region": "Farukan",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Staedte_Farukan.kml",
+        "source_record": 10,
+        "source_coordinates": "15.360902, 29.306663"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.360902,
+          29.306663
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Staedte_Farukan.kml#11",
+      "properties": {
+        "Name": "Zhugaril",
+        "wiki_title": "Zhugaril",
+        "display_name": "Zhugaril",
+        "category": "staedte",
+        "region": "Farukan",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Staedte_Farukan.kml",
+        "source_record": 11,
+        "source_coordinates": "14.949525, 28.338681"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.949525,
+          28.338681
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Staedte_Farukan.kml#12",
+      "properties": {
+        "Name": "Zushfaar",
+        "wiki_title": "Zushfaar",
+        "display_name": "Zushfaar",
+        "category": "staedte",
+        "region": "Farukan",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Staedte_Farukan.kml",
+        "source_record": 12,
+        "source_coordinates": "18.181751, 28.280056"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.181751,
+          28.280056
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Staedte_Farukan.kml#13",
+      "properties": {
+        "Name": "Uranbiil",
+        "wiki_title": "Uranbiil",
+        "display_name": "Uranbiil",
+        "category": "staedte",
+        "region": "Farukan",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Staedte_Farukan.kml",
+        "source_record": 13,
+        "source_coordinates": "17.904228, 31.033563"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.904228,
+          31.033563
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Staedte_Farukan.kml#14",
+      "properties": {
+        "Name": "Ukhaltab",
+        "wiki_title": "Ukhaltab",
+        "display_name": "Ukhaltab",
+        "category": "staedte",
+        "region": "Farukan",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Staedte_Farukan.kml",
+        "source_record": 14,
+        "source_coordinates": "17.695960, 27.143419"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.69596,
+          27.143419
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Staedte_Farukan.kml#15",
+      "properties": {
+        "Name": "Dartab",
+        "wiki_title": "Dartab",
+        "display_name": "Dartab",
+        "category": "staedte",
+        "region": "Farukan",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Staedte_Farukan.kml",
+        "source_record": 15,
+        "source_coordinates": "19.263934, 26.624294"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.263934,
+          26.624294
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Staedte_Farukan.kml#16",
+      "properties": {
+        "Name": "Kulubad",
+        "wiki_title": "Kulubad",
+        "display_name": "Kulubad",
+        "category": "staedte",
+        "region": "Farukan",
+        "description": "<b>Bevölkerung:</b> 18000\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Staedte_Farukan.kml",
+        "source_record": 16,
+        "source_coordinates": "16.212948, 23.240507"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.212948,
+          23.240507
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Staedte_Farukan.kml#17",
+      "properties": {
+        "Name": "Shedurib",
+        "wiki_title": "Shedurib",
+        "display_name": "Shedurib",
+        "category": "staedte",
+        "region": "Farukan",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Staedte_Farukan.kml",
+        "source_record": 17,
+        "source_coordinates": "13.359743, 25.092859"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.359743,
+          25.092859
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Staedte_Farukan.kml#18",
+      "properties": {
+        "Name": "Kulnuk",
+        "wiki_title": "Kulnuk",
+        "display_name": "Kulnuk",
+        "category": "staedte",
+        "region": "Farukan",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Staedte_Farukan.kml",
+        "source_record": 18,
+        "source_coordinates": "9.813728, 24.162925"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.813728,
+          24.162925
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Staedte_Farukan.kml#19",
+      "properties": {
+        "Name": "Yarmunapatra",
+        "wiki_title": "Yarmunapatra",
+        "display_name": "Yarmunapatra",
+        "category": "staedte",
+        "region": "Farukan",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Staedte_Farukan.kml",
+        "source_record": 19,
+        "source_coordinates": "12.312968, 24.236492"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.312968,
+          24.236492
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Staedte_Farukan.kml#20",
+      "properties": {
+        "Name": "Ashqarib",
+        "wiki_title": "Ashqarib",
+        "display_name": "Ashqarib",
+        "category": "staedte",
+        "region": "Farukan",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Staedte_Farukan.kml",
+        "source_record": 20,
+        "source_coordinates": "7.327622, 27.318705"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.327622,
+          27.318705
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Staedte_Farukan.kml#21",
+      "properties": {
+        "Name": "Azansab",
+        "wiki_title": "Azansab",
+        "display_name": "Azansab",
+        "category": "staedte",
+        "region": "Farukan",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Staedte_Farukan.kml",
+        "source_record": 21,
+        "source_coordinates": "15.400259, 27.061154"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.400259,
+          27.061154
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Staedte_Farukan.kml#22",
+      "properties": {
+        "Name": "Lushduk",
+        "wiki_title": "Lushduk",
+        "display_name": "Lushduk",
+        "category": "staedte",
+        "region": "Farukan",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Staedte_Farukan.kml",
+        "source_record": 22,
+        "source_coordinates": "20.190781, 26.463936"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.190781,
+          26.463936
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Staedte_Farukan.kml#23",
+      "properties": {
+        "Name": "Hyaraan",
+        "wiki_title": "Hyaraan",
+        "display_name": "Hyaraan",
+        "category": "staedte",
+        "region": "Farukan",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Staedte_Farukan.kml",
+        "source_record": 23,
+        "source_coordinates": "22.659621, 29.690715"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.659621,
+          29.690715
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Staedte_Farukan.kml#24",
+      "properties": {
+        "Name": "Eshlam",
+        "wiki_title": "Eshlam",
+        "display_name": "Eshlam",
+        "category": "staedte",
+        "region": "Farukan",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Staedte_Farukan.kml",
+        "source_record": 24,
+        "source_coordinates": "18.407257, 35.055663"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.407257,
+          35.055663
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Staedte_Farukan.kml#25",
+      "properties": {
+        "Name": "Larnashtaar",
+        "wiki_title": "Larnashtaar",
+        "display_name": "Larnashtaar",
+        "category": "staedte",
+        "region": "Farukan",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Staedte_Farukan.kml",
+        "source_record": 25,
+        "source_coordinates": "17.463350, 32.856070"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.46335,
+          32.85607
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Staedte_Farukan.kml#26",
+      "properties": {
+        "Name": "Qaturib",
+        "wiki_title": "Qaturib",
+        "display_name": "Qaturib",
+        "category": "staedte",
+        "region": "Farukan",
+        "description": "</br><b>Abenteuer:</b></br><a href=\"http://www.splitterwiki.de/wiki/Die Schlange und der Vogel\">Die Schlange und der Vogel</a></br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Staedte_Farukan.kml",
+        "source_record": 26,
+        "source_coordinates": "11.759921, 25.907624"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.759921,
+          25.907624
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Staedte_Farukan.kml#27",
+      "properties": {
+        "Name": "Tawakhul",
+        "wiki_title": "Tawakhul",
+        "display_name": "Tawakhul",
+        "category": "staedte",
+        "region": "Farukan",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Staedte_Farukan.kml",
+        "source_record": 27,
+        "source_coordinates": "24.754068, 29.457063"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.754068,
+          29.457063
+        ]
+      }
+    }
+  ]
+}

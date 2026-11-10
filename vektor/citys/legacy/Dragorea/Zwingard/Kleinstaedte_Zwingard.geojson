@@ -1,0 +1,297 @@
+{
+  "type": "FeatureCollection",
+  "source": "Local Splitterglobus settlement KML snapshot",
+  "license_reference": "http://www.splitterglobus.de/lizenz/",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Kleinstaedte_Zwingard.kml#1",
+      "properties": {
+        "Name": "Chlodosehild",
+        "wiki_title": "Chlodosehild",
+        "display_name": "Chlodosehild",
+        "category": "kleinstaedte",
+        "region": "Zwingard",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Kleinstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Kleinstadt-h",
+        "icon": "vektor/citys/icons/ESK.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Kleinstaedte_Zwingard.kml",
+        "source_record": 1,
+        "source_coordinates": "-15.230717, 30.846599"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.230717,
+          30.846599
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Kleinstaedte_Zwingard.kml#2",
+      "properties": {
+        "Name": "Ehrsthyng",
+        "wiki_title": "Ehrsthyng",
+        "display_name": "Ehrsthyng",
+        "category": "kleinstaedte",
+        "region": "Zwingard",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Kleinstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Kleinstadt-h",
+        "icon": "vektor/citys/icons/ESK.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Kleinstaedte_Zwingard.kml",
+        "source_record": 2,
+        "source_coordinates": "-15.440409, 29.037034"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.440409,
+          29.037034
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Kleinstaedte_Zwingard.kml#3",
+      "properties": {
+        "Name": "Wyrmtrutz",
+        "wiki_title": "Wyrmtrutz",
+        "display_name": "Wyrmtrutz",
+        "category": "kleinstaedte",
+        "region": "Zwingard",
+        "description": "<b>Bevölkerung:</b> 11000\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Kleinstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Kleinstadt-h",
+        "icon": "vektor/citys/icons/ESK.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Kleinstaedte_Zwingard.kml",
+        "source_record": 3,
+        "source_coordinates": "-17.932883, 28.814610"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.932883,
+          28.81461
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Kleinstaedte_Zwingard.kml#4",
+      "properties": {
+        "Name": "Vanaring",
+        "wiki_title": "Vanaring",
+        "display_name": "Vanaring",
+        "category": "kleinstaedte",
+        "region": "Zwingard",
+        "description": "<b>Bevölkerung:</b> 6000\n<br>81% Menschen, 12% Alben, 5% Zwerge, je 1% Gnome und Varge\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Kleinstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Kleinstadt-h",
+        "icon": "vektor/citys/icons/ESK.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Kleinstaedte_Zwingard.kml",
+        "source_record": 4,
+        "source_coordinates": "-17.275279, 27.283530"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.275279,
+          27.28353
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Kleinstaedte_Zwingard.kml#5",
+      "properties": {
+        "Name": "Marenhall",
+        "wiki_title": "Marenhall",
+        "display_name": "Marenhall",
+        "category": "kleinstaedte",
+        "region": "Zwingard",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Kleinstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Kleinstadt-h",
+        "icon": "vektor/citys/icons/ESK.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Kleinstaedte_Zwingard.kml",
+        "source_record": 5,
+        "source_coordinates": "-13.433838, 27.880983"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.433838,
+          27.880983
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Kleinstaedte_Zwingard.kml#6",
+      "properties": {
+        "Name": "Brimborg",
+        "wiki_title": "Brimborg",
+        "display_name": "Brimborg",
+        "category": "kleinstaedte",
+        "region": "Zwingard",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Kleinstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Kleinstadt-h",
+        "icon": "vektor/citys/icons/ESK.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Kleinstaedte_Zwingard.kml",
+        "source_record": 6,
+        "source_coordinates": "-13.824361, 25.708372"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.824361,
+          25.708372
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Kleinstaedte_Zwingard.kml#7",
+      "properties": {
+        "Name": "Marachsstolz",
+        "wiki_title": "Marachsstolz",
+        "display_name": "Marachsstolz",
+        "category": "kleinstaedte",
+        "region": "Zwingard",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Kleinstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Kleinstadt-h",
+        "icon": "vektor/citys/icons/ESK.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Kleinstaedte_Zwingard.kml",
+        "source_record": 7,
+        "source_coordinates": "-17.107876, 25.652296"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.107876,
+          25.652296
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Kleinstaedte_Zwingard.kml#8",
+      "properties": {
+        "Name": "Raikswahta",
+        "wiki_title": "Raikswahta",
+        "display_name": "Raikswahta",
+        "category": "kleinstaedte",
+        "region": "Zwingard",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Kleinstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Kleinstadt-h",
+        "icon": "vektor/citys/icons/ESK.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Kleinstaedte_Zwingard.kml",
+        "source_record": 8,
+        "source_coordinates": "-14.428871, 24.222671"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -14.428871,
+          24.222671
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Kleinstaedte_Zwingard.kml#9",
+      "properties": {
+        "Name": "Tevor",
+        "wiki_title": "Tevor",
+        "display_name": "Tevor",
+        "category": "kleinstaedte",
+        "region": "Zwingard",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Kleinstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Kleinstadt-h",
+        "icon": "vektor/citys/icons/ESK.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Kleinstaedte_Zwingard.kml",
+        "source_record": 9,
+        "source_coordinates": "-10.244855,27.182218"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.244855,
+          27.182218
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Kleinstaedte_Zwingard.kml#10",
+      "properties": {
+        "Name": "Tiriel",
+        "wiki_title": "Tiriel",
+        "display_name": "Tiriel",
+        "category": "kleinstaedte",
+        "region": "Zwingard",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Kleinstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Kleinstadt-h",
+        "icon": "vektor/citys/icons/ESK.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Kleinstaedte_Zwingard.kml",
+        "source_record": 10,
+        "source_coordinates": "-9.828136, 26.951069"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.828136,
+          26.951069
+        ]
+      }
+    }
+  ]
+}

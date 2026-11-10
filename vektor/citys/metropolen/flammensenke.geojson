@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "flammensenke",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "id": null, "Name": "Urakhale", "description": "<style type=\"text/css\"><!--\n\t\t\ta:link, a:visited { text-decoration: none; color: #B21C19; }\n\t\t\ta:hover { text-decoration: underline; color: #B21C19; }\n\t\t\thr { width:100%; color:black; background-color:black; height:1px; margin-bottom:0px; }\n\t\t\t#wiki { font-size:10px; }\n\t\t\t--></style>\n\t\t\t<br>\n\t\t\t\t", "timestamp": null, "begin": null, "end": null, "altitudeMode": null, "tessellate": -1, "extrude": 0, "visibility": -1, "drawOrder": null, "icon": null, "Link": "$[name]" }, "geometry": { "type": "Point", "coordinates": [ 26.056162, 28.118658 ] } },
+{ "type": "Feature", "properties": { "id": null, "Name": "Panyomanoo", "description": "<style type=\"text/css\"><!--\n\t\t\t\ta:link, a:visited { text-decoration: none; color: #B21C19; }\n\t\t\t\ta:hover { text-decoration: underline; color: #B21C19; }\n\t\t\t\thr { width:100%; color:black; background-color:black; height:1px; margin-bottom:0px; }\n\t\t\t\t#wiki { font-size:10px; }\n\t\t\t\t--></style>\n\t\t\t\t<br>\n\t\t\t\t", "timestamp": null, "begin": null, "end": null, "altitudeMode": null, "tessellate": -1, "extrude": 0, "visibility": -1, "drawOrder": null, "icon": null, "Link": "$[name]" }, "geometry": { "type": "Point", "coordinates": [ 32.772618, 29.965286 ] } }
+]
+}

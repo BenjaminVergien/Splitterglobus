@@ -1,0 +1,65 @@
+{
+  "type": "FeatureCollection",
+  "source": "Local Splitterglobus settlement KML snapshot",
+  "license_reference": "http://www.splitterglobus.de/lizenz/",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Flammensenke/Metropolen_Flammensenke.kml#1",
+      "properties": {
+        "Name": "Urakhale",
+        "wiki_title": "Urakhale",
+        "display_name": "Urakhale",
+        "category": "metropolen",
+        "region": "Flammensenke",
+        "description": "<b>Bevölkerung:</b> 50000\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Metropole_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Metropole_Orientalisch-h",
+        "icon": "vektor/citys/icons/PM.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Flammensenke/Metropolen_Flammensenke.kml",
+        "source_record": 1,
+        "source_coordinates": "26.056162, 28.118658"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.056162,
+          28.118658
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Flammensenke/Metropolen_Flammensenke.kml#2",
+      "properties": {
+        "Name": "Panyomanoo",
+        "wiki_title": "Panyomanoo",
+        "display_name": "Panyomanoo",
+        "category": "metropolen",
+        "region": "Flammensenke",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Metropole_Asiatisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Metropole_Asiatisch-h",
+        "icon": "vektor/citys/icons/FM.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Flammensenke/Metropolen_Flammensenke.kml",
+        "source_record": 2,
+        "source_coordinates": "32.772618, 29.965286"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.772618,
+          29.965286
+        ]
+      }
+    }
+  ]
+}

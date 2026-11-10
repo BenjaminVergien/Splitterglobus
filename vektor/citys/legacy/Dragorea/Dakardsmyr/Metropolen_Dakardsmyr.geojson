@@ -1,0 +1,36 @@
+{
+  "type": "FeatureCollection",
+  "source": "Local Splitterglobus settlement KML snapshot",
+  "license_reference": "http://www.splitterglobus.de/lizenz/",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Dakardsmyr/Metropolen_Dakardsmyr.kml#1",
+      "properties": {
+        "Name": "Dakardsmyr",
+        "wiki_title": "Dakardsmyr",
+        "display_name": "Dakardsmyr",
+        "category": "metropolen",
+        "region": "Dakardsmyr",
+        "description": "<b>Bevölkerung:</b> 50000\n<br>(95% Gnome, 5% andere)\n<br></br><b>Abenteuer:</b></br><a href=\"http://www.splitterwiki.de/wiki/Die Totengräber von Dakardsmyr\">Die Totengräber von Dakardsmyr</a> (Offiziell) </br><a href=\"http://www.splitterwiki.de/wiki/Bis zum Hals\">Bis zum Hals</a> (Offiziell) </br><a href=\"http://www.splitterwiki.de/wiki/Im Auftrag des Alchemisten\">Im Auftrag des Alchemisten</a></br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Metropole-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Metropole-h",
+        "icon": "vektor/citys/icons/EM.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Dakardsmyr/Metropolen_Dakardsmyr.kml",
+        "source_record": 1,
+        "source_coordinates": "-20.715268, 45.481863"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -20.715268,
+          45.481863
+        ]
+      }
+    }
+  ]
+}

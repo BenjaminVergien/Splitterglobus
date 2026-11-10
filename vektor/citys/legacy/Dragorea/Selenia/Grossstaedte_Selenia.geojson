@@ -1,0 +1,181 @@
+{
+  "type": "FeatureCollection",
+  "source": "Local Splitterglobus settlement KML snapshot",
+  "license_reference": "http://www.splitterglobus.de/lizenz/",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Grossstaedte_Selenia.kml#1",
+      "properties": {
+        "Name": "Nortenheim",
+        "wiki_title": "Nortenheim",
+        "display_name": "Nortenheim",
+        "category": "grossstaedte",
+        "region": "Selenia",
+        "description": "<b>Bevölkerung:</b> 30000\n<br>72% Menschen, 10% Alben, 7% Varge, 6% Zwerge, 5% Gnome\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt-h",
+        "icon": "vektor/citys/icons/EGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Grossstaedte_Selenia.kml",
+        "source_record": 1,
+        "source_coordinates": "-15.115959, 44.289890"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.115959,
+          44.28989
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Grossstaedte_Selenia.kml#2",
+      "properties": {
+        "Name": "Beertal",
+        "wiki_title": "Beertal",
+        "display_name": "Beertal",
+        "category": "grossstaedte",
+        "region": "Selenia",
+        "description": "<b>Bevölkerung:</b> 29000\n<br>(71% Menschen,\n9% Gnome, je 7% Varge\nund Zwerge, 6% Alben)\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt-h",
+        "icon": "vektor/citys/icons/EGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Grossstaedte_Selenia.kml",
+        "source_record": 2,
+        "source_coordinates": "-19.941891,  39.094163"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -19.941891,
+          39.094163
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Grossstaedte_Selenia.kml#3",
+      "properties": {
+        "Name": "Drakwall",
+        "wiki_title": "Drakwall",
+        "display_name": "Drakwall",
+        "category": "grossstaedte",
+        "region": "Selenia",
+        "description": "<b>Bevölkerung:</b> 31000\n<br>(74% Menschen, 9% Zwerge, je 6% Gnome und Varge, 5% Alben)\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt-h",
+        "icon": "vektor/citys/icons/EGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Grossstaedte_Selenia.kml",
+        "source_record": 3,
+        "source_coordinates": "-17.395260,37.636631"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.39526,
+          37.636631
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Grossstaedte_Selenia.kml#4",
+      "properties": {
+        "Name": "Dyrinor",
+        "wiki_title": "Dyrinor",
+        "display_name": "Dyrinor",
+        "category": "grossstaedte",
+        "region": "Selenia",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt-h",
+        "icon": "vektor/citys/icons/EGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Grossstaedte_Selenia.kml",
+        "source_record": 4,
+        "source_coordinates": "-10.092156,36.341909"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.092156,
+          36.341909
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Grossstaedte_Selenia.kml#5",
+      "properties": {
+        "Name": "Tivana",
+        "wiki_title": "Tivana",
+        "display_name": "Tivana",
+        "category": "grossstaedte",
+        "region": "Selenia",
+        "description": "<b>Bevölkerung:</b> \n<br>\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt-h",
+        "icon": "vektor/citys/icons/EGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Grossstaedte_Selenia.kml",
+        "source_record": 5,
+        "source_coordinates": "-8.873083, 36.403651"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.873083,
+          36.403651
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Grossstaedte_Selenia.kml#6",
+      "properties": {
+        "Name": "Burno",
+        "wiki_title": "Burno",
+        "display_name": "Burno",
+        "category": "grossstaedte",
+        "region": "Selenia",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt-h",
+        "icon": "vektor/citys/icons/EGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Grossstaedte_Selenia.kml",
+        "source_record": 6,
+        "source_coordinates": "-9.656144, 35.602001"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.656144,
+          35.602001
+        ]
+      }
+    }
+  ]
+}

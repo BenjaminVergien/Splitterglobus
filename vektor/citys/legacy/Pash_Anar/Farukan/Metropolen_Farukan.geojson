@@ -1,0 +1,123 @@
+{
+  "type": "FeatureCollection",
+  "source": "Local Splitterglobus settlement KML snapshot",
+  "license_reference": "http://www.splitterglobus.de/lizenz/",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Metropolen_Farukan.kml#1",
+      "properties": {
+        "Name": "Fedir",
+        "wiki_title": "Fedir",
+        "display_name": "Fedir",
+        "category": "metropolen",
+        "region": "Farukan",
+        "description": "<b>Bevölkerung:</b> 78000\n<br>65% Menschen, 23% Gnome\n(davon 15.000 Keshabid), 10% Varge, 2% Andere\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Metropole_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Metropole_Orientalisch-h",
+        "icon": "vektor/citys/icons/PM.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Metropolen_Farukan.kml",
+        "source_record": 1,
+        "source_coordinates": "18.329414,30.019176"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.329414,
+          30.019176
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Metropolen_Farukan.kml#2",
+      "properties": {
+        "Name": "Shinshamassu",
+        "wiki_title": "Shinshamassu",
+        "display_name": "Shinshamassu",
+        "category": "metropolen",
+        "region": "Farukan",
+        "description": "<b>Bevölkerung:</b> 145000\n<br></br><b>Abenteuer:</b></br><a href=\"http://www.splitterwiki.de/wiki/Feuer und Flamme\">Feuer und Flamme</a> (Offiziell) </br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Metropole_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Metropole_Orientalisch-h",
+        "icon": "vektor/citys/icons/PM.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Metropolen_Farukan.kml",
+        "source_record": 2,
+        "source_coordinates": "13.198935,   26.898595"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.198935,
+          26.898595
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Metropolen_Farukan.kml#3",
+      "properties": {
+        "Name": "Tiakabir",
+        "wiki_title": "Tiakabir",
+        "display_name": "Tiakabir",
+        "category": "metropolen",
+        "region": "Farukan",
+        "description": "<b>Bevölkerung:</b> 90000\n<br></br><b>Abenteuer:</b></br><a href=\"http://www.splitterwiki.de/wiki/Rachengold\">Rachengold</a></br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Metropole_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Metropole_Orientalisch-h",
+        "icon": "vektor/citys/icons/PM.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Metropolen_Farukan.kml",
+        "source_record": 3,
+        "source_coordinates": "10.188504,  30.968374"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.188504,
+          30.968374
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Metropolen_Farukan.kml#4",
+      "properties": {
+        "Name": "Ezteraad",
+        "wiki_title": "Ezteraad",
+        "display_name": "Ezteraad",
+        "category": "metropolen",
+        "region": "Farukan",
+        "description": "<b>Bevölkerung:</b> 54000\n<br></br><b>Abenteuer:</b></br><a href=\"http://www.splitterwiki.de/wiki/Die Federn des Feiglings\">Die Federn des Feiglings</a> (Offiziell) </br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Metropole_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Metropole_Orientalisch-h",
+        "icon": "vektor/citys/icons/PM.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Farukan/Metropolen_Farukan.kml",
+        "source_record": 4,
+        "source_coordinates": "11.117225, 32.489448"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.117225,
+          32.489448
+        ]
+      }
+    }
+  ]
+}

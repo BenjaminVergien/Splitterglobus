@@ -1,0 +1,162 @@
+{
+  "type": "FeatureCollection",
+  "source": "Local Splitterglobus road KML snapshot",
+  "license_reference": "http://www.splitterglobus.de/lizenz/",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Lorakis/Strassen/Mondpfade/Mondpfade.kml#1",
+      "properties": {
+        "name": "Seidenstraße",
+        "category": "mondpfad",
+        "description": "<style type=\"text/css\"><!--\na:link, a:visited { text-decoration: none; color: #B21C19; }\na:hover { text-decoration: underline; color: #B21C19; }\nhr { width:100%; color:black; background-color:black; height:1px; margin-bottom:0px; }\n#wiki { font-size:10px; }\n--></style>\n<br>",
+        "style": "Mondpfad-gruen",
+        "stroke": "#005500",
+        "stroke-opacity": 1.0,
+        "stroke-width": 5.0,
+        "source": "Lorakis/Strassen/Mondpfade/Mondpfade.kml",
+        "source_record": 1,
+        "source_min_lod_pixels": "500"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -16.75640085086952,
+            40.66128747665059,
+            0.0
+          ],
+          [
+            39.14667877147457,
+            42.52593249530371,
+            0.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Strassen/Mondpfade/Mondpfade.kml#2",
+      "properties": {
+        "name": "Umkämpfter Pfad",
+        "category": "mondpfad",
+        "description": "<style type=\"text/css\"><!--\na:link, a:visited { text-decoration: none; color: #B21C19; }\na:hover { text-decoration: underline; color: #B21C19; }\nhr { width:100%; color:black; background-color:black; height:1px; margin-bottom:0px; }\n#wiki { font-size:10px; }\n--></style>\n<br>",
+        "style": "Mondpfad-blau",
+        "stroke": "#0000ff",
+        "stroke-opacity": 1.0,
+        "stroke-width": 5.0,
+        "source": "Lorakis/Strassen/Mondpfade/Mondpfade.kml",
+        "source_record": 2,
+        "source_min_lod_pixels": "500"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -25.85576277910721,
+            47.48114086620266,
+            0.0
+          ],
+          [
+            -16.0660924356405,
+            21.55659328313896,
+            0.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Strassen/Mondpfade/Mondpfade.kml#3",
+      "properties": {
+        "name": "Wildwechsel",
+        "category": "mondpfad",
+        "description": "<style type=\"text/css\"><!--\na:link, a:visited { text-decoration: none; color: #B21C19; }\na:hover { text-decoration: underline; color: #B21C19; }\nhr { width:100%; color:black; background-color:black; height:1px; margin-bottom:0px; }\n#wiki { font-size:10px; }\n--></style>\n<br>",
+        "style": "Mondpfad-grau",
+        "stroke": "#7d7d7d",
+        "stroke-opacity": 1.0,
+        "stroke-width": 5.0,
+        "source": "Lorakis/Strassen/Mondpfade/Mondpfade.kml",
+        "source_record": 3,
+        "source_min_lod_pixels": "500"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -9.216589426198084,
+            55.74136958115442,
+            0.0
+          ],
+          [
+            22.24509765909104,
+            10.11412649527943,
+            0.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Strassen/Mondpfade/Mondpfade.kml#4",
+      "properties": {
+        "name": "Orakelpfad",
+        "category": "mondpfad",
+        "description": "<style type=\"text/css\"><!--\na:link, a:visited { text-decoration: none; color: #B21C19; }\na:hover { text-decoration: underline; color: #B21C19; }\nhr { width:100%; color:black; background-color:black; height:1px; margin-bottom:0px; }\n#wiki { font-size:10px; }\n--></style>\n<br>",
+        "style": "Mondpfad-gelb",
+        "stroke": "#ffff00",
+        "stroke-opacity": 1.0,
+        "stroke-width": 5.0,
+        "source": "Lorakis/Strassen/Mondpfade/Mondpfade.kml",
+        "source_record": 4,
+        "source_min_lod_pixels": "500"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            41.32958465377033,
+            10.16047888940205,
+            0.0
+          ],
+          [
+            -0.00731774389777895,
+            32.93367117674502,
+            0.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Strassen/Mondpfade/Mondpfade.kml#5",
+      "properties": {
+        "name": "Pfad der Sehenden",
+        "category": "mondpfad",
+        "description": "<style type=\"text/css\"><!--\na:link, a:visited { text-decoration: none; color: #B21C19; }\na:hover { text-decoration: underline; color: #B21C19; }\nhr { width:100%; color:black; background-color:black; height:1px; margin-bottom:0px; }\n#wiki { font-size:10px; }\n--></style>\n<br>",
+        "style": "Mondpfad-orange",
+        "stroke": "#ff5500",
+        "stroke-opacity": 1.0,
+        "stroke-width": 5.0,
+        "source": "Lorakis/Strassen/Mondpfade/Mondpfade.kml",
+        "source_record": 5,
+        "source_min_lod_pixels": "500"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -37.7750604362593,
+            39.93042290973155,
+            0.0
+          ],
+          [
+            1.356541405831897,
+            14.81819873868957,
+            0.0
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,416 @@
+{
+  "type": "FeatureCollection",
+  "source": "Local Splitterglobus settlement KML snapshot",
+  "license_reference": "http://www.splitterglobus.de/lizenz/",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Blutgrasweite/Kleinstaedte_Blutgrasweite.kml#1",
+      "properties": {
+        "Name": "Trisnar",
+        "wiki_title": "Trisnar",
+        "display_name": "Trisnar",
+        "category": "kleinstaedte",
+        "region": "Blutgrasweite",
+        "description": "<b>Bevölkerung:</b> 6000\n<br>(60% Menschen, 25% Varge, 10% Zwerge, 5% Gnome)\n<br></br><b>Abenteuer:</b></br><a href=\"http://www.splitterwiki.de/wiki/Blutmond (Abenteuer)\">Blutmond (Abenteuer)</a></br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Kleinstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Kleinstadt-h",
+        "icon": "vektor/citys/icons/ESK.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Blutgrasweite/Kleinstaedte_Blutgrasweite.kml",
+        "source_record": 1,
+        "source_coordinates": "-12.316585, 20.305991"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -12.316585,
+          20.305991
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Blutgrasweite/Kleinstaedte_Blutgrasweite.kml#2",
+      "properties": {
+        "Name": "Treibgut",
+        "wiki_title": "Treibgut",
+        "display_name": "Treibgut",
+        "category": "kleinstaedte",
+        "region": "Blutgrasweite",
+        "description": "<b>Bevölkerung:</b> 2500\n<br>72% Menschen, 13% Gnome, 10% Alben, 5% Andere\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Kleinstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Kleinstadt-h",
+        "icon": "vektor/citys/icons/ESK.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Blutgrasweite/Kleinstaedte_Blutgrasweite.kml",
+        "source_record": 2,
+        "source_coordinates": "-12.562125, 15.451908"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -12.562125,
+          15.451908
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Blutgrasweite/Kleinstaedte_Blutgrasweite.kml#3",
+      "properties": {
+        "Name": "Navir",
+        "wiki_title": "Navir",
+        "display_name": "Navir",
+        "category": "kleinstaedte",
+        "region": "Blutgrasweite",
+        "description": "<b>Bevölkerung:</b> 8.500\n<br>(67% Menschen, 18% Gnome, 8% Alben, 7% andere)\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Kleinstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Kleinstadt-h",
+        "icon": "vektor/citys/icons/ESK.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Blutgrasweite/Kleinstaedte_Blutgrasweite.kml",
+        "source_record": 3,
+        "source_coordinates": "-13.796200, 14.938649"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.7962,
+          14.938649
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Blutgrasweite/Kleinstaedte_Blutgrasweite.kml#4",
+      "properties": {
+        "Name": "Lavador",
+        "wiki_title": "Lavador",
+        "display_name": "Lavador",
+        "category": "kleinstaedte",
+        "region": "Blutgrasweite",
+        "description": "<b>Bevölkerung:</b> 800\n<br>70% Menschen, 10% Zwerge, 20% Andere\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Kleinstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Kleinstadt-h",
+        "icon": "vektor/citys/icons/ESK.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Blutgrasweite/Kleinstaedte_Blutgrasweite.kml",
+        "source_record": 4,
+        "source_coordinates": "-11.479600, 13.901928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -11.4796,
+          13.901928
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Blutgrasweite/Kleinstaedte_Blutgrasweite.kml#5",
+      "properties": {
+        "Name": "Gaiana",
+        "wiki_title": "Gaiana",
+        "display_name": "Gaiana",
+        "category": "kleinstaedte",
+        "region": "Blutgrasweite",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Kleinstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Kleinstadt-h",
+        "icon": "vektor/citys/icons/ESK.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Blutgrasweite/Kleinstaedte_Blutgrasweite.kml",
+        "source_record": 5,
+        "source_coordinates": "-29.891916, 12.503049"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -29.891916,
+          12.503049
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Blutgrasweite/Kleinstaedte_Blutgrasweite.kml#6",
+      "properties": {
+        "Name": "",
+        "wiki_title": null,
+        "display_name": "Unbenannter Orkstamm",
+        "category": "orkstaemme",
+        "region": "Blutgrasweite",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Orkstamm-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Orkstamm-h",
+        "icon": "vektor/citys/icons/Orkstamm.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Blutgrasweite/Kleinstaedte_Blutgrasweite.kml",
+        "source_record": 6,
+        "source_coordinates": "-15.084009, 18.109387",
+        "duplicate_source_ids": [
+          "Lorakis/Staedte/Siedlungen/Dragorea/Blutgrasweite/Kleinstaedte_Blutgrasweite.kml#7"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.084009,
+          18.109387
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Blutgrasweite/Kleinstaedte_Blutgrasweite.kml#7",
+      "properties": {
+        "Name": "",
+        "wiki_title": null,
+        "display_name": "Unbenannter Orkstamm",
+        "category": "orkstaemme",
+        "region": "Blutgrasweite",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Orkstamm-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Orkstamm-h",
+        "icon": "vektor/citys/icons/Orkstamm.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Blutgrasweite/Kleinstaedte_Blutgrasweite.kml",
+        "source_record": 7,
+        "source_coordinates": "-15.084009, 18.109387"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.084009,
+          18.109387
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Blutgrasweite/Kleinstaedte_Blutgrasweite.kml#8",
+      "properties": {
+        "Name": "",
+        "wiki_title": null,
+        "display_name": "Unbenannter Orkstamm",
+        "category": "orkstaemme",
+        "region": "Blutgrasweite",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Orkstamm-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Orkstamm-h",
+        "icon": "vektor/citys/icons/Orkstamm.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Blutgrasweite/Kleinstaedte_Blutgrasweite.kml",
+        "source_record": 8,
+        "source_coordinates": "-21.096720, 18.020172"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -21.09672,
+          18.020172
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Blutgrasweite/Kleinstaedte_Blutgrasweite.kml#9",
+      "properties": {
+        "Name": "",
+        "wiki_title": null,
+        "display_name": "Unbenannter Orkstamm",
+        "category": "orkstaemme",
+        "region": "Blutgrasweite",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Orkstamm-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Orkstamm-h",
+        "icon": "vektor/citys/icons/Orkstamm.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Blutgrasweite/Kleinstaedte_Blutgrasweite.kml",
+        "source_record": 9,
+        "source_coordinates": "-24.111597, 17.126391"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -24.111597,
+          17.126391
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Blutgrasweite/Kleinstaedte_Blutgrasweite.kml#10",
+      "properties": {
+        "Name": "",
+        "wiki_title": null,
+        "display_name": "Unbenannter Orkstamm",
+        "category": "orkstaemme",
+        "region": "Blutgrasweite",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Orkstamm-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Orkstamm-h",
+        "icon": "vektor/citys/icons/Orkstamm.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Blutgrasweite/Kleinstaedte_Blutgrasweite.kml",
+        "source_record": 10,
+        "source_coordinates": "-28.031805, 19.873041"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -28.031805,
+          19.873041
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Blutgrasweite/Kleinstaedte_Blutgrasweite.kml#11",
+      "properties": {
+        "Name": "Pk'drrlih",
+        "wiki_title": "Pk'drrlih",
+        "display_name": "Pk'drrlih",
+        "category": "orkstaemme",
+        "region": "Blutgrasweite",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Orkstamm-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Orkstamm-h",
+        "icon": "vektor/citys/icons/Orkstamm.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Blutgrasweite/Kleinstaedte_Blutgrasweite.kml",
+        "source_record": 11,
+        "source_coordinates": "-27.273714, 21.333142"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -27.273714,
+          21.333142
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Blutgrasweite/Kleinstaedte_Blutgrasweite.kml#12",
+      "properties": {
+        "Name": "",
+        "wiki_title": null,
+        "display_name": "Unbenannter Orkstamm",
+        "category": "orkstaemme",
+        "region": "Blutgrasweite",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Orkstamm-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Orkstamm-h",
+        "icon": "vektor/citys/icons/Orkstamm.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Blutgrasweite/Kleinstaedte_Blutgrasweite.kml",
+        "source_record": 12,
+        "source_coordinates": "-27.181335, 23.698899"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -27.181335,
+          23.698899
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Blutgrasweite/Kleinstaedte_Blutgrasweite.kml#13",
+      "properties": {
+        "Name": "",
+        "wiki_title": null,
+        "display_name": "Unbenannter Orkstamm",
+        "category": "orkstaemme",
+        "region": "Blutgrasweite",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Orkstamm-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Orkstamm-h",
+        "icon": "vektor/citys/icons/Orkstamm.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Blutgrasweite/Kleinstaedte_Blutgrasweite.kml",
+        "source_record": 13,
+        "source_coordinates": "-22.588032, 22.730448"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -22.588032,
+          22.730448
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Blutgrasweite/Kleinstaedte_Blutgrasweite.kml#14",
+      "properties": {
+        "Name": "Illisia",
+        "wiki_title": "Illisia",
+        "display_name": "Illisia",
+        "category": "kleinstaedte",
+        "region": "Blutgrasweite",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Kleinstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Kleinstadt-h",
+        "icon": "vektor/citys/icons/ESK.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Blutgrasweite/Kleinstaedte_Blutgrasweite.kml",
+        "source_record": 14,
+        "source_coordinates": "-23.557858, 25.241934"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -23.557858,
+          25.241934
+        ]
+      }
+    }
+  ]
+}

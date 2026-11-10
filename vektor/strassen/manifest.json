@@ -1,0 +1,39 @@
+{
+  "source_files": 7,
+  "features": 46,
+  "roads": 41,
+  "moon_paths": 5,
+  "line_parts": 49,
+  "combined": "alle.geojson",
+  "license_reference": "http://www.splitterglobus.de/lizenz/",
+  "files": [
+    {
+      "path": "legacy/Dragorea/Midgard_Zwingard/Strassen_Midgard_Zwingard.geojson",
+      "features": 7
+    },
+    {
+      "path": "legacy/Dragorea/Selenia/Strassen_Selenia.geojson",
+      "features": 9
+    },
+    {
+      "path": "legacy/Dragorea/Unreich/Strassen_Unreich.geojson",
+      "features": 7
+    },
+    {
+      "path": "legacy/Mondpfade/Mondpfade.geojson",
+      "features": 5
+    },
+    {
+      "path": "legacy/Pash_Anar/Farukan/Strassen_Farkuan.geojson",
+      "features": 7
+    },
+    {
+      "path": "legacy/Pash_Anar/Surmarkar/Strassen_Surmarkar.geojson",
+      "features": 4
+    },
+    {
+      "path": "legacy/Takasadu/Zhoujiang/Strassen_Zhoujiang.geojson",
+      "features": 7
+    }
+  ]
+}

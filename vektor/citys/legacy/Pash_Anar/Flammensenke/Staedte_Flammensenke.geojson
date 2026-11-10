@@ -1,0 +1,152 @@
+{
+  "type": "FeatureCollection",
+  "source": "Local Splitterglobus settlement KML snapshot",
+  "license_reference": "http://www.splitterglobus.de/lizenz/",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Flammensenke/Staedte_Flammensenke.kml#1",
+      "properties": {
+        "Name": "Paralhul",
+        "wiki_title": "Paralhul",
+        "display_name": "Paralhul",
+        "category": "staedte",
+        "region": "Flammensenke",
+        "description": "Volk von vorwiegend menschlichen Nomaden unbekannter Größe\n<br></br><b>Abenteuer:</b></br><a href=\"http://www.splitterwiki.de/wiki/Das schwarze Labyrinth\">Das schwarze Labyrinth</a> (Offiziell) </br><a href=\"http://www.splitterwiki.de/wiki/Der Vulkan des Todes\">Der Vulkan des Todes</a> (Offiziell) </br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Flammensenke/Staedte_Flammensenke.kml",
+        "source_record": 1,
+        "source_coordinates": "25.528530, 29.948712"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.52853,
+          29.948712
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Flammensenke/Staedte_Flammensenke.kml#2",
+      "properties": {
+        "Name": "Danaiyat",
+        "wiki_title": "Danaiyat",
+        "display_name": "Danaiyat",
+        "category": "staedte",
+        "region": "Flammensenke",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Flammensenke/Staedte_Flammensenke.kml",
+        "source_record": 2,
+        "source_coordinates": "25.268940, 28.149243"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.26894,
+          28.149243
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Flammensenke/Staedte_Flammensenke.kml#3",
+      "properties": {
+        "Name": "Davakhale",
+        "wiki_title": "Davakhale",
+        "display_name": "Davakhale",
+        "category": "staedte",
+        "region": "Flammensenke",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Flammensenke/Staedte_Flammensenke.kml",
+        "source_record": 3,
+        "source_coordinates": "26.701608, 29.410682"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.701608,
+          29.410682
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Flammensenke/Staedte_Flammensenke.kml#4",
+      "properties": {
+        "Name": "Tharxu",
+        "wiki_title": "Tharxu",
+        "display_name": "Tharxu",
+        "category": "staedte",
+        "region": "Flammensenke",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Flammensenke/Staedte_Flammensenke.kml",
+        "source_record": 4,
+        "source_coordinates": "22.775084, 24.078529"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.775084,
+          24.078529
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Flammensenke/Staedte_Flammensenke.kml#5",
+      "properties": {
+        "Name": "Kungal",
+        "wiki_title": "Kungal",
+        "display_name": "Kungal",
+        "category": "staedte",
+        "region": "Flammensenke",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Orientalisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Orientalisch-h",
+        "icon": "vektor/citys/icons/PS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Flammensenke/Staedte_Flammensenke.kml",
+        "source_record": 5,
+        "source_coordinates": "31.473609, 25.361425"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.473609,
+          25.361425
+        ]
+      }
+    }
+  ]
+}

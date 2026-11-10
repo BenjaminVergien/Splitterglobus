@@ -1,0 +1,732 @@
+{
+  "type": "FeatureCollection",
+  "source": "Local Splitterglobus settlement KML snapshot",
+  "license_reference": "http://www.splitterglobus.de/lizenz/",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Staedte_Zhoujiang.kml#1",
+      "properties": {
+        "Name": "Sunjin",
+        "wiki_title": "Sunjin",
+        "display_name": "Sunjin",
+        "category": "staedte",
+        "region": "Zhoujiang",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Asiatisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Asiatisch-h",
+        "icon": "vektor/citys/icons/FS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Staedte_Zhoujiang.kml",
+        "source_record": 1,
+        "source_coordinates": "27.079891, 41.174937"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.079891,
+          41.174937
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Staedte_Zhoujiang.kml#2",
+      "properties": {
+        "Name": "Shigu",
+        "wiki_title": "Shigu",
+        "display_name": "Shigu",
+        "category": "staedte",
+        "region": "Zhoujiang",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Asiatisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Asiatisch-h",
+        "icon": "vektor/citys/icons/FS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Staedte_Zhoujiang.kml",
+        "source_record": 2,
+        "source_coordinates": "42.464144, 43.857335"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.464144,
+          43.857335
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Staedte_Zhoujiang.kml#3",
+      "properties": {
+        "Name": "Datiancun",
+        "wiki_title": "Datiancun",
+        "display_name": "Datiancun",
+        "category": "staedte",
+        "region": "Zhoujiang",
+        "description": "<b>Bevölkerung:</b> 21500\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Asiatisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Asiatisch-h",
+        "icon": "vektor/citys/icons/FS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Staedte_Zhoujiang.kml",
+        "source_record": 3,
+        "source_coordinates": "41.704771, 43.411451"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.704771,
+          43.411451
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Staedte_Zhoujiang.kml#4",
+      "properties": {
+        "Name": "Fukashi",
+        "wiki_title": "Fukashi",
+        "display_name": "Fukashi",
+        "category": "staedte",
+        "region": "Zhoujiang",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Asiatisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Asiatisch-h",
+        "icon": "vektor/citys/icons/FS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Staedte_Zhoujiang.kml",
+        "source_record": 4,
+        "source_coordinates": "42.299006, 42.713338"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.299006,
+          42.713338
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Staedte_Zhoujiang.kml#5",
+      "properties": {
+        "Name": "Sunjin",
+        "wiki_title": "Sunjin",
+        "display_name": "Sunjin",
+        "category": "staedte",
+        "region": "Zhoujiang",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Asiatisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Asiatisch-h",
+        "icon": "vektor/citys/icons/FS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Staedte_Zhoujiang.kml",
+        "source_record": 5,
+        "source_coordinates": "40.880003, 42.947661"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.880003,
+          42.947661
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Staedte_Zhoujiang.kml#6",
+      "properties": {
+        "Name": "Huguan",
+        "wiki_title": "Huguan",
+        "display_name": "Huguan",
+        "category": "staedte",
+        "region": "Zhoujiang",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Asiatisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Asiatisch-h",
+        "icon": "vektor/citys/icons/FS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Staedte_Zhoujiang.kml",
+        "source_record": 6,
+        "source_coordinates": "38.960883, 45.374932"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.960883,
+          45.374932
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Staedte_Zhoujiang.kml#7",
+      "properties": {
+        "Name": "Huoehang",
+        "wiki_title": "Huoehang",
+        "display_name": "Huoehang",
+        "category": "staedte",
+        "region": "Zhoujiang",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Asiatisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Asiatisch-h",
+        "icon": "vektor/citys/icons/FS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Staedte_Zhoujiang.kml",
+        "source_record": 7,
+        "source_coordinates": "38.908976, 45.985225"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.908976,
+          45.985225
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Staedte_Zhoujiang.kml#8",
+      "properties": {
+        "Name": "Yongluang",
+        "wiki_title": "Yongluang",
+        "display_name": "Yongluang",
+        "category": "staedte",
+        "region": "Zhoujiang",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Asiatisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Asiatisch-h",
+        "icon": "vektor/citys/icons/FS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Staedte_Zhoujiang.kml",
+        "source_record": 8,
+        "source_coordinates": "38.027082, 46.093913"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.027082,
+          46.093913
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Staedte_Zhoujiang.kml#9",
+      "properties": {
+        "Name": "Damaiku",
+        "wiki_title": "Damaiku",
+        "display_name": "Damaiku",
+        "category": "staedte",
+        "region": "Zhoujiang",
+        "description": "<b>Bevölkerung:</b> 19000\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Asiatisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Asiatisch-h",
+        "icon": "vektor/citys/icons/FS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Staedte_Zhoujiang.kml",
+        "source_record": 9,
+        "source_coordinates": "37.532829, 45.523352"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.532829,
+          45.523352
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Staedte_Zhoujiang.kml#10",
+      "properties": {
+        "Name": "Pangjia",
+        "wiki_title": "Pangjia",
+        "display_name": "Pangjia",
+        "category": "staedte",
+        "region": "Zhoujiang",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Asiatisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Asiatisch-h",
+        "icon": "vektor/citys/icons/FS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Staedte_Zhoujiang.kml",
+        "source_record": 10,
+        "source_coordinates": "36.480036, 45.043171"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.480036,
+          45.043171
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Staedte_Zhoujiang.kml#11",
+      "properties": {
+        "Name": "Yuzitou",
+        "wiki_title": "Yuzitou",
+        "display_name": "Yuzitou",
+        "category": "staedte",
+        "region": "Zhoujiang",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Asiatisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Asiatisch-h",
+        "icon": "vektor/citys/icons/FS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Staedte_Zhoujiang.kml",
+        "source_record": 11,
+        "source_coordinates": "36.063119, 44.153247"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.063119,
+          44.153247
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Staedte_Zhoujiang.kml#12",
+      "properties": {
+        "Name": "Damaiku",
+        "wiki_title": "Damaiku",
+        "display_name": "Damaiku",
+        "category": "staedte",
+        "region": "Zhoujiang",
+        "description": "<b>Bevölkerung:</b> 19000\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Asiatisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Asiatisch-h",
+        "icon": "vektor/citys/icons/FS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Staedte_Zhoujiang.kml",
+        "source_record": 12,
+        "source_coordinates": "34.488079, 44.640793"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.488079,
+          44.640793
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Staedte_Zhoujiang.kml#13",
+      "properties": {
+        "Name": "Toqsun",
+        "wiki_title": "Toqsun",
+        "display_name": "Toqsun",
+        "category": "staedte",
+        "region": "Zhoujiang",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Asiatisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Asiatisch-h",
+        "icon": "vektor/citys/icons/FS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Staedte_Zhoujiang.kml",
+        "source_record": 13,
+        "source_coordinates": "34.237539, 44.087728"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.237539,
+          44.087728
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Staedte_Zhoujiang.kml#14",
+      "properties": {
+        "Name": "Baoshi",
+        "wiki_title": "Baoshi",
+        "display_name": "Baoshi",
+        "category": "staedte",
+        "region": "Zhoujiang",
+        "description": "<b>Bevölkerung:</b> 17000\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Asiatisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Asiatisch-h",
+        "icon": "vektor/citys/icons/FS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Staedte_Zhoujiang.kml",
+        "source_record": 14,
+        "source_coordinates": "36.018634, 42.426590"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.018634,
+          42.42659
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Staedte_Zhoujiang.kml#15",
+      "properties": {
+        "Name": "Tsusaka",
+        "wiki_title": "Tsusaka",
+        "display_name": "Tsusaka",
+        "category": "staedte",
+        "region": "Zhoujiang",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Asiatisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Asiatisch-h",
+        "icon": "vektor/citys/icons/FS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Staedte_Zhoujiang.kml",
+        "source_record": 15,
+        "source_coordinates": "32.976803, 41.608964"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.976803,
+          41.608964
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Staedte_Zhoujiang.kml#16",
+      "properties": {
+        "Name": "Jangmian",
+        "wiki_title": "Jangmian",
+        "display_name": "Jangmian",
+        "category": "staedte",
+        "region": "Zhoujiang",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Asiatisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Asiatisch-h",
+        "icon": "vektor/citys/icons/FS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Staedte_Zhoujiang.kml",
+        "source_record": 16,
+        "source_coordinates": "31.199255, 42.897782"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.199255,
+          42.897782
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Staedte_Zhoujiang.kml#17",
+      "properties": {
+        "Name": "Minami-Boso",
+        "wiki_title": "Minami-Boso",
+        "display_name": "Minami-Boso",
+        "category": "staedte",
+        "region": "Zhoujiang",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Asiatisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Asiatisch-h",
+        "icon": "vektor/citys/icons/FS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Staedte_Zhoujiang.kml",
+        "source_record": 17,
+        "source_coordinates": "29.869428, 41.183402"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.869428,
+          41.183402
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Staedte_Zhoujiang.kml#18",
+      "properties": {
+        "Name": "Takinosawa",
+        "wiki_title": "Takinosawa",
+        "display_name": "Takinosawa",
+        "category": "staedte",
+        "region": "Zhoujiang",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Asiatisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Asiatisch-h",
+        "icon": "vektor/citys/icons/FS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Staedte_Zhoujiang.kml",
+        "source_record": 18,
+        "source_coordinates": "26.943433, 40.114984"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.943433,
+          40.114984
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Staedte_Zhoujiang.kml#19",
+      "properties": {
+        "Name": "Renmiao",
+        "wiki_title": "Renmiao",
+        "display_name": "Renmiao",
+        "category": "staedte",
+        "region": "Zhoujiang",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Asiatisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Asiatisch-h",
+        "icon": "vektor/citys/icons/FS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Staedte_Zhoujiang.kml",
+        "source_record": 19,
+        "source_coordinates": "26.319567, 40.913315"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.319567,
+          40.913315
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Staedte_Zhoujiang.kml#20",
+      "properties": {
+        "Name": "Koto",
+        "wiki_title": "Koto",
+        "display_name": "Koto",
+        "category": "staedte",
+        "region": "Zhoujiang",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Asiatisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Asiatisch-h",
+        "icon": "vektor/citys/icons/FS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Staedte_Zhoujiang.kml",
+        "source_record": 20,
+        "source_coordinates": "23.831420, 40.736800"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.83142,
+          40.7368
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Staedte_Zhoujiang.kml#21",
+      "properties": {
+        "Name": "Togira",
+        "wiki_title": "Togira",
+        "display_name": "Togira",
+        "category": "staedte",
+        "region": "Zhoujiang",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Asiatisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Asiatisch-h",
+        "icon": "vektor/citys/icons/FS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Staedte_Zhoujiang.kml",
+        "source_record": 21,
+        "source_coordinates": "30.825574, 47.151576"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.825574,
+          47.151576
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Staedte_Zhoujiang.kml#22",
+      "properties": {
+        "Name": "Pagong",
+        "wiki_title": "Pagong",
+        "display_name": "Pagong",
+        "category": "staedte",
+        "region": "Zhoujiang",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Asiatisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Asiatisch-h",
+        "icon": "vektor/citys/icons/FS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Staedte_Zhoujiang.kml",
+        "source_record": 22,
+        "source_coordinates": "29.496028, 45.885840"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.496028,
+          45.88584
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Staedte_Zhoujiang.kml#23",
+      "properties": {
+        "Name": "Yagu",
+        "wiki_title": "Yagu",
+        "display_name": "Yagu",
+        "category": "staedte",
+        "region": "Zhoujiang",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Asiatisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Asiatisch-h",
+        "icon": "vektor/citys/icons/FS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Staedte_Zhoujiang.kml",
+        "source_record": 23,
+        "source_coordinates": "20.277385,  40.840930"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.277385,
+          40.84093
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Staedte_Zhoujiang.kml#24",
+      "properties": {
+        "Name": "Hilaga",
+        "wiki_title": "Hilaga",
+        "display_name": "Hilaga",
+        "category": "staedte",
+        "region": "Zhoujiang",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Asiatisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Asiatisch-h",
+        "icon": "vektor/citys/icons/FS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Staedte_Zhoujiang.kml",
+        "source_record": 24,
+        "source_coordinates": "33.511780, 48.424294"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.51178,
+          48.424294
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Staedte_Zhoujiang.kml#25",
+      "properties": {
+        "Name": "Donghai",
+        "wiki_title": "Donghai",
+        "display_name": "Donghai",
+        "category": "staedte",
+        "region": "Zhoujiang",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt_Asiatisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt_Asiatisch-h",
+        "icon": "vektor/citys/icons/FS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Staedte_Zhoujiang.kml",
+        "source_record": 25,
+        "source_coordinates": "30.375386, 45.137240"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.375386,
+          45.13724
+        ]
+      }
+    }
+  ]
+}

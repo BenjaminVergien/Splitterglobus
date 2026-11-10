@@ -1,0 +1,189 @@
+{
+  "source": "Lorakis/Staedte/Siedlungen",
+  "license_reference": "http://www.splitterglobus.de/lizenz/",
+  "combined": "alle.geojson",
+  "source_records": 590,
+  "rendered_records": 588,
+  "files": [
+    {
+      "path": "legacy/Dragorea/Blutgrasweite/Doerfer_Blutgrasweite.geojson",
+      "features": 1
+    },
+    {
+      "path": "legacy/Dragorea/Blutgrasweite/Kleinstaedte_Blutgrasweite.geojson",
+      "features": 14
+    },
+    {
+      "path": "legacy/Dragorea/Blutgrasweite/Staedte_Blutgrasweite.geojson",
+      "features": 4
+    },
+    {
+      "path": "legacy/Dragorea/Dakardsmyr/Doerfer_Dakardsmyr.geojson",
+      "features": 5
+    },
+    {
+      "path": "legacy/Dragorea/Dakardsmyr/Festungen_Dakardsmyr.geojson",
+      "features": 2
+    },
+    {
+      "path": "legacy/Dragorea/Dakardsmyr/Kleinstaedte_Dakardsmyr.geojson",
+      "features": 11
+    },
+    {
+      "path": "legacy/Dragorea/Dakardsmyr/Metropolen_Dakardsmyr.geojson",
+      "features": 1
+    },
+    {
+      "path": "legacy/Dragorea/Midstad/Festungen_Midstad.geojson",
+      "features": 2
+    },
+    {
+      "path": "legacy/Dragorea/Midstad/Kleinstaedte_Midstad.geojson",
+      "features": 14
+    },
+    {
+      "path": "legacy/Dragorea/Midstad/Staedte_Midstad.geojson",
+      "features": 1
+    },
+    {
+      "path": "legacy/Dragorea/Selenia/Doerfer_Selenia.geojson",
+      "features": 4
+    },
+    {
+      "path": "legacy/Dragorea/Selenia/Festungen_Selenia.geojson",
+      "features": 24
+    },
+    {
+      "path": "legacy/Dragorea/Selenia/Grossstaedte_Selenia.geojson",
+      "features": 6
+    },
+    {
+      "path": "legacy/Dragorea/Selenia/Kleinstaedte_Selenia.geojson",
+      "features": 123
+    },
+    {
+      "path": "legacy/Dragorea/Selenia/Metropolen_Selenia.geojson",
+      "features": 8
+    },
+    {
+      "path": "legacy/Dragorea/Selenia/Staedte_Selenia.geojson",
+      "features": 25
+    },
+    {
+      "path": "legacy/Dragorea/Unreich/Doerfer_Unreich.geojson",
+      "features": 21
+    },
+    {
+      "path": "legacy/Dragorea/Unreich/Festungen_Unreich.geojson",
+      "features": 3
+    },
+    {
+      "path": "legacy/Dragorea/Unreich/Kleinstaedte_Unreich.geojson",
+      "features": 5
+    },
+    {
+      "path": "legacy/Dragorea/Zwingard/Festungen_Zwingard.geojson",
+      "features": 8
+    },
+    {
+      "path": "legacy/Dragorea/Zwingard/Grossstaedte_Zwingard.geojson",
+      "features": 2
+    },
+    {
+      "path": "legacy/Dragorea/Zwingard/Kleinstaedte_Zwingard.geojson",
+      "features": 10
+    },
+    {
+      "path": "legacy/Dragorea/Zwingard/Staedte_Zwingard.geojson",
+      "features": 14
+    },
+    {
+      "path": "legacy/FestungenLorakis.geojson",
+      "features": 5
+    },
+    {
+      "path": "legacy/GrossstaedteLorakis.geojson",
+      "features": 27
+    },
+    {
+      "path": "legacy/MetropolenLorakis.geojson",
+      "features": 17
+    },
+    {
+      "path": "legacy/Pash_Anar/Farukan/Festungen_Farukan.geojson",
+      "features": 6
+    },
+    {
+      "path": "legacy/Pash_Anar/Farukan/Grossstaedte_Farukan.geojson",
+      "features": 12
+    },
+    {
+      "path": "legacy/Pash_Anar/Farukan/Kleinstaedte_Farukan.geojson",
+      "features": 48
+    },
+    {
+      "path": "legacy/Pash_Anar/Farukan/Metropolen_Farukan.geojson",
+      "features": 4
+    },
+    {
+      "path": "legacy/Pash_Anar/Farukan/Staedte_Farukan.geojson",
+      "features": 27
+    },
+    {
+      "path": "legacy/Pash_Anar/Flammensenke/Festungen_Flammensenke.geojson",
+      "features": 2
+    },
+    {
+      "path": "legacy/Pash_Anar/Flammensenke/Kleinstaedte_Flammensenke.geojson",
+      "features": 8
+    },
+    {
+      "path": "legacy/Pash_Anar/Flammensenke/Metropolen_Flammensenke.geojson",
+      "features": 2
+    },
+    {
+      "path": "legacy/Pash_Anar/Flammensenke/Staedte_Flammensenke.geojson",
+      "features": 5
+    },
+    {
+      "path": "legacy/Pash_Anar/Surmarkar/Doerfer_Surmarkar.geojson",
+      "features": 3
+    },
+    {
+      "path": "legacy/Pash_Anar/Surmarkar/Festungen_Surmarkar.geojson",
+      "features": 2
+    },
+    {
+      "path": "legacy/Pash_Anar/Surmarkar/Kleinstaedte_Surmarkar.geojson",
+      "features": 3
+    },
+    {
+      "path": "legacy/Pash_Anar/Surmarkar/Metropolen_Surmarkar.geojson",
+      "features": 0
+    },
+    {
+      "path": "legacy/StaedteLorakis.geojson",
+      "features": 32
+    },
+    {
+      "path": "legacy/Takasadu/Zhoujiang/Festungen_Zhoujiang.geojson",
+      "features": 10
+    },
+    {
+      "path": "legacy/Takasadu/Zhoujiang/Grossstaedte_Zhoujiang.geojson",
+      "features": 8
+    },
+    {
+      "path": "legacy/Takasadu/Zhoujiang/Kleinstaedte_Zhoujiang.geojson",
+      "features": 32
+    },
+    {
+      "path": "legacy/Takasadu/Zhoujiang/Metropolen_Zhoujiang.geojson",
+      "features": 4
+    },
+    {
+      "path": "legacy/Takasadu/Zhoujiang/Staedte_Zhoujiang.geojson",
+      "features": 25
+    }
+  ]
+}

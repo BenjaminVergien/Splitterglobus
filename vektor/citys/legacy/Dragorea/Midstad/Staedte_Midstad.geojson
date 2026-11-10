@@ -1,0 +1,36 @@
+{
+  "type": "FeatureCollection",
+  "source": "Local Splitterglobus settlement KML snapshot",
+  "license_reference": "http://www.splitterglobus.de/lizenz/",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Midstad/Staedte_Midstad.kml#1",
+      "properties": {
+        "Name": "Hellberg",
+        "wiki_title": "Hellberg",
+        "display_name": "Hellberg",
+        "category": "staedte",
+        "region": "Midstad",
+        "description": "<b>Bevölkerung:</b> 18000\n<br>(60% Menschen, 25% Zwerge, 10% Gnome, 5% Varge)\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Midstad/Staedte_Midstad.kml",
+        "source_record": 1,
+        "source_coordinates": "-20.219564, 31.453989"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -20.219564,
+          31.453989
+        ]
+      }
+    }
+  ]
+}

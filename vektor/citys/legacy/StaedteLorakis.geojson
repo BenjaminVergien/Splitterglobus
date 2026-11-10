@@ -1,0 +1,935 @@
+{
+  "type": "FeatureCollection",
+  "source": "Local Splitterglobus settlement KML snapshot",
+  "license_reference": "http://www.splitterglobus.de/lizenz/",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml#1",
+      "properties": {
+        "Name": "Valos",
+        "wiki_title": "Valos",
+        "display_name": "Valos",
+        "category": "staedte",
+        "region": "Lorakis",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml",
+        "source_record": 1,
+        "source_coordinates": "-22.124542, 29.120947"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -22.124542,
+          29.120947
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml#2",
+      "properties": {
+        "Name": "Ruraroate",
+        "wiki_title": "Ruraroate",
+        "display_name": "Ruraroate",
+        "category": "staedte",
+        "region": "Lorakis",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml",
+        "source_record": 2,
+        "source_coordinates": "-8.193330, 10.127429"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.19333,
+          10.127429
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml#3",
+      "properties": {
+        "Name": "Pirimoy",
+        "wiki_title": "Pirimoy",
+        "display_name": "Pirimoy",
+        "category": "staedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 10000\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml",
+        "source_record": 3,
+        "source_coordinates": "19.789535,  3.591320"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.789535,
+          3.59132
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml#4",
+      "properties": {
+        "Name": "Süd-Arkuri",
+        "wiki_title": "Süd-Arkuri",
+        "display_name": "Süd-Arkuri",
+        "category": "staedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 1500\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml",
+        "source_record": 4,
+        "source_coordinates": "22.218421, 10.060364"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.218421,
+          10.060364
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml#5",
+      "properties": {
+        "Name": "Pekangat",
+        "wiki_title": "Pekangat",
+        "display_name": "Pekangat",
+        "category": "staedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 10000\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml",
+        "source_record": 5,
+        "source_coordinates": "37.792077,  7.997447"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.792077,
+          7.997447
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml#6",
+      "properties": {
+        "Name": "Go-Tan",
+        "wiki_title": "Go-Tan",
+        "display_name": "Go-Tan",
+        "category": "staedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 56000\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml",
+        "source_record": 6,
+        "source_coordinates": "36.599107, 27.248286"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.599107,
+          27.248286
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml#7",
+      "properties": {
+        "Name": "Lunwan",
+        "wiki_title": "Lunwan",
+        "display_name": "Lunwan",
+        "category": "staedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 80000\n<br>\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml",
+        "source_record": 7,
+        "source_coordinates": "42.391329, 27.921240"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.391329,
+          27.92124
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml#8",
+      "properties": {
+        "Name": "Shingoshin",
+        "wiki_title": "Shingoshin",
+        "display_name": "Shingoshin",
+        "category": "staedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 65000\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml",
+        "source_record": 8,
+        "source_coordinates": "37.900323, 19.602671"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.900323,
+          19.602671
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml#9",
+      "properties": {
+        "Name": "Tagsibul",
+        "wiki_title": "Tagsibul",
+        "display_name": "Tagsibul",
+        "category": "staedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 10000\n<br>Alben\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml",
+        "source_record": 9,
+        "source_coordinates": "50.119474, 34.590644"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.119474,
+          34.590644
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml#10",
+      "properties": {
+        "Name": "Bawalin",
+        "wiki_title": "Bawalin",
+        "display_name": "Bawalin",
+        "category": "staedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 25000\n<br>(größtenteils Zwerge)\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml",
+        "source_record": 10,
+        "source_coordinates": "52.028407, 27.965307"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.028407,
+          27.965307
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml#11",
+      "properties": {
+        "Name": "Taglamig",
+        "wiki_title": "Taglamig",
+        "display_name": "Taglamig",
+        "category": "staedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 15000\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml",
+        "source_record": 11,
+        "source_coordinates": "40.703541, 34.355413"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.703541,
+          34.355413
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml#12",
+      "properties": {
+        "Name": "Kimeisha",
+        "wiki_title": "Kimeisha",
+        "display_name": "Kimeisha",
+        "category": "staedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 7000\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml",
+        "source_record": 12,
+        "source_coordinates": "52.532824, 39.074822"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.532824,
+          39.074822
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml#13",
+      "properties": {
+        "Name": "Miari",
+        "wiki_title": "Miari",
+        "display_name": "Miari",
+        "category": "staedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 35000\n<br>(40 % Alben, 20 % Gnome, je 10 % Zwerge, Varge, Menschen und sonstige)\n<br></br><b>Abenteuer:</b></br><a href=\"http://www.splitterwiki.de/wiki/Der Tempel der Tausend Tore\">Der Tempel der Tausend Tore</a> (Offiziell) </br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml",
+        "source_record": 13,
+        "source_coordinates": "29.444981, 38.351759"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.444981,
+          38.351759
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml#14",
+      "properties": {
+        "Name": "Kel Brun",
+        "wiki_title": "Kel Brun",
+        "display_name": "Kel Brun",
+        "category": "staedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 2000\n<br>feste Einwohner, saisonal bis 10.000\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml",
+        "source_record": 14,
+        "source_coordinates": "16.244454, 44.327996"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.244454,
+          44.327996
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml#15",
+      "properties": {
+        "Name": "Korobrom",
+        "wiki_title": "Korobrom",
+        "display_name": "Korobrom",
+        "category": "staedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 65000\n<br>99 % Zwerge\n<br></br><b>Szenario:</b></br><a href=\"http://www.splitterwiki.de/wiki/Das Erbe des Hutzelzwergs\">Das Erbe des Hutzelzwergs</a></br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml",
+        "source_record": 15,
+        "source_coordinates": "2.026887, 39.770937"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.026887,
+          39.770937
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml#16",
+      "properties": {
+        "Name": "Shan-Chevar",
+        "wiki_title": "Shan-Chevar",
+        "display_name": "Shan-Chevar",
+        "category": "staedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 38000\n<br></br><b>Abenteuer:</b></br><a href=\"http://www.splitterwiki.de/wiki/Wettlauf gegen alle Widerstände\">Wettlauf gegen alle Widerstände</a></br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml",
+        "source_record": 16,
+        "source_coordinates": "3.357406, 41.727221"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.357406,
+          41.727221
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml#17",
+      "properties": {
+        "Name": "Camo",
+        "wiki_title": "Camo",
+        "display_name": "Camo",
+        "category": "staedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 45000\n<br>60% Menschen, 20% Alben, 8% Gnome, 8% Varge, 4% Zwerge\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml",
+        "source_record": 17,
+        "source_coordinates": "0.516212, 42.631387"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.516212,
+          42.631387
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml#18",
+      "properties": {
+        "Name": "Meratal",
+        "wiki_title": "Meratal",
+        "display_name": "Meratal",
+        "category": "staedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 55000\n<br>(50% Menschen, 35% Zwerge, 8% Gnome, 5% Varge, 2% Alben)\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml",
+        "source_record": 18,
+        "source_coordinates": "-4.167914, 44.659476"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.167914,
+          44.659476
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml#19",
+      "properties": {
+        "Name": "Arkuri",
+        "wiki_title": "Arkuri",
+        "display_name": "Arkuri",
+        "category": "staedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 13500\n<br>mehrheitlich Menschen, einige Alben- und Gnomen-Familien, kaum Zwerge und Varge\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml",
+        "source_record": 19,
+        "source_coordinates": "-9.219729, 55.696191"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.219729,
+          55.696191
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml#20",
+      "properties": {
+        "Name": "Jordheim",
+        "wiki_title": "Jordheim",
+        "display_name": "Jordheim",
+        "category": "staedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 17000\n<br>Zwerge im Winter\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml",
+        "source_record": 20,
+        "source_coordinates": "-7.549800, 60.636459"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.5498,
+          60.636459
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml#21",
+      "properties": {
+        "Name": "Albronnen",
+        "wiki_title": "Albronnen",
+        "display_name": "Albronnen",
+        "category": "staedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 32000\n<br>(75% Menschen, 20% Alben, 5% Varge)\n<br></br><b>Abenteuer:</b></br><a href=\"http://www.splitterwiki.de/wiki/Türme im Eis\">Türme im Eis</a> (Offiziell) </br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml",
+        "source_record": 21,
+        "source_coordinates": "-11.076772,  48.378827"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -11.076772,
+          48.378827
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml#22",
+      "properties": {
+        "Name": "Stanburg",
+        "wiki_title": "Stanburg",
+        "display_name": "Stanburg",
+        "category": "staedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 12000\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml",
+        "source_record": 22,
+        "source_coordinates": "-26.877178, 42.077296"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -26.877178,
+          42.077296
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml#23",
+      "properties": {
+        "Name": "Catley",
+        "wiki_title": "Catley",
+        "display_name": "Catley",
+        "category": "staedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 12.000\n<br></br><b>Abenteuer:</b></br><a href=\"http://www.splitterwiki.de/wiki/Sommersonnenwende\">Sommersonnenwende</a> (Offiziell) </br><a href=\"http://www.splitterwiki.de/wiki/Blutschwur\">Blutschwur</a> (Offiziell) </br></br><b>Szenario:</b></br><a href=\"http://www.splitterwiki.de/wiki/Splittermond: Die Musik - Das Booklet\">Splittermond: Die Musik - Das Booklet</a> (Offiziell) </br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml",
+        "source_record": 23,
+        "source_coordinates": "-25.858770, 47.455356"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -25.85877,
+          47.455356
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml#24",
+      "properties": {
+        "Name": "Aurigion",
+        "wiki_title": "Aurigion",
+        "display_name": "Aurigion",
+        "category": "staedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 31000\n<br>(überwiegend Menschen, etwa 2.000 Varge, je 1.000 Alben, Gnome und Zwerge)\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml",
+        "source_record": 24,
+        "source_coordinates": "-5.784529, 36.483736"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.784529,
+          36.483736
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml#25",
+      "properties": {
+        "Name": "Fulnia",
+        "wiki_title": "Fulnia",
+        "display_name": "Fulnia",
+        "category": "staedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 44.000\n<br>(vorwiegend Menschen, etwa 3.000 Alben, 2.000 Zwerge und je ca. 1.000 Gnome und Varge)\n<br></br><b>Szenario:</b></br><a href=\"http://www.splitterwiki.de/wiki/Bestie vom Gévaudan\">Bestie vom Gévaudan</a></br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml",
+        "source_record": 25,
+        "source_coordinates": "-9.022549, 33.531901"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.022549,
+          33.531901
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml#26",
+      "properties": {
+        "Name": "Nuum",
+        "wiki_title": "Nuum",
+        "display_name": "Nuum",
+        "category": "staedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 49000\n<br>(vorwiegend Menschen, je 500 Alben und Zwerge, keine Gnome und Varge, ca. 1.000 Seltsame: Untote, Golems, usw.\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml",
+        "source_record": 26,
+        "source_coordinates": "-8.690537, 35.237266"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.690537,
+          35.237266
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml#27",
+      "properties": {
+        "Name": "Majahd",
+        "wiki_title": "Majahd",
+        "display_name": "Majahd",
+        "category": "staedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 18.000\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml",
+        "source_record": 27,
+        "source_coordinates": "13.902110, 33.126851"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.90211,
+          33.126851
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml#28",
+      "properties": {
+        "Name": "Ranah",
+        "wiki_title": "Ranah",
+        "display_name": "Ranah",
+        "category": "staedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 3000\n<br>im Wasser- und Saatmond entsteht eine große Zeltstadt, in der sich fast alle Tarr versammeln\n<br></br><b>Abenteuer:</b></br><a href=\"http://www.splitterwiki.de/wiki/Zügelloser Zorn\">Zügelloser Zorn</a> (Offiziell) </br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml",
+        "source_record": 28,
+        "source_coordinates": "3.803633, 19.617736"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.803633,
+          19.617736
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml#29",
+      "properties": {
+        "Name": "Vaipur",
+        "wiki_title": "Vaipur",
+        "display_name": "Vaipur",
+        "category": "staedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 34000\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml",
+        "source_record": 29,
+        "source_coordinates": "15.586373, 21.949607"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.586373,
+          21.949607
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml#30",
+      "properties": {
+        "Name": "Bharrasch",
+        "wiki_title": "Bharrasch",
+        "display_name": "Bharrasch",
+        "category": "staedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 15000\n<br>(40% Menschen, 30% Varge, 25% Gnome (Keshabid und auch Keshubim), wenige Alben und noch weniger Zwerge)\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml",
+        "source_record": 30,
+        "source_coordinates": "12.809839, 16.707666"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.809839,
+          16.707666
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml#31",
+      "properties": {
+        "Name": "Siadal",
+        "wiki_title": "Siadal",
+        "display_name": "Siadal",
+        "category": "staedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 15000\n<br>viele Magiekundige, Tier- und Naturgeister\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml",
+        "source_record": 31,
+        "source_coordinates": "2.672119, 11.725525"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.672119,
+          11.725525
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml#32",
+      "properties": {
+        "Name": "Borgawai",
+        "wiki_title": "Borgawai",
+        "display_name": "Borgawai",
+        "category": "staedte",
+        "region": "Lorakis",
+        "description": "<b>Bevölkerung:</b> 20000\n<br>(60% Menschen, 26% Alben, 13% Zwerge, 1% andere)\n<br></br><b>Abenteuer:</b></br><a href=\"http://www.splitterwiki.de/wiki/Tanz auf dem Vulkan\">Tanz auf dem Vulkan</a></br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/StaedteLorakis.kml",
+        "source_record": 32,
+        "source_coordinates": "15.833180, 12.835139"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.83318,
+          12.835139
+        ]
+      }
+    }
+  ]
+}

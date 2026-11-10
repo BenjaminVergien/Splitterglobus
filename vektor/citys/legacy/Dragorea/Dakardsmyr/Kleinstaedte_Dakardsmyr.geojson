@@ -1,0 +1,326 @@
+{
+  "type": "FeatureCollection",
+  "source": "Local Splitterglobus settlement KML snapshot",
+  "license_reference": "http://www.splitterglobus.de/lizenz/",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Dakardsmyr/Kleinstaedte_Dakardsmyr.kml#1",
+      "properties": {
+        "Name": "Myrkansmund",
+        "wiki_title": "Myrkansmund",
+        "display_name": "Myrkansmund",
+        "category": "kleinstaedte",
+        "region": "Dakardsmyr",
+        "description": "<b>Bevölkerung:</b> 5000\n<br>80% Gnome, 15% Menschen, 5% Alben, wenige Varge und Zwerge\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Kleinstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Kleinstadt-h",
+        "icon": "vektor/citys/icons/ESK.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Dakardsmyr/Kleinstaedte_Dakardsmyr.kml",
+        "source_record": 1,
+        "source_coordinates": "-21.090631,  45.977379"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -21.090631,
+          45.977379
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Dakardsmyr/Kleinstaedte_Dakardsmyr.kml#2",
+      "properties": {
+        "Name": "Gründelgrund",
+        "wiki_title": "Gründelgrund",
+        "display_name": "Gründelgrund",
+        "category": "kleinstaedte",
+        "region": "Dakardsmyr",
+        "description": "<b>Bevölkerung:</b> 3500\n<br>etwa 90% Sumpfgnome, 10% andere\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Kleinstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Kleinstadt-h",
+        "icon": "vektor/citys/icons/ESK.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Dakardsmyr/Kleinstaedte_Dakardsmyr.kml",
+        "source_record": 2,
+        "source_coordinates": "-20.196026, 46.180211"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -20.196026,
+          46.180211
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Dakardsmyr/Kleinstaedte_Dakardsmyr.kml#3",
+      "properties": {
+        "Name": "Salawaith",
+        "wiki_title": "Salawaith",
+        "display_name": "Salawaith",
+        "category": "kleinstaedte",
+        "region": "Dakardsmyr",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Kleinstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Kleinstadt-h",
+        "icon": "vektor/citys/icons/ESK.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Dakardsmyr/Kleinstaedte_Dakardsmyr.kml",
+        "source_record": 3,
+        "source_coordinates": "-22.120848, 46.430979"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -22.120848,
+          46.430979
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Dakardsmyr/Kleinstaedte_Dakardsmyr.kml#4",
+      "properties": {
+        "Name": "Druwyck",
+        "wiki_title": "Druwyck",
+        "display_name": "Druwyck",
+        "category": "kleinstaedte",
+        "region": "Dakardsmyr",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Kleinstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Kleinstadt-h",
+        "icon": "vektor/citys/icons/ESK.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Dakardsmyr/Kleinstaedte_Dakardsmyr.kml",
+        "source_record": 4,
+        "source_coordinates": "-22.250761, 46.679531"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -22.250761,
+          46.679531
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Dakardsmyr/Kleinstaedte_Dakardsmyr.kml#5",
+      "properties": {
+        "Name": "Ceaward",
+        "wiki_title": "Ceaward",
+        "display_name": "Ceaward",
+        "category": "kleinstaedte",
+        "region": "Dakardsmyr",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Kleinstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Kleinstadt-h",
+        "icon": "vektor/citys/icons/ESK.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Dakardsmyr/Kleinstaedte_Dakardsmyr.kml",
+        "source_record": 5,
+        "source_coordinates": "-20.027759, 46.638826"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -20.027759,
+          46.638826
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Dakardsmyr/Kleinstaedte_Dakardsmyr.kml#6",
+      "properties": {
+        "Name": "Beverham",
+        "wiki_title": "Beverham",
+        "display_name": "Beverham",
+        "category": "kleinstaedte",
+        "region": "Dakardsmyr",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Kleinstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Kleinstadt-h",
+        "icon": "vektor/citys/icons/ESK.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Dakardsmyr/Kleinstaedte_Dakardsmyr.kml",
+        "source_record": 6,
+        "source_coordinates": "-22.568980, 45.145824"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -22.56898,
+          45.145824
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Dakardsmyr/Kleinstaedte_Dakardsmyr.kml#7",
+      "properties": {
+        "Name": "Ivernith",
+        "wiki_title": "Ivernith",
+        "display_name": "Ivernith",
+        "category": "kleinstaedte",
+        "region": "Dakardsmyr",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Kleinstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Kleinstadt-h",
+        "icon": "vektor/citys/icons/ESK.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Dakardsmyr/Kleinstaedte_Dakardsmyr.kml",
+        "source_record": 7,
+        "source_coordinates": "-22.677369, 46.031027"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -22.677369,
+          46.031027
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Dakardsmyr/Kleinstaedte_Dakardsmyr.kml#8",
+      "properties": {
+        "Name": "Deverist",
+        "wiki_title": "Deverist",
+        "display_name": "Deverist",
+        "category": "kleinstaedte",
+        "region": "Dakardsmyr",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Kleinstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Kleinstadt-h",
+        "icon": "vektor/citys/icons/ESK.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Dakardsmyr/Kleinstaedte_Dakardsmyr.kml",
+        "source_record": 8,
+        "source_coordinates": "-24.2340, 46.0561"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -24.234,
+          46.0561
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Dakardsmyr/Kleinstaedte_Dakardsmyr.kml#9",
+      "properties": {
+        "Name": "Samhuis",
+        "wiki_title": "Samhuis",
+        "display_name": "Samhuis",
+        "category": "kleinstaedte",
+        "region": "Dakardsmyr",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Kleinstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Kleinstadt-h",
+        "icon": "vektor/citys/icons/ESK.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Dakardsmyr/Kleinstaedte_Dakardsmyr.kml",
+        "source_record": 9,
+        "source_coordinates": "-23.9972, 45.3300"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -23.9972,
+          45.33
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Dakardsmyr/Kleinstaedte_Dakardsmyr.kml#10",
+      "properties": {
+        "Name": "Campden",
+        "wiki_title": "Campden",
+        "display_name": "Campden",
+        "category": "kleinstaedte",
+        "region": "Dakardsmyr",
+        "description": "<b>Bevölkerung:</b> \n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Kleinstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Kleinstadt-h",
+        "icon": "vektor/citys/icons/ESK.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Dakardsmyr/Kleinstaedte_Dakardsmyr.kml",
+        "source_record": 10,
+        "source_coordinates": "-23.2122, 44.3048"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -23.2122,
+          44.3048
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Dakardsmyr/Kleinstaedte_Dakardsmyr.kml#11",
+      "properties": {
+        "Name": "Starresheim",
+        "wiki_title": "Starresheim",
+        "display_name": "Starresheim",
+        "category": "kleinstaedte",
+        "region": "Dakardsmyr",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Kleinstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Kleinstadt-h",
+        "icon": "vektor/citys/icons/ESK.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Dakardsmyr/Kleinstaedte_Dakardsmyr.kml",
+        "source_record": 11,
+        "source_coordinates": "-23.0109, 43.8458"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -23.0109,
+          43.8458
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "type": "FeatureCollection",
+  "source": "Local Splitterglobus settlement KML snapshot",
+  "license_reference": "http://www.splitterglobus.de/lizenz/",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Metropolen_Zhoujiang.kml#1",
+      "properties": {
+        "Name": "Palitan",
+        "wiki_title": "Palitan",
+        "display_name": "Palitan",
+        "category": "metropolen",
+        "region": "Zhoujiang",
+        "description": "<b>Bevölkerung:</b> 282000\n<br>75 % Menschen, danach Gnome, Alben, Varge und Zwerge; etliche Dragoreer\n<br></br><b>Abenteuer:</b></br><a href=\"http://www.splitterwiki.de/wiki/Die Seidene Stadt\">Die Seidene Stadt</a> (Offiziell) </br><a href=\"http://www.splitterwiki.de/wiki/Der Schatten von Palitan\">Der Schatten von Palitan</a> (Offiziell) </br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Metropole_Asiatisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Metropole_Asiatisch-h",
+        "icon": "vektor/citys/icons/FM.png",
+        "source": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Metropolen_Zhoujiang.kml",
+        "source_record": 1,
+        "source_coordinates": "39.074754, 42.454674"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.074754,
+          42.454674
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Metropolen_Zhoujiang.kml#2",
+      "properties": {
+        "Name": "Atasato",
+        "wiki_title": "Atasato",
+        "display_name": "Atasato",
+        "category": "metropolen",
+        "region": "Zhoujiang",
+        "description": "<b>Bevölkerung:</b> 100000\n<br>(50 % Alben, 20 % Menschen, je 10 % Zwerge, Varge, Gnome)\n<br></br><b>Abenteuer:</b></br><a href=\"http://www.splitterwiki.de/wiki/Die Seidene Stadt\">Die Seidene Stadt</a> (Offiziell) </br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Metropole_Asiatisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Metropole_Asiatisch-h",
+        "icon": "vektor/citys/icons/FM.png",
+        "source": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Metropolen_Zhoujiang.kml",
+        "source_record": 2,
+        "source_coordinates": "37.901052, 42.952805"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.901052,
+          42.952805
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Metropolen_Zhoujiang.kml#3",
+      "properties": {
+        "Name": "Silangan",
+        "wiki_title": "Silangan",
+        "display_name": "Silangan",
+        "category": "metropolen",
+        "region": "Zhoujiang",
+        "description": "<b>Bevölkerung:</b> 65000\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Metropole_Asiatisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Metropole_Asiatisch-h",
+        "icon": "vektor/citys/icons/FM.png",
+        "source": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Metropolen_Zhoujiang.kml",
+        "source_record": 3,
+        "source_coordinates": "42.175201, 42.874343"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.175201,
+          42.874343
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Metropolen_Zhoujiang.kml#4",
+      "properties": {
+        "Name": "Inani",
+        "wiki_title": "Inani",
+        "display_name": "Inani",
+        "category": "metropolen",
+        "region": "Zhoujiang",
+        "description": "<b>Bevölkerung:</b> 80000\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Metropole_Asiatisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Metropole_Asiatisch-h",
+        "icon": "vektor/citys/icons/FM.png",
+        "source": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Metropolen_Zhoujiang.kml",
+        "source_record": 4,
+        "source_coordinates": "27.815046, 41.514908"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.815046,
+          41.514908
+        ]
+      }
+    }
+  ]
+}

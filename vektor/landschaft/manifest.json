@@ -1,0 +1,697 @@
+{
+  "source_files": 163,
+  "features": 483,
+  "categories": {
+    "berge": 57,
+    "waelder": 92,
+    "fluesse": 173,
+    "seen": 25,
+    "suempfe": 18,
+    "wuesten": 12,
+    "meer": 38,
+    "sonstige": 68
+  },
+  "geometries": {
+    "Point": 233,
+    "Polygon": 77,
+    "LineString": 173
+  },
+  "files": [
+    {
+      "path": "Lorakis/Landschaft/Berge/Berge_Farukan.kml",
+      "features": 3
+    },
+    {
+      "path": "Lorakis/Landschaft/Berge/Berge_Flammensenke.kml",
+      "features": 7
+    },
+    {
+      "path": "Lorakis/Landschaft/Berge/Berge_Lorakis.kml",
+      "features": 16
+    },
+    {
+      "path": "Lorakis/Landschaft/Berge/Berge_Selenia.kml",
+      "features": 14
+    },
+    {
+      "path": "Lorakis/Landschaft/Berge/Berge_Sumarkar.kml",
+      "features": 2
+    },
+    {
+      "path": "Lorakis/Landschaft/Berge/Berge_Unreich.kml",
+      "features": 2
+    },
+    {
+      "path": "Lorakis/Landschaft/Berge/Berge_Zhoujiang.kml",
+      "features": 6
+    },
+    {
+      "path": "Lorakis/Landschaft/Berge/Berge_Zwingard.kml",
+      "features": 7
+    },
+    {
+      "path": "Lorakis/Landschaft/Waelder/Waelder_Farukan.kml",
+      "features": 10
+    },
+    {
+      "path": "Lorakis/Landschaft/Waelder/Waelder_Flammensenke.kml",
+      "features": 2
+    },
+    {
+      "path": "Lorakis/Landschaft/Waelder/Waelder_Selenia.kml",
+      "features": 36
+    },
+    {
+      "path": "Lorakis/Landschaft/Waelder/Waelder_Unreich.kml",
+      "features": 10
+    },
+    {
+      "path": "Lorakis/Landschaft/Waelder/Waelder_Zhoujiang.kml",
+      "features": 14
+    },
+    {
+      "path": "Lorakis/Landschaft/Waelder/Waelder_Zwingard.kml",
+      "features": 20
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Dragorea/Aar.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Dragorea/Arkenir.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Dragorea/Belge.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Dragorea/Beverist.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Dragorea/Blutwasser.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Dragorea/Bolgas.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Dragorea/Bredic.kml",
+      "features": 2
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Dragorea/Brynde.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Dragorea/Denero.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Dragorea/Draue.kml",
+      "features": 2
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Dragorea/Draugis.kml",
+      "features": 5
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Dragorea/Ehutrenka.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Dragorea/Eisenwasser.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Dragorea/Flara.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Dragorea/Fralls_Brunnen.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Dragorea/Fyrgen.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Dragorea/Gargelbach.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Dragorea/Gerauke.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Dragorea/Gradysh.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Dragorea/Gruenwasser.kml",
+      "features": 2
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Dragorea/Harre.kml",
+      "features": 3
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Dragorea/Horwyll.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Dragorea/Ivar.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Dragorea/Ivern.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Dragorea/Jgrrhhturghr.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Dragorea/Kalte.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Dragorea/Korau.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Dragorea/Markinde.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Dragorea/Modar.kml",
+      "features": 3
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Dragorea/Myrkan.kml",
+      "features": 19
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Dragorea/Norwen.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Dragorea/Rolke.kml",
+      "features": 4
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Dragorea/Salur.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Dragorea/Sama.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Dragorea/Sande.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Dragorea/Schwarzer_Fluss.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Dragorea/Stanast.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Dragorea/Swefelburn.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Dragorea/Talun.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Dragorea/Tobin.kml",
+      "features": 3
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Dragorea/Toralla.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Dragorea/Trahanhewa.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Dragorea/Truwa.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Dragorea/Tura.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Dragorea/Unkenbach.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Dragorea/Valkyrsaha.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Dragorea/Virna.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Lorakis/Abhinbeg.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Lorakis/Argen.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Lorakis/Arkenir.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Lorakis/Ashur.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Lorakis/Awigi.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Lorakis/Blutwasser.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Lorakis/Cealdea.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Lorakis/Chamuki.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Lorakis/Danai.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Lorakis/Djanur.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Lorakis/Draue.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Lorakis/Draugis.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Lorakis/Gitnadan.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Lorakis/Gol_Danda.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Lorakis/Goldwasser.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Lorakis/Gotor.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Lorakis/Greva.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Lorakis/Jadeband.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Lorakis/Jalon.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Lorakis/Kabila.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Lorakis/Kerrdaroun.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Lorakis/Korau.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Lorakis/Kysokaimagawa.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Lorakis/Lasja.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Lorakis/Luwango.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Lorakis/Mandra.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Lorakis/Modar.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Lorakis/Muron.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Lorakis/Myrkan.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Lorakis/Naoley.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Lorakis/Nazarusz.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Lorakis/Paradash.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Lorakis/Qisheng.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Lorakis/Rolke.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Lorakis/Sialey.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Lorakis/Songje.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Lorakis/Stanast.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Lorakis/Taegong.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Lorakis/Taika.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Lorakis/Taley.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Lorakis/Tembako.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Lorakis/Toralla.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Lorakis/Uljai.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Lorakis/Usgai.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Lorakis/Yeresh.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Pash_Anar/Ashlar.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Pash_Anar/Ashur.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Pash_Anar/Batahash.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Pash_Anar/Chouram.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Pash_Anar/Danai.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Pash_Anar/Darrash.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Pash_Anar/Farukan1.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Pash_Anar/Farukan2.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Pash_Anar/Farukan3.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Pash_Anar/Hyarush.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Pash_Anar/Kerrdaroun.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Pash_Anar/Luwango.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Pash_Anar/Maharati.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Pash_Anar/Naoley.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Pash_Anar/Pardash.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Pash_Anar/Rizdah.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Pash_Anar/Satahash.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Pash_Anar/Taegong.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Pash_Anar/Tahash.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Pash_Anar/Taley.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Pash_Anar/Turbash.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Pash_Anar/Ushur.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Pash_Anar/Yeresh.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Pash_Anar/Yulash.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Takasadu/Bochuanshui.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Takasadu/Bruellender_Molch.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Takasadu/Dabinliu.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Takasadu/Dshuxi.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Takasadu/Gansheng.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Takasadu/Gitnadan.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Takasadu/Goldsandwasser.kml",
+      "features": 4
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Takasadu/Hudonghe.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Takasadu/Jadeband.kml",
+      "features": 6
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Takasadu/Lianxuhe.kml",
+      "features": 2
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Takasadu/Qisheng.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Takasadu/Taosheng.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Takasadu/Yangong.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Fluesse/Takasadu/Yusheng.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Seen/Seen_Farukan.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Landschaft/Seen/Seen_Selenia.kml",
+      "features": 14
+    },
+    {
+      "path": "Lorakis/Landschaft/Seen/Seen_Surmarkar.kml",
+      "features": 2
+    },
+    {
+      "path": "Lorakis/Landschaft/Seen/Seen_Unreich.kml",
+      "features": 2
+    },
+    {
+      "path": "Lorakis/Landschaft/Seen/Seen_Zhoujiang.kml",
+      "features": 4
+    },
+    {
+      "path": "Lorakis/Landschaft/Seen/Seen_Zwingard.kml",
+      "features": 2
+    },
+    {
+      "path": "Lorakis/Landschaft/Suempfe/Suempfe_Selenia.kml",
+      "features": 2
+    },
+    {
+      "path": "Lorakis/Landschaft/Suempfe/Suempfe_Unreich.kml",
+      "features": 4
+    },
+    {
+      "path": "Lorakis/Landschaft/Suempfe/Suempfe_Zhoujiang.kml",
+      "features": 12
+    },
+    {
+      "path": "Lorakis/Landschaft/Wuesten/Wuesten_Sumarkar.kml",
+      "features": 12
+    },
+    {
+      "path": "Lorakis/Landschaft/Meer/Dragorea.kml",
+      "features": 12
+    },
+    {
+      "path": "Lorakis/Landschaft/Meer/Lorakis.kml",
+      "features": 23
+    },
+    {
+      "path": "Lorakis/Landschaft/Meer/PashAnar.kml",
+      "features": 3
+    },
+    {
+      "path": "Lorakis/Landschaft/Sonstige/Sonstige_Dakardsmyr.kml",
+      "features": 5
+    },
+    {
+      "path": "Lorakis/Landschaft/Sonstige/Sonstige_Flammensenke.kml",
+      "features": 6
+    },
+    {
+      "path": "Lorakis/Landschaft/Sonstige/Sonstige_Lorakis.kml",
+      "features": 31
+    },
+    {
+      "path": "Lorakis/Landschaft/Sonstige/Sonstige_Selenia.kml",
+      "features": 7
+    },
+    {
+      "path": "Lorakis/Landschaft/Sonstige/Sonstige_Unreich.kml",
+      "features": 9
+    },
+    {
+      "path": "Lorakis/Landschaft/Sonstige/Sonstige_Zhoujiang.kml",
+      "features": 10
+    }
+  ],
+  "geometry_repairs": [
+    {
+      "source": "Lorakis/Landschaft/Waelder/Waelder_Selenia.kml",
+      "source_record": 35,
+      "name": "Nördliche Wälder",
+      "repairs": [
+        {
+          "ring": 0,
+          "operation": "Appended first coordinate to close ring"
+        }
+      ]
+    },
+    {
+      "source": "Lorakis/Landschaft/Seen/Seen_Zhoujiang.kml",
+      "source_record": 1,
+      "name": "Maishi-See",
+      "repairs": [
+        {
+          "ring": 0,
+          "operation": "Appended first coordinate to close ring"
+        }
+      ]
+    }
+  ]
+}

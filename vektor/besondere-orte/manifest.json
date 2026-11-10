@@ -1,0 +1,91 @@
+{
+  "source_files": 18,
+  "features": 214,
+  "categories": {
+    "sehenswuerdigkeiten": 89,
+    "ruinen": 55,
+    "kloester": 5,
+    "weisse-flecken": 65
+  },
+  "geometry_repairs": [],
+  "style_repairs": [
+    {
+      "missing_style": "Weisse_Flecken-n",
+      "used_style": "Weisse_Flecken-h"
+    }
+  ],
+  "files": [
+    {
+      "path": "Lorakis/Besondere_Orte/Dragorea/Blutgrasweite/Besondere_Orte_Blutgrasweite.kml",
+      "features": 6
+    },
+    {
+      "path": "Lorakis/Besondere_Orte/Dragorea/Blutgrasweite/Ruinen_Blutgrasweite.kml",
+      "features": 16
+    },
+    {
+      "path": "Lorakis/Besondere_Orte/Dragorea/Selenia/Besondere_Orte_Selenia.kml",
+      "features": 15
+    },
+    {
+      "path": "Lorakis/Besondere_Orte/Dragorea/Selenia/Ruinen_Selenia.kml",
+      "features": 2
+    },
+    {
+      "path": "Lorakis/Besondere_Orte/Dragorea/Unreich/Besondere_Orte_Unreich.kml",
+      "features": 18
+    },
+    {
+      "path": "Lorakis/Besondere_Orte/Dragorea/Unreich/Ruinen_Unreich.kml",
+      "features": 22
+    },
+    {
+      "path": "Lorakis/Besondere_Orte/Dragorea/Zwingard/Besondere_Orte_Midstad_Zwingard.kml",
+      "features": 2
+    },
+    {
+      "path": "Lorakis/Besondere_Orte/Dragorea/Zwingard/Ruinen_Midstad_Zwingard.kml",
+      "features": 3
+    },
+    {
+      "path": "Lorakis/Besondere_Orte/Pash_Anar/Farukan/Besondere_Orte_Farukan.kml",
+      "features": 12
+    },
+    {
+      "path": "Lorakis/Besondere_Orte/Pash_Anar/Farukan/Ruinen_Farukan.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Besondere_Orte/Pash_Anar/Flammensenke/Besondere_Orte_Flammensenke.kml",
+      "features": 16
+    },
+    {
+      "path": "Lorakis/Besondere_Orte/Pash_Anar/Flammensenke/Ruinen_Flammensenke.kml",
+      "features": 8
+    },
+    {
+      "path": "Lorakis/Besondere_Orte/Pash_Anar/Surmarkar/Besondere_Orte_Surmarkar.kml",
+      "features": 3
+    },
+    {
+      "path": "Lorakis/Besondere_Orte/Pash_Anar/Surmarkar/Ruinen_Surmarkar.kml",
+      "features": 2
+    },
+    {
+      "path": "Lorakis/Besondere_Orte/Takasadu/Zhoujiang/Besondere_Orte_Zhoujiang.kml",
+      "features": 17
+    },
+    {
+      "path": "Lorakis/Besondere_Orte/Takasadu/Zhoujiang/Kloster_Zhoujiang.kml",
+      "features": 5
+    },
+    {
+      "path": "Lorakis/Besondere_Orte/Takasadu/Zhoujiang/Ruinen_Zhoujiang.kml",
+      "features": 1
+    },
+    {
+      "path": "Lorakis/Besondere_Orte/Weisseflecken.kml",
+      "features": 65
+    }
+  ]
+}

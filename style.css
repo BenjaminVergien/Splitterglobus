@@ -1,0 +1,149 @@
+.marker-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  pointer-events: auto;
+  cursor: pointer;
+}
+
+.marker-label {
+  margin-top: 2px;
+  font-size: 12px;
+  background: rgba(255,255,255,0.8);
+  padding: 1px 4px;
+  border-radius: 3px;
+  white-space: nowrap;
+  font-family: sans-serif;
+  color: #222;
+}
+.marker-container.marker-without-wiki { pointer-events: none; cursor: inherit; }
+.marker-container[hidden] { display: none; }
+.moonpath-label { padding: 3px 8px; border: 1px solid var(--path-color, #706554); border-radius: 6px; background: #faf8f3eb; color: #40392e; font: 600 12px/1.4 system-ui, sans-serif; white-space: nowrap; box-shadow: 0 1px 5px #0004; cursor: pointer; z-index: 3; }
+.moonpath-label[hidden] { display: none; }
+.moonpath-label:hover, .moonpath-label.is-selected { background: #fff1c8; }
+.moonpath-label:focus-visible { outline: 3px solid #dfa735; outline-offset: 3px; }
+.widget-mode .moonpath-label { pointer-events: none; cursor: inherit; }
+.landscape-label { display: flex; align-items: center; gap: 4px; max-width: 220px; color: var(--landscape-color, #64563d); font: 600 12px/1.25 system-ui, sans-serif; text-align: center; text-shadow: 0 0 3px #fff, 0 0 5px #fff, 0 1px 2px #fff; cursor: pointer; z-index: 2; }
+.landscape-label img { width: 22px; height: 22px; object-fit: contain; }
+.landscape-label[hidden] { display: none; }
+.landscape-label:focus-visible, .landscape-label.is-selected { outline: 2px solid #dfa735; outline-offset: 3px; border-radius: 3px; }
+.widget-mode .landscape-label { pointer-events: none; cursor: inherit; }
+.landscape-label-without-wiki { pointer-events: none; cursor: inherit; }
+
+  .distance-container {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    z-index: 2;
+  }
+  .distance-container > * {
+    background-color: rgba(0, 0, 0, 0.5);
+    color: #fff;
+    font-size: 11px;
+    line-height: 18px;
+    display: block;
+    margin: 0;
+    padding: 5px 10px;
+    border-radius: 3px;
+  }
+
+:root { --wiki-width: 420px; --wiki-ink: #302f29; --wiki-accent: #276c70; }
+.layer-bar { position: absolute; top: 16px; left: 16px; z-index: 4; display: flex; gap: 6px; padding: 6px; background: #faf8f3f5; border: 1px solid #dbd6c9; border-radius: 12px; box-shadow: 0 3px 16px #0003; font: 12px/1.2 system-ui, sans-serif; }
+.layer-bar { flex-wrap: wrap; max-width: calc(100vw - 32px); box-sizing: border-box; }
+body.wiki-open .layer-bar { max-width: calc(100vw - var(--wiki-width) - 32px); }
+.layer-toggle { display: flex; flex-direction: column; align-items: center; gap: 5px; min-width: 66px; padding: 10px 12px; border: 1px solid transparent; border-radius: 7px; background: #eeede9; color: #858681; font: inherit; cursor: pointer; }
+.layer-toggle svg { width: 25px; height: 25px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.layer-toggle[aria-pressed="true"] { color: #227976; background: #e0ede6; border-color: #9cbbb0; }
+.layer-toggle[aria-pressed="true"] svg { fill: #b9d7bc; }
+.layer-toggle[aria-pressed="mixed"] { color: #227976; background: linear-gradient(135deg, #e0ede6 50%, #eeede9 50%); border-color: #9cbbb0; }
+.landscape-control { display: flex; gap: 2px; }
+.landscape-expand { background: #eeede9; border: 1px solid transparent; border-radius: 5px; color: #696c62; cursor: pointer; padding: 0 7px; font-size: 15px; }
+.landscape-expand[aria-expanded="true"] { background: #e0ede6; color: #227976; }
+.landscape-expand:focus-visible { outline: 3px solid #dfa735; outline-offset: 2px; }
+.landscape-panel { position: absolute; top: calc(100% + 8px); left: 0; width: min(430px, calc(100vw - 32px)); box-sizing: border-box; padding: 18px; background: #faf8f3; border: 1px solid #dbd6c9; border-radius: 12px; box-shadow: 0 3px 16px #0003; max-height: calc(100dvh - 180px); overflow-y: auto; }
+.landscape-panel[hidden] { display: none; }
+body.wiki-open .landscape-panel { width: min(430px, calc(100vw - var(--wiki-width) - 32px)); }
+.landscape-panel strong { font-size: 15px; color: #40392e; }
+.landscape-panel p { color: #797365; font-size: 12px; line-height: 1.5; margin: 8px 0 14px; }
+.landscape-options { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 7px; }
+#special-places-panel .landscape-options { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.landscape-option { min-width: 0; padding-inline: 4px; }
+.landscape-option[aria-pressed="true"] { color: var(--layer-color); }
+.landscape-option[aria-pressed="true"] svg { fill: none; }
+.layer-toggle:hover { border-color: #9cbbb0; }
+.layer-toggle:focus-visible, .country-label:focus-visible { outline: 3px solid #dfa735; outline-offset: 3px; }
+.layer-toggle:disabled { cursor: wait; opacity: .65; }
+.layer-toggle[aria-busy="true"] svg { animation: layer-pulse 1s ease-in-out infinite alternate; }
+@keyframes layer-pulse { to { opacity: .25; } }
+@media (prefers-reduced-motion: reduce) { .layer-toggle[aria-busy="true"] svg { animation: none; } }
+.layer-status { position: absolute; top: calc(100% + 8px); left: 0; width: 250px; padding: 12px; border: 1px solid #e0c3a0; border-radius: 7px; background: #fff8ec; color: #79562f; }
+.cities-hidden .marker-container, .borders-hidden .country-label { display: none; }
+.widget-mode #coords, .widget-mode #distance { display: none; }
+.widget-mode .marker-container, .widget-mode .country-label { pointer-events: none; cursor: inherit; }
+.country-label.is-selected { color: #ffe3a0; }
+.marker-container:focus-visible { outline: 3px solid #dfa735; outline-offset: 5px; }
+.marker-container.is-selected .marker { filter: drop-shadow(0 0 5px #fff) drop-shadow(0 0 7px #e2ad32); }
+.marker-container.is-selected .marker-label { background: #fff1c8; color: #392e17; }
+html, body { overflow: hidden; }
+#map { position: fixed; inset: 0; }
+body.wiki-open .distance-container { right: calc(var(--wiki-width) + 10px); }
+body.wiki-open .maplibregl-ctrl-bottom-right { right: var(--wiki-width); }
+.wiki-sidebar { position: absolute; inset: 0 0 0 auto; width: var(--wiki-width); z-index: 5; background: #faf8f3; color: var(--wiki-ink); box-shadow: -4px 0 24px #0003; font: 15px/1.55 system-ui, sans-serif; display: flex; flex-direction: column; }
+.wiki-sidebar[hidden], .wiki-sidebar [hidden] { display: none; }
+.wiki-sidebar * { box-sizing: border-box; }
+.wiki-sidebar button, .wiki-sidebar a { -webkit-tap-highlight-color: transparent; }
+.wiki-sidebar button { font: inherit; cursor: pointer; }
+.wiki-sidebar button:focus-visible, .wiki-sidebar a:focus-visible, .wiki-sidebar summary:focus-visible { outline: 3px solid #d09b2f; outline-offset: 3px; }
+.wiki-sidebar a { color: var(--wiki-accent); text-decoration: none; }
+.wiki-sidebar a:hover { text-decoration: underline; }
+.wiki-toolbar { display: flex; align-items: center; gap: 16px; padding: 10px 18px; border-bottom: 1px solid #dfdbd0; min-height: 58px; }
+.wiki-brand { letter-spacing: .16em; font-size: 11px; font-weight: 750; color: #6b7168; flex: 1; }
+.wiki-back, .wiki-close { border: 0; background: transparent; color: var(--wiki-ink); padding: 4px; }
+.wiki-back { font-size: 13px !important; }
+.wiki-close { font-size: 30px !important; line-height: 1 !important; }
+.wiki-content { overflow-y: auto; overscroll-behavior: contain; flex: 1; }
+.wiki-figure { margin: 0; background: #e6e0d3; }
+.wiki-hero { display: block; width: 100%; max-height: 280px; object-fit: contain; }
+.wiki-figure figcaption { font-size: 10px; padding: 5px 16px; background: #eee9dd; }
+.wiki-article { padding: 22px 26px 36px; }
+.wiki-article h1 { font: 36px/1.15 Georgia, serif; margin: 0 0 12px; overflow-wrap: anywhere; }
+.wiki-article h1:focus { outline: none; }
+.wiki-tags { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 14px; }
+.wiki-tags span { font-size: 11px; padding: 3px 10px; background: #e4eeeb; color: #306a65; border-radius: 20px; }
+.wiki-description { font-size: 18px; line-height: 1.5; margin: 12px 0; }
+.wiki-overview { color: #736d61; font-size: 13px; }
+.wiki-facts { border-block: 1px solid #dfdbd0; padding-block: 16px; margin: 22px 0; display: grid; grid-template-columns: 95px 1fr; gap: 12px; font-size: 13px; }
+.wiki-facts dt { color: #7b7569; }
+.wiki-facts dd { margin: 0; overflow-wrap: anywhere; }
+.wiki-drill { border: 0; padding: 0; background: transparent; color: var(--wiki-accent); text-align: left; }
+.wiki-drill:hover { text-decoration: underline; }
+.wiki-source { display: block; margin-top: 18px; padding: 12px 16px; border: 1px solid #c9d8d1; border-radius: 6px; font-size: 13px; text-align: center; }
+.wiki-related h2 { font: 23px Georgia, serif; margin: 28px 0 16px; }
+.wiki-group { border-bottom: 1px solid #dfdbd0; }
+.wiki-group summary { padding: 14px 0; cursor: pointer; font-weight: 600; }
+.wiki-related-list { padding-bottom: 10px; }
+.wiki-related-list .wiki-drill { display: block; width: 100%; padding: 10px 12px; border-radius: 4px; }
+.wiki-related-list .wiki-drill:hover { background: #eeeae0; text-decoration: none; }
+.wiki-drill small { display: block; color: #736d61; font-size: 12px; font-weight: normal; }
+.wiki-notice { color: #736d61; font-size: 13px; padding: 12px 0; }
+.wiki-retry { display: block; margin-top: 10px; border: 1px solid #c7c2b5; background: #eeeae0; padding: 8px 12px; border-radius: 4px; }
+.wiki-announcement { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+@media (max-width: 760px) {
+  :root { --wiki-width: 360px; }
+}
+@media (min-width: 601px) and (max-width: 900px) {
+  body.wiki-open .landscape-options { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 600px) {
+  .layer-bar { top: 10px; left: 10px; padding: 4px; }
+  body.wiki-open .layer-bar { max-width: calc(100vw - 20px); }
+  body.wiki-open .landscape-panel { width: min(430px, calc(100vw - 32px)); }
+  .layer-toggle { min-width: 58px; padding: 8px 10px; }
+  .wiki-sidebar { inset: 38% 0 0; width: 100%; box-shadow: 0 -4px 24px #0003; }
+  .wiki-toolbar { min-height: 48px; padding-block: 6px; }
+  .wiki-hero { max-height: 180px; }
+  .wiki-article { padding: 18px 22px 28px; }
+  body.wiki-open #coords { top: calc(38% - 30px); bottom: auto; font-size: 11px; }
+  body.wiki-open .distance-container { right: 8px; }
+  body.wiki-open .maplibregl-ctrl-bottom-right { right: 0; bottom: 62%; }
+}

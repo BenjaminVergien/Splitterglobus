@@ -1,0 +1,297 @@
+{
+  "type": "FeatureCollection",
+  "source": "Local Splitterglobus settlement KML snapshot",
+  "license_reference": "http://www.splitterglobus.de/lizenz/",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Festungen_Zhoujiang.kml#1",
+      "properties": {
+        "Name": "Sakodo",
+        "wiki_title": "Sakodo",
+        "display_name": "Sakodo",
+        "category": "festungen",
+        "region": "Zhoujiang",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung_Asiatisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung_Asiatisch-h",
+        "icon": "vektor/citys/icons/FF.png",
+        "source": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Festungen_Zhoujiang.kml",
+        "source_record": 1,
+        "source_coordinates": "28.282297, 41.395788"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.282297,
+          41.395788
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Festungen_Zhoujiang.kml#2",
+      "properties": {
+        "Name": "Hongtu-Shira",
+        "wiki_title": "Hongtu-Shira",
+        "display_name": "Hongtu-Shira",
+        "category": "festungen",
+        "region": "Zhoujiang",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung_Asiatisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung_Asiatisch-h",
+        "icon": "vektor/citys/icons/FF.png",
+        "source": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Festungen_Zhoujiang.kml",
+        "source_record": 2,
+        "source_coordinates": "40.689534, 42.300357"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.689534,
+          42.300357
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Festungen_Zhoujiang.kml#3",
+      "properties": {
+        "Name": "Alter Mandarin",
+        "wiki_title": "Alter Mandarin",
+        "display_name": "Alter Mandarin",
+        "category": "festungen",
+        "region": "Zhoujiang",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung_Asiatisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung_Asiatisch-h",
+        "icon": "vektor/citys/icons/FF.png",
+        "source": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Festungen_Zhoujiang.kml",
+        "source_record": 3,
+        "source_coordinates": "37.453728, 43.240408"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.453728,
+          43.240408
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Festungen_Zhoujiang.kml#4",
+      "properties": {
+        "Name": "Turm des silbernen Falken",
+        "wiki_title": "Turm des silbernen Falken",
+        "display_name": "Turm des silbernen Falken",
+        "category": "festungen",
+        "region": "Zhoujiang",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung_Asiatisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung_Asiatisch-h",
+        "icon": "vektor/citys/icons/FF.png",
+        "source": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Festungen_Zhoujiang.kml",
+        "source_record": 4,
+        "source_coordinates": "35.440193, 43.007396"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.440193,
+          43.007396
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Festungen_Zhoujiang.kml#5",
+      "properties": {
+        "Name": "Jadesturm-Feste",
+        "wiki_title": "Jadesturm-Feste",
+        "display_name": "Jadesturm-Feste",
+        "category": "festungen",
+        "region": "Zhoujiang",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung_Asiatisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung_Asiatisch-h",
+        "icon": "vektor/citys/icons/FF.png",
+        "source": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Festungen_Zhoujiang.kml",
+        "source_record": 5,
+        "source_coordinates": "34.469120, 42.835628"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.46912,
+          42.835628
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Festungen_Zhoujiang.kml#6",
+      "properties": {
+        "Name": "Alte Kaiserliche Münze",
+        "wiki_title": "Alte Kaiserliche Münze",
+        "display_name": "Alte Kaiserliche Münze",
+        "category": "festungen",
+        "region": "Zhoujiang",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung_Asiatisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung_Asiatisch-h",
+        "icon": "vektor/citys/icons/FF.png",
+        "source": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Festungen_Zhoujiang.kml",
+        "source_record": 6,
+        "source_coordinates": "25.079312, 39.763143"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.079312,
+          39.763143
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Festungen_Zhoujiang.kml#7",
+      "properties": {
+        "Name": "Gongshi",
+        "wiki_title": "Gongshi",
+        "display_name": "Gongshi",
+        "category": "festungen",
+        "region": "Zhoujiang",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung_Asiatisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung_Asiatisch-h",
+        "icon": "vektor/citys/icons/FF.png",
+        "source": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Festungen_Zhoujiang.kml",
+        "source_record": 7,
+        "source_coordinates": "23.610040, 42.124502"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.61004,
+          42.124502
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Festungen_Zhoujiang.kml#8",
+      "properties": {
+        "Name": "Palast der Gipfelkönige",
+        "wiki_title": "Palast der Gipfelkönige",
+        "display_name": "Palast der Gipfelkönige",
+        "category": "festungen",
+        "region": "Zhoujiang",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung_Asiatisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung_Asiatisch-h",
+        "icon": "vektor/citys/icons/FF.png",
+        "source": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Festungen_Zhoujiang.kml",
+        "source_record": 8,
+        "source_coordinates": "26.129596, 47.865564"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.129596,
+          47.865564
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Festungen_Zhoujiang.kml#9",
+      "properties": {
+        "Name": "Feste Maoquiao",
+        "wiki_title": "Feste Maoquiao",
+        "display_name": "Feste Maoquiao",
+        "category": "festungen",
+        "region": "Zhoujiang",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung_Asiatisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung_Asiatisch-h",
+        "icon": "vektor/citys/icons/FF.png",
+        "source": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Festungen_Zhoujiang.kml",
+        "source_record": 9,
+        "source_coordinates": "34.382725, 45.957672"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.382725,
+          45.957672
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Festungen_Zhoujiang.kml#10",
+      "properties": {
+        "Name": "Baibao",
+        "wiki_title": "Baibao",
+        "display_name": "Baibao",
+        "category": "festungen",
+        "region": "Zhoujiang",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung_Asiatisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung_Asiatisch-h",
+        "icon": "vektor/citys/icons/FF.png",
+        "source": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Festungen_Zhoujiang.kml",
+        "source_record": 10,
+        "source_coordinates": "37.690488, 44.835832"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.690488,
+          44.835832
+        ]
+      }
+    }
+  ]
+}

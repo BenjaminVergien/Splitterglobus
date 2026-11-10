@@ -1,0 +1,65 @@
+{
+  "type": "FeatureCollection",
+  "source": "Local Splitterglobus settlement KML snapshot",
+  "license_reference": "http://www.splitterglobus.de/lizenz/",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Surmarkar/Festungen_Surmarkar.kml#1",
+      "properties": {
+        "Name": "Garashduk",
+        "wiki_title": "Garashduk",
+        "display_name": "Garashduk",
+        "category": "festungen",
+        "region": "Surmarkar",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung-h",
+        "icon": "vektor/citys/icons/EF.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Surmarkar/Festungen_Surmarkar.kml",
+        "source_record": 1,
+        "source_coordinates": "12.436410, 22.505627"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.43641,
+          22.505627
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Surmarkar/Festungen_Surmarkar.kml#2",
+      "properties": {
+        "Name": "Udurim",
+        "wiki_title": "Udurim",
+        "display_name": "Udurim",
+        "category": "festungen",
+        "region": "Surmarkar",
+        "description": "<b>Bevölkerung:</b> 10000\n<br>dazu in Hochzeiten bis zu 10.000 weitere Händler und Reisende der Karawanen\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung-h",
+        "icon": "vektor/citys/icons/EF.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Surmarkar/Festungen_Surmarkar.kml",
+        "source_record": 2,
+        "source_coordinates": "9.410174,  23.323293"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.410174,
+          23.323293
+        ]
+      }
+    }
+  ]
+}

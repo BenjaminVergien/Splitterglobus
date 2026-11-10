@@ -1,0 +1,239 @@
+{
+  "type": "FeatureCollection",
+  "source": "Local Splitterglobus settlement KML snapshot",
+  "license_reference": "http://www.splitterglobus.de/lizenz/",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Grossstaedte_Zhoujiang.kml#1",
+      "properties": {
+        "Name": "Tangtou",
+        "wiki_title": "Tangtou",
+        "display_name": "Tangtou",
+        "category": "grossstaedte",
+        "region": "Zhoujiang",
+        "description": "<b>Bevölkerung:</b> 37500\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt_Asiatisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt_Asiatisch-h",
+        "icon": "vektor/citys/icons/FGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Grossstaedte_Zhoujiang.kml",
+        "source_record": 1,
+        "source_coordinates": "29.308559, 42.581260"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.308559,
+          42.58126
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Grossstaedte_Zhoujiang.kml#2",
+      "properties": {
+        "Name": "Saruzi",
+        "wiki_title": "Saruzi",
+        "display_name": "Saruzi",
+        "category": "grossstaedte",
+        "region": "Zhoujiang",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt_Asiatisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt_Asiatisch-h",
+        "icon": "vektor/citys/icons/FGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Grossstaedte_Zhoujiang.kml",
+        "source_record": 2,
+        "source_coordinates": "25.447274, 40.874531"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.447274,
+          40.874531
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Grossstaedte_Zhoujiang.kml#3",
+      "properties": {
+        "Name": "Timog",
+        "wiki_title": "Timog",
+        "display_name": "Timog",
+        "category": "grossstaedte",
+        "region": "Zhoujiang",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt_Asiatisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt_Asiatisch-h",
+        "icon": "vektor/citys/icons/FGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Grossstaedte_Zhoujiang.kml",
+        "source_record": 3,
+        "source_coordinates": "34.940399, 42.719088"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.940399,
+          42.719088
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Grossstaedte_Zhoujiang.kml#4",
+      "properties": {
+        "Name": "Daoduanlu",
+        "wiki_title": "Daoduanlu",
+        "display_name": "Daoduanlu",
+        "category": "grossstaedte",
+        "region": "Zhoujiang",
+        "description": "<b>Bevölkerung:</b> 31000\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt_Asiatisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt_Asiatisch-h",
+        "icon": "vektor/citys/icons/FGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Grossstaedte_Zhoujiang.kml",
+        "source_record": 4,
+        "source_coordinates": "38.685713, 43.084701"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.685713,
+          43.084701
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Grossstaedte_Zhoujiang.kml#5",
+      "properties": {
+        "Name": "Huoshi",
+        "wiki_title": "Huoshi",
+        "display_name": "Huoshi",
+        "category": "grossstaedte",
+        "region": "Zhoujiang",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt_Asiatisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt_Asiatisch-h",
+        "icon": "vektor/citys/icons/FGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Grossstaedte_Zhoujiang.kml",
+        "source_record": 5,
+        "source_coordinates": "38.074512, 43.895290"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.074512,
+          43.89529
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Grossstaedte_Zhoujiang.kml#6",
+      "properties": {
+        "Name": "Liaoche",
+        "wiki_title": "Liaoche",
+        "display_name": "Liaoche",
+        "category": "grossstaedte",
+        "region": "Zhoujiang",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt_Asiatisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt_Asiatisch-h",
+        "icon": "vektor/citys/icons/FGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Grossstaedte_Zhoujiang.kml",
+        "source_record": 6,
+        "source_coordinates": "39.835106, 42.532167"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.835106,
+          42.532167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Grossstaedte_Zhoujiang.kml#7",
+      "properties": {
+        "Name": "Dshiake",
+        "wiki_title": "Dshiake",
+        "display_name": "Dshiake",
+        "category": "grossstaedte",
+        "region": "Zhoujiang",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt_Asiatisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt_Asiatisch-h",
+        "icon": "vektor/citys/icons/FGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Grossstaedte_Zhoujiang.kml",
+        "source_record": 7,
+        "source_coordinates": "40.484129, 46.803578"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.484129,
+          46.803578
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Grossstaedte_Zhoujiang.kml#8",
+      "properties": {
+        "Name": "Toro",
+        "wiki_title": "Toro",
+        "display_name": "Toro",
+        "category": "grossstaedte",
+        "region": "Zhoujiang",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Grossstadt_Asiatisch-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Grossstadt_Asiatisch-h",
+        "icon": "vektor/citys/icons/FGS.png",
+        "source": "Lorakis/Staedte/Siedlungen/Takasadu/Zhoujiang/Grossstaedte_Zhoujiang.kml",
+        "source_record": 8,
+        "source_coordinates": "23.875365, 44.524875"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.875365,
+          44.524875
+        ]
+      }
+    }
+  ]
+}

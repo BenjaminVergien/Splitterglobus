@@ -1,0 +1,94 @@
+{
+  "type": "FeatureCollection",
+  "source": "Local Splitterglobus settlement KML snapshot",
+  "license_reference": "http://www.splitterglobus.de/lizenz/",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Unreich/Festungen_Unreich.kml#1",
+      "properties": {
+        "Name": "Vordanstreu",
+        "wiki_title": "Vordanstreu",
+        "display_name": "Vordanstreu",
+        "category": "festungen",
+        "region": "Unreich",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung-h",
+        "icon": "vektor/citys/icons/EF.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Unreich/Festungen_Unreich.kml",
+        "source_record": 1,
+        "source_coordinates": "-30.437394, 35.568327"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -30.437394,
+          35.568327
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Unreich/Festungen_Unreich.kml#2",
+      "properties": {
+        "Name": "Hohenkaltenstein",
+        "wiki_title": "Hohenkaltenstein",
+        "display_name": "Hohenkaltenstein",
+        "category": "festungen",
+        "region": "Unreich",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung-h",
+        "icon": "vektor/citys/icons/EF.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Unreich/Festungen_Unreich.kml",
+        "source_record": 2,
+        "source_coordinates": "-33.857889, 39.165707"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -33.857889,
+          39.165707
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Unreich/Festungen_Unreich.kml#3",
+      "properties": {
+        "Name": "Graulenblick",
+        "wiki_title": "Graulenblick",
+        "display_name": "Graulenblick",
+        "category": "festungen",
+        "region": "Unreich",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung-h",
+        "icon": "vektor/citys/icons/EF.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Unreich/Festungen_Unreich.kml",
+        "source_record": 3,
+        "source_coordinates": "-31.900695, 40.247758"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -31.900695,
+          40.247758
+        ]
+      }
+    }
+  ]
+}

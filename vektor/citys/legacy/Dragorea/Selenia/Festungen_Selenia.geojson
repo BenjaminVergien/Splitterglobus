@@ -1,0 +1,703 @@
+{
+  "type": "FeatureCollection",
+  "source": "Local Splitterglobus settlement KML snapshot",
+  "license_reference": "http://www.splitterglobus.de/lizenz/",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Festungen_Selenia.kml#1",
+      "properties": {
+        "Name": "Krähenwacht",
+        "wiki_title": "Krähenwacht",
+        "display_name": "Krähenwacht",
+        "category": "festungen",
+        "region": "Selenia",
+        "description": "<b>Bevölkerung:</b> 1000\n<br>(60% Sumpfgnome, 30% Menschen sowie je 5% Varge und Gnome aus Selenia)\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung-h",
+        "icon": "vektor/citys/icons/EF.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Festungen_Selenia.kml",
+        "source_record": 1,
+        "source_coordinates": "-20.792301,  44.361674"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -20.792301,
+          44.361674
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Festungen_Selenia.kml#2",
+      "properties": {
+        "Name": "Sutholm",
+        "wiki_title": "Sutholm",
+        "display_name": "Sutholm",
+        "category": "festungen",
+        "region": "Selenia",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung-h",
+        "icon": "vektor/citys/icons/EF.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Festungen_Selenia.kml",
+        "source_record": 2,
+        "source_coordinates": "-21.822170,   43.874171"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -21.82217,
+          43.874171
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Festungen_Selenia.kml#3",
+      "properties": {
+        "Name": "Burg Trollstein",
+        "wiki_title": "Burg Trollstein",
+        "display_name": "Burg Trollstein",
+        "category": "festungen",
+        "region": "Selenia",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung-h",
+        "icon": "vektor/citys/icons/EF.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Festungen_Selenia.kml",
+        "source_record": 3,
+        "source_coordinates": "-18.874203,43.557698"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -18.874203,
+          43.557698
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Festungen_Selenia.kml#4",
+      "properties": {
+        "Name": "Gedontowar",
+        "wiki_title": "Gedontowar",
+        "display_name": "Gedontowar",
+        "category": "festungen",
+        "region": "Selenia",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung-h",
+        "icon": "vektor/citys/icons/EF.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Festungen_Selenia.kml",
+        "source_record": 4,
+        "source_coordinates": "-13.958219, 43.908897"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.958219,
+          43.908897
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Festungen_Selenia.kml#5",
+      "properties": {
+        "Name": "Sonfest",
+        "wiki_title": "Sonfest",
+        "display_name": "Sonfest",
+        "category": "festungen",
+        "region": "Selenia",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung-h",
+        "icon": "vektor/citys/icons/EF.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Festungen_Selenia.kml",
+        "source_record": 5,
+        "source_coordinates": "-10.156559,  43.262183"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.156559,
+          43.262183
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Festungen_Selenia.kml#6",
+      "properties": {
+        "Name": "Burg Bärenwehr",
+        "wiki_title": "Burg Bärenwehr",
+        "display_name": "Burg Bärenwehr",
+        "category": "festungen",
+        "region": "Selenia",
+        "description": "</br><b>Abenteuer:</b></br><a href=\"http://www.splitterwiki.de/wiki/Vangaras Prüfung\">Vangaras Prüfung</a> (Offiziell) </br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung-h",
+        "icon": "vektor/citys/icons/EF.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Festungen_Selenia.kml",
+        "source_record": 6,
+        "source_coordinates": "-9.519838,43.361353"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.519838,
+          43.361353
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Festungen_Selenia.kml#7",
+      "properties": {
+        "Name": "Burg Zandoril",
+        "wiki_title": "Burg Zandoril",
+        "display_name": "Burg Zandoril",
+        "category": "festungen",
+        "region": "Selenia",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung-h",
+        "icon": "vektor/citys/icons/EF.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Festungen_Selenia.kml",
+        "source_record": 7,
+        "source_coordinates": "-10.173721, 42.783993"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.173721,
+          42.783993
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Festungen_Selenia.kml#8",
+      "properties": {
+        "Name": "Festung Moorblick",
+        "wiki_title": "Festung Moorblick",
+        "display_name": "Festung Moorblick",
+        "category": "festungen",
+        "region": "Selenia",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung-h",
+        "icon": "vektor/citys/icons/EF.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Festungen_Selenia.kml",
+        "source_record": 8,
+        "source_coordinates": "-9.848476,  42.521943"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.848476,
+          42.521943
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Festungen_Selenia.kml#9",
+      "properties": {
+        "Name": "Burg Ulmengrab",
+        "wiki_title": "Burg Ulmengrab",
+        "display_name": "Burg Ulmengrab",
+        "category": "festungen",
+        "region": "Selenia",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung-h",
+        "icon": "vektor/citys/icons/EF.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Festungen_Selenia.kml",
+        "source_record": 9,
+        "source_coordinates": "-10.441550,42.307528"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.44155,
+          42.307528
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Festungen_Selenia.kml#10",
+      "properties": {
+        "Name": "Waldfeste",
+        "wiki_title": "Waldfeste",
+        "display_name": "Waldfeste",
+        "category": "festungen",
+        "region": "Selenia",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung-h",
+        "icon": "vektor/citys/icons/EF.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Festungen_Selenia.kml",
+        "source_record": 10,
+        "source_coordinates": "-11.137901,42.025571"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -11.137901,
+          42.025571
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Festungen_Selenia.kml#11",
+      "properties": {
+        "Name": "Burg Schwefelwacht",
+        "wiki_title": "Burg Schwefelwacht",
+        "display_name": "Burg Schwefelwacht",
+        "category": "festungen",
+        "region": "Selenia",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung-h",
+        "icon": "vektor/citys/icons/EF.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Festungen_Selenia.kml",
+        "source_record": 11,
+        "source_coordinates": "-9.632502,42.159254"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.632502,
+          42.159254
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Festungen_Selenia.kml#12",
+      "properties": {
+        "Name": "Burg Tarsheim",
+        "wiki_title": "Burg Tarsheim",
+        "display_name": "Burg Tarsheim",
+        "category": "festungen",
+        "region": "Selenia",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung-h",
+        "icon": "vektor/citys/icons/EF.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Festungen_Selenia.kml",
+        "source_record": 12,
+        "source_coordinates": "-9.762521,  41.273658"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.762521,
+          41.273658
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Festungen_Selenia.kml#13",
+      "properties": {
+        "Name": "Burg Eichenhain",
+        "wiki_title": "Burg Eichenhain",
+        "display_name": "Burg Eichenhain",
+        "category": "festungen",
+        "region": "Selenia",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung-h",
+        "icon": "vektor/citys/icons/EF.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Festungen_Selenia.kml",
+        "source_record": 13,
+        "source_coordinates": "-9.456363,   40.891866"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.456363,
+          40.891866
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Festungen_Selenia.kml#14",
+      "properties": {
+        "Name": "Skalangors Schwingen",
+        "wiki_title": "Skalangors Schwingen",
+        "display_name": "Skalangors Schwingen",
+        "category": "festungen",
+        "region": "Selenia",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung-h",
+        "icon": "vektor/citys/icons/EF.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Festungen_Selenia.kml",
+        "source_record": 14,
+        "source_coordinates": "-9.008577,    40.484522"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.008577,
+          40.484522
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Festungen_Selenia.kml#15",
+      "properties": {
+        "Name": "Zwifels",
+        "wiki_title": "Zwifels",
+        "display_name": "Zwifels",
+        "category": "festungen",
+        "region": "Selenia",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung-h",
+        "icon": "vektor/citys/icons/EF.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Festungen_Selenia.kml",
+        "source_record": 15,
+        "source_coordinates": "-8.106854,40.401369"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.106854,
+          40.401369
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Festungen_Selenia.kml#16",
+      "properties": {
+        "Name": "Burg Ulmengrab",
+        "wiki_title": "Burg Ulmengrab",
+        "display_name": "Burg Ulmengrab",
+        "category": "festungen",
+        "region": "Selenia",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung-h",
+        "icon": "vektor/citys/icons/EF.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Festungen_Selenia.kml",
+        "source_record": 16,
+        "source_coordinates": "-7.452278, 40.034458"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.452278,
+          40.034458
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Festungen_Selenia.kml#17",
+      "properties": {
+        "Name": "Burg Falkenberg",
+        "wiki_title": "Burg Falkenberg",
+        "display_name": "Burg Falkenberg",
+        "category": "festungen",
+        "region": "Selenia",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung-h",
+        "icon": "vektor/citys/icons/EF.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Festungen_Selenia.kml",
+        "source_record": 17,
+        "source_coordinates": "-13.192232,  42.270904"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.192232,
+          42.270904
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Festungen_Selenia.kml#18",
+      "properties": {
+        "Name": "Burg Hornfels",
+        "wiki_title": "Burg Hornfels",
+        "display_name": "Burg Hornfels",
+        "category": "festungen",
+        "region": "Selenia",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung-h",
+        "icon": "vektor/citys/icons/EF.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Festungen_Selenia.kml",
+        "source_record": 18,
+        "source_coordinates": "-14.825541,   40.010547"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -14.825541,
+          40.010547
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Festungen_Selenia.kml#19",
+      "properties": {
+        "Name": "Gischtbinge",
+        "wiki_title": "Gischtbinge",
+        "display_name": "Gischtbinge",
+        "category": "festungen",
+        "region": "Selenia",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung-h",
+        "icon": "vektor/citys/icons/EF.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Festungen_Selenia.kml",
+        "source_record": 19,
+        "source_coordinates": "-13.565438,    36.762929"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.565438,
+          36.762929
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Festungen_Selenia.kml#20",
+      "properties": {
+        "Name": "Südtrutz",
+        "wiki_title": "Südtrutz",
+        "display_name": "Südtrutz",
+        "category": "festungen",
+        "region": "Selenia",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung-h",
+        "icon": "vektor/citys/icons/EF.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Festungen_Selenia.kml",
+        "source_record": 20,
+        "source_coordinates": "-21.852839, 35.789065"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -21.852839,
+          35.789065
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Festungen_Selenia.kml#21",
+      "properties": {
+        "Name": "Letzte Wacht",
+        "wiki_title": "Letzte Wacht",
+        "display_name": "Letzte Wacht",
+        "category": "festungen",
+        "region": "Selenia",
+        "description": "<b>Bevölkerung:</b> 420\n<br>71% Menschen, 10% Gnome, 9% Zwerge, 5% Alben, 5% Varge\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung-h",
+        "icon": "vektor/citys/icons/EF.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Festungen_Selenia.kml",
+        "source_record": 21,
+        "source_coordinates": "-23.007066,  38.968727"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -23.007066,
+          38.968727
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Festungen_Selenia.kml#22",
+      "properties": {
+        "Name": "Wehrkloster Mondglanz",
+        "wiki_title": "Wehrkloster Mondglanz",
+        "display_name": "Wehrkloster Mondglanz",
+        "category": "festungen",
+        "region": "Selenia",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung-h",
+        "icon": "vektor/citys/icons/EF.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Festungen_Selenia.kml",
+        "source_record": 22,
+        "source_coordinates": "-24.033291,  37.778832"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -24.033291,
+          37.778832
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Festungen_Selenia.kml#23",
+      "properties": {
+        "Name": "Burg Graulentrutz",
+        "wiki_title": "Burg Graulentrutz",
+        "display_name": "Burg Graulentrutz",
+        "category": "festungen",
+        "region": "Selenia",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung-h",
+        "icon": "vektor/citys/icons/EF.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Festungen_Selenia.kml",
+        "source_record": 23,
+        "source_coordinates": "-24.264781,   37.280284"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -24.264781,
+          37.280284
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Festungen_Selenia.kml#24",
+      "properties": {
+        "Name": "Sweflehylt",
+        "wiki_title": "Sweflehylt",
+        "display_name": "Sweflehylt",
+        "category": "festungen",
+        "region": "Selenia",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung-h",
+        "icon": "vektor/citys/icons/EF.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Festungen_Selenia.kml",
+        "source_record": 24,
+        "source_coordinates": "-18.497001,    45.881373"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -18.497001,
+          45.881373
+        ]
+      }
+    }
+  ]
+}

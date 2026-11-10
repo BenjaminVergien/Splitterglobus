@@ -1,0 +1,152 @@
+{
+  "type": "FeatureCollection",
+  "source": "Local Splitterglobus settlement KML snapshot",
+  "license_reference": "http://www.splitterglobus.de/lizenz/",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Dakardsmyr/Doerfer_Dakardsmyr.kml#1",
+      "properties": {
+        "Name": "Unkenpfuhl",
+        "wiki_title": "Unkenpfuhl",
+        "display_name": "Unkenpfuhl",
+        "category": "doerfer",
+        "region": "Dakardsmyr",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Dorf-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Dorf-h",
+        "icon": "vektor/citys/icons/ET.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Dakardsmyr/Doerfer_Dakardsmyr.kml",
+        "source_record": 1,
+        "source_coordinates": "-20.545978, 45.956941"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -20.545978,
+          45.956941
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Dakardsmyr/Doerfer_Dakardsmyr.kml#2",
+      "properties": {
+        "Name": "Barendrop",
+        "wiki_title": "Barendrop",
+        "display_name": "Barendrop",
+        "category": "doerfer",
+        "region": "Dakardsmyr",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Dorf-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Dorf-h",
+        "icon": "vektor/citys/icons/ET.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Dakardsmyr/Doerfer_Dakardsmyr.kml",
+        "source_record": 2,
+        "source_coordinates": "-19.585061, 45.664864"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -19.585061,
+          45.664864
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Dakardsmyr/Doerfer_Dakardsmyr.kml#3",
+      "properties": {
+        "Name": "Weiherblick",
+        "wiki_title": "Weiherblick",
+        "display_name": "Weiherblick",
+        "category": "doerfer",
+        "region": "Dakardsmyr",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Dorf-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Dorf-h",
+        "icon": "vektor/citys/icons/ET.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Dakardsmyr/Doerfer_Dakardsmyr.kml",
+        "source_record": 3,
+        "source_coordinates": "-19.914778, 45.475747"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -19.914778,
+          45.475747
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Dakardsmyr/Doerfer_Dakardsmyr.kml#4",
+      "properties": {
+        "Name": "Börderkrög",
+        "wiki_title": "Börderkrög",
+        "display_name": "Börderkrög",
+        "category": "doerfer",
+        "region": "Dakardsmyr",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Dorf-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Dorf-h",
+        "icon": "vektor/citys/icons/ET.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Dakardsmyr/Doerfer_Dakardsmyr.kml",
+        "source_record": 4,
+        "source_coordinates": "-20.452180, 45.324573"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -20.45218,
+          45.324573
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Dakardsmyr/Doerfer_Dakardsmyr.kml#5",
+      "properties": {
+        "Name": "Kroopelholm",
+        "wiki_title": "Kroopelholm",
+        "display_name": "Kroopelholm",
+        "category": "doerfer",
+        "region": "Dakardsmyr",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Dorf-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Dorf-h",
+        "icon": "vektor/citys/icons/ET.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Dakardsmyr/Doerfer_Dakardsmyr.kml",
+        "source_record": 5,
+        "source_coordinates": "-21.014312, 44.906693"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -21.014312,
+          44.906693
+        ]
+      }
+    }
+  ]
+}

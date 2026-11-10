@@ -1,0 +1,732 @@
+{
+  "type": "FeatureCollection",
+  "source": "Local Splitterglobus settlement KML snapshot",
+  "license_reference": "http://www.splitterglobus.de/lizenz/",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Staedte_Selenia.kml#1",
+      "properties": {
+        "Name": "Wegkreuz",
+        "wiki_title": "Wegkreuz",
+        "display_name": "Wegkreuz",
+        "category": "staedte",
+        "region": "Selenia",
+        "description": "<b>Bevölkerung:</b> 18000\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Staedte_Selenia.kml",
+        "source_record": 1,
+        "source_coordinates": "-15.138306, 39.660092"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.138306,
+          39.660092
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Staedte_Selenia.kml#2",
+      "properties": {
+        "Name": "Prym",
+        "wiki_title": "Prym",
+        "display_name": "Prym",
+        "category": "staedte",
+        "region": "Selenia",
+        "description": "<b>Bevölkerung:</b> 21000\n<br>70% Menschen, 14% Gnome,\n10% Varge, je 3% Alben und Zwerge\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Staedte_Selenia.kml",
+        "source_record": 2,
+        "source_coordinates": "-18.087729,43.339188"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -18.087729,
+          43.339188
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Staedte_Selenia.kml#3",
+      "properties": {
+        "Name": "Abhinhaefen",
+        "wiki_title": "Abhinhaefen",
+        "display_name": "Abhinhaefen",
+        "category": "staedte",
+        "region": "Selenia",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Staedte_Selenia.kml",
+        "source_record": 3,
+        "source_coordinates": "-15.857031,  44.572909"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.857031,
+          44.572909
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Staedte_Selenia.kml#4",
+      "properties": {
+        "Name": "Wallbeg",
+        "wiki_title": "Wallbeg",
+        "display_name": "Wallbeg",
+        "category": "staedte",
+        "region": "Selenia",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Staedte_Selenia.kml",
+        "source_record": 4,
+        "source_coordinates": "-12.281008,  43.300022"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -12.281008,
+          43.300022
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Staedte_Selenia.kml#5",
+      "properties": {
+        "Name": "Langglade",
+        "wiki_title": "Langglade",
+        "display_name": "Langglade",
+        "category": "staedte",
+        "region": "Selenia",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Staedte_Selenia.kml",
+        "source_record": 5,
+        "source_coordinates": "-11.119755,43.572023"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -11.119755,
+          43.572023
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Staedte_Selenia.kml#6",
+      "properties": {
+        "Name": "Estaleah",
+        "wiki_title": "Estaleah",
+        "display_name": "Estaleah",
+        "category": "staedte",
+        "region": "Selenia",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Staedte_Selenia.kml",
+        "source_record": 6,
+        "source_coordinates": "-9.782016, 45.735732"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.782016,
+          45.735732
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Staedte_Selenia.kml#7",
+      "properties": {
+        "Name": "Finsterfang",
+        "wiki_title": "Finsterfang",
+        "display_name": "Finsterfang",
+        "category": "staedte",
+        "region": "Selenia",
+        "description": "<b>Bevölkerung:</b> 15500\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Staedte_Selenia.kml",
+        "source_record": 7,
+        "source_coordinates": "-10.775348,  41.398463"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.775348,
+          41.398463
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Staedte_Selenia.kml#8",
+      "properties": {
+        "Name": "Bronbar",
+        "wiki_title": "Bronbar",
+        "display_name": "Bronbar",
+        "category": "staedte",
+        "region": "Selenia",
+        "description": "<b>Bevölkerung:</b> 18000\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Staedte_Selenia.kml",
+        "source_record": 8,
+        "source_coordinates": "-12.001283,   41.414500"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -12.001283,
+          41.4145
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Staedte_Selenia.kml#9",
+      "properties": {
+        "Name": "Bredenthal",
+        "wiki_title": "Bredenthal",
+        "display_name": "Bredenthal",
+        "category": "staedte",
+        "region": "Selenia",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Staedte_Selenia.kml",
+        "source_record": 9,
+        "source_coordinates": "-14.518763, 42.616252"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -14.518763,
+          42.616252
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Staedte_Selenia.kml#10",
+      "properties": {
+        "Name": "Runhag",
+        "wiki_title": "Runhag",
+        "display_name": "Runhag",
+        "category": "staedte",
+        "region": "Selenia",
+        "description": "<b>Bevölkerung:</b> 18000\n<br></br><b>Abenteuer:</b></br><a href=\"http://www.splitterwiki.de/wiki/Drachenpakt\">Drachenpakt</a> (Offiziell) </br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Staedte_Selenia.kml",
+        "source_record": 10,
+        "source_coordinates": "-7.615246, 39.353507"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.615246,
+          39.353507
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Staedte_Selenia.kml#11",
+      "properties": {
+        "Name": "Drynfurt",
+        "wiki_title": "Drynfurt",
+        "display_name": "Drynfurt",
+        "category": "staedte",
+        "region": "Selenia",
+        "description": "<b>Bevölkerung:</b> 18000\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Staedte_Selenia.kml",
+        "source_record": 11,
+        "source_coordinates": "-8.648921, 39.115230"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.648921,
+          39.11523
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Staedte_Selenia.kml#12",
+      "properties": {
+        "Name": "Norwenfurt",
+        "wiki_title": "Norwenfurt",
+        "display_name": "Norwenfurt",
+        "category": "staedte",
+        "region": "Selenia",
+        "description": "<b>Bevölkerung:</b> 16000\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Staedte_Selenia.kml",
+        "source_record": 12,
+        "source_coordinates": "-8.997498, 39.738669"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.997498,
+          39.738669
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Staedte_Selenia.kml#13",
+      "properties": {
+        "Name": "Biborn",
+        "wiki_title": "Biborn",
+        "display_name": "Biborn",
+        "category": "staedte",
+        "region": "Selenia",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Staedte_Selenia.kml",
+        "source_record": 13,
+        "source_coordinates": "-9.269895, 39.464368"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.269895,
+          39.464368
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Staedte_Selenia.kml#14",
+      "properties": {
+        "Name": "Farningen",
+        "wiki_title": "Farningen",
+        "display_name": "Farningen",
+        "category": "staedte",
+        "region": "Selenia",
+        "description": "<b>Bevölkerung:</b> 17000\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Staedte_Selenia.kml",
+        "source_record": 14,
+        "source_coordinates": "-9.638708, 39.506071"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.638708,
+          39.506071
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Staedte_Selenia.kml#15",
+      "properties": {
+        "Name": "Auenhalt",
+        "wiki_title": "Auenhalt",
+        "display_name": "Auenhalt",
+        "category": "staedte",
+        "region": "Selenia",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Staedte_Selenia.kml",
+        "source_record": 15,
+        "source_coordinates": "-10.861812, 38.928550"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.861812,
+          38.92855
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Staedte_Selenia.kml#16",
+      "properties": {
+        "Name": "Veysprung",
+        "wiki_title": "Veysprung",
+        "display_name": "Veysprung",
+        "category": "staedte",
+        "region": "Selenia",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Staedte_Selenia.kml",
+        "source_record": 16,
+        "source_coordinates": "-12.130025, 40.173766"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -12.130025,
+          40.173766
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Staedte_Selenia.kml#17",
+      "properties": {
+        "Name": "Caltentrutz",
+        "wiki_title": "Caltentrutz",
+        "display_name": "Caltentrutz",
+        "category": "staedte",
+        "region": "Selenia",
+        "description": "<b>Bevölkerung:</b> 21000\n<br>(73% Menschen, je 7% Alben, Gnome und Zwerge, 6% Varge)\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Staedte_Selenia.kml",
+        "source_record": 17,
+        "source_coordinates": "-11.652208, 39.112749"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -11.652208,
+          39.112749
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Staedte_Selenia.kml#18",
+      "properties": {
+        "Name": "Rubansmarkt",
+        "wiki_title": "Rubansmarkt",
+        "display_name": "Rubansmarkt",
+        "category": "staedte",
+        "region": "Selenia",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Staedte_Selenia.kml",
+        "source_record": 18,
+        "source_coordinates": "-12.615429, 39.528200"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -12.615429,
+          39.5282
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Staedte_Selenia.kml#19",
+      "properties": {
+        "Name": "Sturmklipp",
+        "wiki_title": "Sturmklipp",
+        "display_name": "Sturmklipp",
+        "category": "staedte",
+        "region": "Selenia",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Staedte_Selenia.kml",
+        "source_record": 19,
+        "source_coordinates": "-10.831402, 37.421186"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.831402,
+          37.421186
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Staedte_Selenia.kml#20",
+      "properties": {
+        "Name": "Sunadir",
+        "wiki_title": "Sunadir",
+        "display_name": "Sunadir",
+        "category": "staedte",
+        "region": "Selenia",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Staedte_Selenia.kml",
+        "source_record": 20,
+        "source_coordinates": "-10.693762, 36.858067"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.693762,
+          36.858067
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Staedte_Selenia.kml#21",
+      "properties": {
+        "Name": "Elorica",
+        "wiki_title": "Elorica",
+        "display_name": "Elorica",
+        "category": "staedte",
+        "region": "Selenia",
+        "description": "<b>Bevölkerung:</b> 24000\n<br>davon etwa 1.200 Gnome, 700 Alben und je ca. 400 Varge und Zwerge\n<br></br><b>Abenteuer:</b></br><a href=\"http://www.splitterwiki.de/wiki/Das Geschenk der Seealben\">Das Geschenk der Seealben</a> (Offiziell) </br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Staedte_Selenia.kml",
+        "source_record": 21,
+        "source_coordinates": "-7.887420, 35.973661"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.88742,
+          35.973661
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Staedte_Selenia.kml#22",
+      "properties": {
+        "Name": "Weitblick",
+        "wiki_title": "Weitblick",
+        "display_name": "Weitblick",
+        "category": "staedte",
+        "region": "Selenia",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Staedte_Selenia.kml",
+        "source_record": 22,
+        "source_coordinates": "-15.874468, 37.060682"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.874468,
+          37.060682
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Staedte_Selenia.kml#23",
+      "properties": {
+        "Name": "Ostroden",
+        "wiki_title": "Ostroden",
+        "display_name": "Ostroden",
+        "category": "staedte",
+        "region": "Selenia",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Staedte_Selenia.kml",
+        "source_record": 23,
+        "source_coordinates": "-16.211922, 35.108978"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.211922,
+          35.108978
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Staedte_Selenia.kml#24",
+      "properties": {
+        "Name": "Myrtal",
+        "wiki_title": "Myrtal",
+        "display_name": "Myrtal",
+        "category": "staedte",
+        "region": "Selenia",
+        "description": "<b>Bevölkerung:</b> 13000\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Staedte_Selenia.kml",
+        "source_record": 24,
+        "source_coordinates": "-18.321978, 41.340032"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -18.321978,
+          41.340032
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Staedte_Selenia.kml#25",
+      "properties": {
+        "Name": "Widderbog",
+        "wiki_title": "Widderbog",
+        "display_name": "Widderbog",
+        "category": "staedte",
+        "region": "Selenia",
+        "description": "<b>Bevölkerung:</b> 22000\n<br>68% Menschen, 12% Zwerge, je 7% Gnome und Varge, 6% Alben\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Stadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Stadt-h",
+        "icon": "vektor/citys/icons/ES.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Staedte_Selenia.kml",
+        "source_record": 25,
+        "source_coordinates": "-21.639936, 37.869673"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -21.639936,
+          37.869673
+        ]
+      }
+    }
+  ]
+}

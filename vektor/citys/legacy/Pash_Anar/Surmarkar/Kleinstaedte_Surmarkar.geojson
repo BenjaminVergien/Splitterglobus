@@ -1,0 +1,94 @@
+{
+  "type": "FeatureCollection",
+  "source": "Local Splitterglobus settlement KML snapshot",
+  "license_reference": "http://www.splitterglobus.de/lizenz/",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Surmarkar/Kleinstaedte_Surmarkar.kml#1",
+      "properties": {
+        "Name": "Guranga",
+        "wiki_title": "Guranga",
+        "display_name": "Guranga",
+        "category": "kleinstaedte",
+        "region": "Surmarkar",
+        "description": "<b>Bevölkerung:</b> 4000\n<br>\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Kleinstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Kleinstadt-h",
+        "icon": "vektor/citys/icons/ESK.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Surmarkar/Kleinstaedte_Surmarkar.kml",
+        "source_record": 1,
+        "source_coordinates": "8.812353,  12.934878"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.812353,
+          12.934878
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Surmarkar/Kleinstaedte_Surmarkar.kml#2",
+      "properties": {
+        "Name": "Karzadal",
+        "wiki_title": "Karzadal",
+        "display_name": "Karzadal",
+        "category": "kleinstaedte",
+        "region": "Surmarkar",
+        "description": "<b>Bevölkerung:</b> 7000\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Kleinstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Kleinstadt-h",
+        "icon": "vektor/citys/icons/ESK.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Surmarkar/Kleinstaedte_Surmarkar.kml",
+        "source_record": 2,
+        "source_coordinates": "-4.016421, 18.438066"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.016421,
+          18.438066
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Pash_Anar/Surmarkar/Kleinstaedte_Surmarkar.kml#3",
+      "properties": {
+        "Name": "Diko",
+        "wiki_title": "Diko",
+        "display_name": "Diko",
+        "category": "kleinstaedte",
+        "region": "Surmarkar",
+        "description": "<b>Bevölkerung:</b> 3800\n<br>\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Kleinstadt-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Kleinstadt-h",
+        "icon": "vektor/citys/icons/ESK.png",
+        "source": "Lorakis/Staedte/Siedlungen/Pash_Anar/Surmarkar/Kleinstaedte_Surmarkar.kml",
+        "source_record": 3,
+        "source_coordinates": "11.740889, 13.518252"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.740889,
+          13.518252
+        ]
+      }
+    }
+  ]
+}

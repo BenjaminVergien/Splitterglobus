@@ -1,0 +1,65 @@
+{
+  "type": "FeatureCollection",
+  "source": "Local Splitterglobus settlement KML snapshot",
+  "license_reference": "http://www.splitterglobus.de/lizenz/",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Dakardsmyr/Festungen_Dakardsmyr.kml#1",
+      "properties": {
+        "Name": "Munwicket",
+        "wiki_title": "Munwicket",
+        "display_name": "Munwicket",
+        "category": "festungen",
+        "region": "Dakardsmyr",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung-h",
+        "icon": "vektor/citys/icons/EF.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Dakardsmyr/Festungen_Dakardsmyr.kml",
+        "source_record": 1,
+        "source_coordinates": "-22.280930, 44.830021"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -22.28093,
+          44.830021
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Dakardsmyr/Festungen_Dakardsmyr.kml#2",
+      "properties": {
+        "Name": "Kloster Kyngessteyn",
+        "wiki_title": "Kloster Kyngessteyn",
+        "display_name": "Kloster Kyngessteyn",
+        "category": "festungen",
+        "region": "Dakardsmyr",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung-h",
+        "icon": "vektor/citys/icons/EF.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Dakardsmyr/Festungen_Dakardsmyr.kml",
+        "source_record": 2,
+        "source_coordinates": "-22.570560, 45.666963"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -22.57056,
+          45.666963
+        ]
+      }
+    }
+  ]
+}

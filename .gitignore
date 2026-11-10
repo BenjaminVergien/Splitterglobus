@@ -1,0 +1,24 @@
+# Legacy source data and assets; runtime icons are copied into vektor/.
+/Lorakis/
+*.[kK][mM][lL]
+*.[kK][mM][zZ]
+
+# Raster map tiles and tile archives (hosted separately).
+[Tt]iles/
+[Mm]aptiles/
+tile-cache/
+*.mbtiles
+*.pmtiles
+
+# Generated delivery archives.
+*.zip
+
+# Local development and temporary files.
+node_modules/
+.venv/
+__pycache__/
+*.py[cod]
+.node_repl*
+*.log
+.DS_Store
+Thumbs.db

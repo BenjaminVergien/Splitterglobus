@@ -1,0 +1,239 @@
+{
+  "type": "FeatureCollection",
+  "source": "Local Splitterglobus settlement KML snapshot",
+  "license_reference": "http://www.splitterglobus.de/lizenz/",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Festungen_Zwingard.kml#1",
+      "properties": {
+        "Name": "Nirdfest",
+        "wiki_title": "Nirdfest",
+        "display_name": "Nirdfest",
+        "category": "festungen",
+        "region": "Zwingard",
+        "description": "<b>Bevölkerung:</b> 920000\n<br>(82% Menschen, 10% Alben, 4% Zwerge, 3% Varge und 1% Gnome)\n<br></br><b>Abenteuer:</b></br><a href=\"http://www.splitterwiki.de/wiki/Drache und Nachtigall\">Drache und Nachtigall</a> (Offiziell) </br><a href=\"http://www.splitterwiki.de/wiki/Der zerbrochene Bund\">Der zerbrochene Bund</a> (Offiziell) </br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung-h",
+        "icon": "vektor/citys/icons/EF.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Festungen_Zwingard.kml",
+        "source_record": 1,
+        "source_coordinates": "-19.692649, 30.634488"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -19.692649,
+          30.634488
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Festungen_Zwingard.kml#2",
+      "properties": {
+        "Name": "Stoufgard",
+        "wiki_title": "Stoufgard",
+        "display_name": "Stoufgard",
+        "category": "festungen",
+        "region": "Zwingard",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung-h",
+        "icon": "vektor/citys/icons/EF.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Festungen_Zwingard.kml",
+        "source_record": 2,
+        "source_coordinates": "-16.188382, 31.940431"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.188382,
+          31.940431
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Festungen_Zwingard.kml#3",
+      "properties": {
+        "Name": "Sweribana",
+        "wiki_title": "Sweribana",
+        "display_name": "Sweribana",
+        "category": "festungen",
+        "region": "Zwingard",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung-h",
+        "icon": "vektor/citys/icons/EF.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Festungen_Zwingard.kml",
+        "source_record": 3,
+        "source_coordinates": "-20.003841, 28.035974"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -20.003841,
+          28.035974
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Festungen_Zwingard.kml#4",
+      "properties": {
+        "Name": "Jaldisruh",
+        "wiki_title": "Jaldisruh",
+        "display_name": "Jaldisruh",
+        "category": "festungen",
+        "region": "Zwingard",
+        "description": "<b>Bevölkerung:</b> 100\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung-h",
+        "icon": "vektor/citys/icons/EF.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Festungen_Zwingard.kml",
+        "source_record": 4,
+        "source_coordinates": "-19.883606, 25.596335"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -19.883606,
+          25.596335
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Festungen_Zwingard.kml#5",
+      "properties": {
+        "Name": "Ebanfest",
+        "wiki_title": "Ebanfest",
+        "display_name": "Ebanfest",
+        "category": "festungen",
+        "region": "Zwingard",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung-h",
+        "icon": "vektor/citys/icons/EF.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Festungen_Zwingard.kml",
+        "source_record": 5,
+        "source_coordinates": "-18.755295, 25.008930"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -18.755295,
+          25.00893
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Festungen_Zwingard.kml#6",
+      "properties": {
+        "Name": "Orkentrutz",
+        "wiki_title": "Orkentrutz",
+        "display_name": "Orkentrutz",
+        "category": "festungen",
+        "region": "Zwingard",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung-h",
+        "icon": "vektor/citys/icons/EF.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Festungen_Zwingard.kml",
+        "source_record": 6,
+        "source_coordinates": "-17.359108, 23.613746"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.359108,
+          23.613746
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Festungen_Zwingard.kml#7",
+      "properties": {
+        "Name": "Kyningswacht",
+        "wiki_title": "Kyningswacht",
+        "display_name": "Kyningswacht",
+        "category": "festungen",
+        "region": "Zwingard",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung-h",
+        "icon": "vektor/citys/icons/EF.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Festungen_Zwingard.kml",
+        "source_record": 7,
+        "source_coordinates": "-18.693937, 23.275416"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -18.693937,
+          23.275416
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Festungen_Zwingard.kml#8",
+      "properties": {
+        "Name": "Vylkyrfelis",
+        "wiki_title": "Vylkyrfelis",
+        "display_name": "Vylkyrfelis",
+        "category": "festungen",
+        "region": "Zwingard",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Festung-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Festung-h",
+        "icon": "vektor/citys/icons/EF.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Zwingard/Festungen_Zwingard.kml",
+        "source_record": 8,
+        "source_coordinates": "-14.457910, 26.399042"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -14.45791,
+          26.399042
+        ]
+      }
+    }
+  ]
+}

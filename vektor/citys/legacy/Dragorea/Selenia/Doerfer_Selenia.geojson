@@ -1,0 +1,123 @@
+{
+  "type": "FeatureCollection",
+  "source": "Local Splitterglobus settlement KML snapshot",
+  "license_reference": "http://www.splitterglobus.de/lizenz/",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Doerfer_Selenia.kml#1",
+      "properties": {
+        "Name": "Drauenruh",
+        "wiki_title": "Drauenruh",
+        "display_name": "Drauenruh",
+        "category": "doerfer",
+        "region": "Selenia",
+        "description": "<b>Bevölkerung:</b> 511\n<br>(72% Menschen, 8% Zwerge, 7% Alben und Gnome, 6% Varge)\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Dorf-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Dorf-h",
+        "icon": "vektor/citys/icons/ET.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Doerfer_Selenia.kml",
+        "source_record": 1,
+        "source_coordinates": "-17.8849, 43.2308"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.8849,
+          43.2308
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Doerfer_Selenia.kml#2",
+      "properties": {
+        "Name": "Brynntal",
+        "wiki_title": "Brynntal",
+        "display_name": "Brynntal",
+        "category": "doerfer",
+        "region": "Selenia",
+        "description": "<b>Bevölkerung:</b> 3500\n<br>(75% Menschen, 16% Varge, je 3% Alben, Gnome und Zwerge\n<br></br><b>Abenteuer:</b></br><a href=\"http://www.splitterwiki.de/wiki/Unter Fels begraben\">Unter Fels begraben</a> (Offiziell) </br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Dorf-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Dorf-h",
+        "icon": "vektor/citys/icons/ET.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Doerfer_Selenia.kml",
+        "source_record": 2,
+        "source_coordinates": "-10.2423, 39.2928"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.2423,
+          39.2928
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Doerfer_Selenia.kml#3",
+      "properties": {
+        "Name": "Krahorst",
+        "wiki_title": "Krahorst",
+        "display_name": "Krahorst",
+        "category": "doerfer",
+        "region": "Selenia",
+        "description": "<b>Bevölkerung:</b> 8\n<br></br><b>Abenteuer:</b></br><a href=\"http://www.splitterwiki.de/wiki/Die Bestie von Krahorst\">Die Bestie von Krahorst</a> (Offiziell) </br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Dorf-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Dorf-h",
+        "icon": "vektor/citys/icons/ET.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Doerfer_Selenia.kml",
+        "source_record": 3,
+        "source_coordinates": "-9.1359, 39.1641"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.1359,
+          39.1641
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Doerfer_Selenia.kml#4",
+      "properties": {
+        "Name": "Kap Albon",
+        "wiki_title": "Kap Albon",
+        "display_name": "Kap Albon",
+        "category": "doerfer",
+        "region": "Selenia",
+        "description": "<b>Bevölkerung:</b> 1000\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Dorf-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Dorf-h",
+        "icon": "vektor/citys/icons/ET.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Doerfer_Selenia.kml",
+        "source_record": 4,
+        "source_coordinates": "-7.7342, 39.1338"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.7342,
+          39.1338
+        ]
+      }
+    }
+  ]
+}

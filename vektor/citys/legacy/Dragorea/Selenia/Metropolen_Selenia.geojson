@@ -1,0 +1,239 @@
+{
+  "type": "FeatureCollection",
+  "source": "Local Splitterglobus settlement KML snapshot",
+  "license_reference": "http://www.splitterglobus.de/lizenz/",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Metropolen_Selenia.kml#1",
+      "properties": {
+        "Name": "Sarnburg",
+        "wiki_title": "Sarnburg",
+        "display_name": "Sarnburg",
+        "category": "metropolen",
+        "region": "Selenia",
+        "description": "<b>Bevölkerung:</b> 240000\n<br>(70% Menschen, je 10% Gnome und Alben, 6% Zwerge, 4% Varge)\n<br></br><b>Szenario:</b></br><a href=\"http://www.splitterwiki.de/wiki/Das Stück der Fünf Tugenden\">Das Stück der Fünf Tugenden</a></br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Metropole-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Metropole-h",
+        "icon": "vektor/citys/icons/EM.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Metropolen_Selenia.kml",
+        "source_record": 1,
+        "source_coordinates": "-16.781639, 40.571156"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.781639,
+          40.571156
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Metropolen_Selenia.kml#2",
+      "properties": {
+        "Name": "Eisenbrann",
+        "wiki_title": "Eisenbrann",
+        "display_name": "Eisenbrann",
+        "category": "metropolen",
+        "region": "Selenia",
+        "description": "<b>Bevölkerung:</b> 62000\n<br>(davon etwa 4.500 Zwerge, 2.200 Varge, 1.500 Gnome, 1.000 Alben)\n<br></br><b>Abenteuer:</b></br><a href=\"http://www.splitterwiki.de/wiki/Bodo und das Geheimnis der Zwergenseide\">Bodo und das Geheimnis der Zwergenseide</a></br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Metropole-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Metropole-h",
+        "icon": "vektor/citys/icons/EM.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Metropolen_Selenia.kml",
+        "source_record": 2,
+        "source_coordinates": "-12.251135, 37.277496"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -12.251135,
+          37.277496
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Metropolen_Selenia.kml#3",
+      "properties": {
+        "Name": "Herathis",
+        "wiki_title": "Herathis",
+        "display_name": "Herathis",
+        "category": "metropolen",
+        "region": "Selenia",
+        "description": "<b>Bevölkerung:</b> 60000\n<br>(65% Menschen, 19% Gnome, 7% Zwerge, 5% Alben, 4% Varge)\n<br></br><b>Abenteuer:</b></br><a href=\"http://www.splitterwiki.de/wiki/Brüchige Stimmen aus Schutt und Geröll\">Brüchige Stimmen aus Schutt und Geröll</a></br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Metropole-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Metropole-h",
+        "icon": "vektor/citys/icons/EM.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Metropolen_Selenia.kml",
+        "source_record": 3,
+        "source_coordinates": "-23.817829, 35.374797"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -23.817829,
+          35.374797
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Metropolen_Selenia.kml#4",
+      "properties": {
+        "Name": "Talaberis",
+        "wiki_title": "Talaberis",
+        "display_name": "Talaberis",
+        "category": "metropolen",
+        "region": "Selenia",
+        "description": "<b>Bevölkerung:</b> 57000\n<br>(vorwiegend Menschen, ca. 14.000 Gnome und je 1.000 Alben, Varge und Zwerge)\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Metropole-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Metropole-h",
+        "icon": "vektor/citys/icons/EM.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Metropolen_Selenia.kml",
+        "source_record": 4,
+        "source_coordinates": "-11.590285,  36.230749"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -11.590285,
+          36.230749
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Metropolen_Selenia.kml#5",
+      "properties": {
+        "Name": "Aylantha",
+        "wiki_title": "Aylantha",
+        "display_name": "Aylantha",
+        "category": "metropolen",
+        "region": "Selenia",
+        "description": "<b>Bevölkerung:</b> 82000\n<br>(überwiegend Menschen, etwa 4.000 Alben, 3.000 Gnome und je ca. 2.000 Zwerge und Varge)\n<br></br><b>Abenteuer:</b></br><a href=\"http://www.splitterwiki.de/wiki/Die Narren von Aylantha\">Die Narren von Aylantha</a> (Offiziell) </br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Metropole-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Metropole-h",
+        "icon": "vektor/citys/icons/EM.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Metropolen_Selenia.kml",
+        "source_record": 5,
+        "source_coordinates": "-9.104678,   36.815835"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.104678,
+          36.815835
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Metropolen_Selenia.kml#6",
+      "properties": {
+        "Name": "Gondalis",
+        "wiki_title": "Gondalis",
+        "display_name": "Gondalis",
+        "category": "metropolen",
+        "region": "Selenia",
+        "description": "<b>Bevölkerung:</b> 52000\n<br>(vorwiegend Menschen, etwa 3.000 Zwerge, 2.000 Gnome, je 500 Alben und Varge); viele Exil-Dalmarien<br></br><b>Abenteuer:</b></br><a href=\"http://www.splitterwiki.de/wiki/Gejagt!\">Gejagt!</a> (Offiziell) </br><a href=\"http://www.splitterwiki.de/wiki/Der Goldene Kompass\">Der Goldene Kompass</a></br><a href=\"http://www.splitterwiki.de/wiki/Des Seekönigs Zorn\">Des Seekönigs Zorn</a> (Offiziell) </br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Metropole-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Metropole-h",
+        "icon": "vektor/citys/icons/EM.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Metropolen_Selenia.kml",
+        "source_record": 6,
+        "source_coordinates": "-8.168240,    35.121977"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.16824,
+          35.121977
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Metropolen_Selenia.kml#7",
+      "properties": {
+        "Name": "Winborn",
+        "wiki_title": "Winborn",
+        "display_name": "Winborn",
+        "category": "metropolen",
+        "region": "Selenia",
+        "description": "",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Metropole-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Metropole-h",
+        "icon": "vektor/citys/icons/EM.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Metropolen_Selenia.kml",
+        "source_record": 7,
+        "source_coordinates": "-20.013210,42.103302"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -20.01321,
+          42.103302
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Metropolen_Selenia.kml#8",
+      "properties": {
+        "Name": "Südfang",
+        "wiki_title": "Südfang",
+        "display_name": "Südfang",
+        "category": "metropolen",
+        "region": "Selenia",
+        "description": "<b>Bevölkerung:</b> 60000\n<br>",
+        "Link": "$[name]",
+        "extended_data": {
+          "Link": "$[name]"
+        },
+        "style": "Metropole-h",
+        "source_style": "http://splitterglobus.de/Splitterglobus/Planet_Lorakis/public/Loarakis/Staedte/style/Staedte.kml#Metropole-h",
+        "icon": "vektor/citys/icons/EM.png",
+        "source": "Lorakis/Staedte/Siedlungen/Dragorea/Selenia/Metropolen_Selenia.kml",
+        "source_record": 8,
+        "source_coordinates": "-14.413237,  38.619417"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -14.413237,
+          38.619417
+        ]
+      }
+    }
+  ]
+}
