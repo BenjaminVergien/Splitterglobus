@@ -97,11 +97,13 @@ php scripts/globus-admin.php disable contributor_name
 Disabling an account revokes its sessions on their next API request. All
 enabled accounts can edit points and the metadata of existing lines/areas. Sessions expire after
 eight hours of inactivity. Login uses HttpOnly, Secure, SameSite=Strict session
-cookies, CSRF tokens, and per-IP/per-account attempt limits (10 attempts within
-15 minutes). Signed-out status checks use a short-lived, host-bound CSRF cookie
-without allocating a server-side session; a file-backed session is created only
-after valid credentials. HTTP is supported only for local tests with
-`GLOBUS_ALLOW_HTTP=1`.
+cookies, CSRF tokens, and per-source/per-account failed-attempt limits (10
+failures within 15 minutes). A limited account permits one recovery verification
+per unaffected source; correct credentials clear its failure state without
+clearing the offending source. Signed-out status checks use a short-lived,
+host-bound CSRF cookie without allocating a server-side session; a file-backed
+session is created only after valid credentials. HTTP is supported only for
+local tests with `GLOBUS_ALLOW_HTTP=1`.
 
 ## Live data, deployments, Git, and backups
 

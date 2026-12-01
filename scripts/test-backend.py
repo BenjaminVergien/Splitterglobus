@@ -4,11 +4,13 @@ Run: python scripts/test-backend.py --php /path/to/php
 Requires PHP 8.1+ with PDO SQLite. Never writes the project's GeoJSON files.
 """
 import argparse
+import hashlib
 import http.cookiejar
 import json
 import os
 from pathlib import Path
 import socket
+import sqlite3
 import subprocess
 import tempfile
 import time
@@ -31,10 +33,11 @@ class BackendTest(unittest.TestCase):
     def setUpClass(cls):
         cls.temp = tempfile.TemporaryDirectory(prefix='globus-backend-')
         cls.env = {**os.environ, 'GLOBUS_PRIVATE_DIR': cls.temp.name, 'GLOBUS_ALLOW_HTTP': '1'}
-        account = subprocess.run(PHP + ['scripts/globus-admin.php', 'user', 'tester'], cwd=ROOT,
-                                 env=cls.env, input='test-password-1234\n', text=True, capture_output=True)
-        if account.returncode:
-            raise RuntimeError(account.stderr + account.stdout)
+        for username, password in [('tester', 'test-password-1234'), ('recovery', 'recovery-password-1234')]:
+            account = subprocess.run(PHP + ['scripts/globus-admin.php', 'user', username], cwd=ROOT,
+                                     env=cls.env, input=password + '\n', text=True, capture_output=True)
+            if account.returncode:
+                raise RuntimeError(account.stderr + account.stdout)
         with socket.socket() as sock:
             sock.bind(('127.0.0.1', 0))
             port = sock.getsockname()[1]
@@ -204,10 +207,51 @@ class BackendTest(unittest.TestCase):
         subprocess.run(PHP + ['scripts/globus-admin.php', 'disable', 'tester'], cwd=ROOT,
                        env=self.env, capture_output=True, check=True)
         self.assertEqual(self.request('edit-data', dataset='citys')[0], 401)
-        # Limits apply across new sessions too (account and remote address buckets).
+        # Failures from another source cannot prevent a correct login here.
+        database = Path(self.temp.name) / 'globus.sqlite'
+        source_bucket = 'ip:' + hashlib.sha256(b'127.0.0.1').hexdigest()
+        other_bucket = 'ip:' + hashlib.sha256(b'203.0.113.7').hexdigest()
+        account_bucket = 'user:' + hashlib.sha256(b'recovery').hexdigest()
+        with sqlite3.connect(database) as connection:
+            connection.execute('DELETE FROM attempts')
+            connection.executemany('INSERT INTO attempts(bucket,at) VALUES(?,?)',
+                                   [(other_bucket, int(time.time()))] * 10)
+            connection.executemany('INSERT INTO attempts(bucket,at) VALUES(?,?)',
+                                   [(account_bucket, int(time.time()))] * 10)
         _, anon, _ = self.request('session')
-        codes = [self.request('login', {'username': 'missing', 'password': 'wrong'}, csrf=anon['csrf'])[0] for _ in range(12)]
-        self.assertIn(429, codes)
+        code, session, _ = self.request('login', {'username': 'recovery', 'password': 'recovery-password-1234'}, csrf=anon['csrf'])
+        self.assertEqual(code, 200)
+        with sqlite3.connect(database) as connection:
+            self.assertEqual(connection.execute('SELECT COUNT(*) FROM attempts WHERE bucket=?', (other_bucket,)).fetchone()[0], 10)
+            self.assertEqual(connection.execute('SELECT COUNT(*) FROM attempts WHERE bucket=?', (account_bucket,)).fetchone()[0], 0)
+            self.assertEqual(connection.execute('SELECT COUNT(*) FROM attempts WHERE bucket=?', (source_bucket,)).fetchone()[0], 0)
+            self.assertEqual(connection.execute("SELECT COUNT(*) FROM attempts WHERE bucket LIKE 'recovery:%'").fetchone()[0], 0)
+        self.assertEqual(self.request('logout', {}, csrf=session['csrf'])[0], 200)
+
+        # A wrong recovery attempt consumes this source's single account-limit bypass.
+        with sqlite3.connect(database) as connection:
+            connection.executemany('INSERT INTO attempts(bucket,at) VALUES(?,?)',
+                                   [(account_bucket, int(time.time()))] * 10)
+        _, anon, _ = self.request('session')
+        self.assertEqual(self.request('login', {'username': 'recovery', 'password': 'wrong'}, csrf=anon['csrf'])[0], 401)
+        self.assertEqual(self.request('login', {'username': 'recovery', 'password': 'recovery-password-1234'}, csrf=anon['csrf'])[0], 429)
+        with sqlite3.connect(database) as connection:
+            connection.execute('DELETE FROM attempts')
+
+        # Unknown, disabled, and enabled accounts have the same invalid-credential response.
+        _, anon, _ = self.request('session')
+        failures = [
+            self.request('login', {'username': 'missing', 'password': 'wrong'}, csrf=anon['csrf'])[:2],
+            self.request('login', {'username': 'tester', 'password': 'test-password-1234'}, csrf=anon['csrf'])[:2],
+            self.request('login', {'username': 'recovery', 'password': 'wrong'}, csrf=anon['csrf'])[:2],
+        ]
+        self.assertEqual(failures, [(401, {'error': 'Username or password incorrect.'})] * 3)
+
+        # The offending source is still blocked after ten failed reservations.
+        codes = [self.request('login', {'username': 'missing', 'password': 'wrong'}, csrf=anon['csrf'])[0] for _ in range(7)]
+        self.assertEqual(codes, [401] * 7)
+        code, limited, _ = self.request('login', {'username': 'recovery', 'password': 'recovery-password-1234'}, csrf=anon['csrf'])
+        self.assertEqual((code, limited), (429, {'error': 'Too many login attempts. Try again in 15 minutes.'}))
 
 
 if __name__ == '__main__':
