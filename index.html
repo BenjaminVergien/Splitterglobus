@@ -4,7 +4,9 @@
   <meta charset="utf-8" />
   <title>Splitterglobus · Lorakis entdecken</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <link href="https://unpkg.com/maplibre-gl@6.11.2/dist/maplibre-gl.css" rel="stylesheet" />
+  <link href="https://unpkg.com/maplibre-gl@6.11.2/dist/maplibre-gl.css"
+    integrity="sha384-ntw3zEt6rcVML7jDK0ULmHa5hxLB23afsPqzqfY+gLgMfAkbFCnCgPpkZvV5mmZX"
+    crossorigin="anonymous" rel="stylesheet" />
   <link rel="stylesheet" href="style.css">
   <style>
     body, html { margin: 0; padding: 0; height: 100%; }
@@ -51,10 +53,12 @@
   
 
   
-  <script src="https://cdn.jsdelivr.net/npm/@turf/turf@7.4.0/turf.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@turf/turf@7.4.0/turf.min.js"
+    integrity="sha384-G+b+P1TXEQX2nQW+hvnd1dWiV2mysujghcENksJYyeXd0Z1Bp23Ac/6IRftCtdmI"
+    crossorigin="anonymous"></script>
 
   <script type="module">
-    import * as maplibregl from 'https://unpkg.com/maplibre-gl@6.11.2/dist/maplibre-gl.mjs';
+    import { loadMapLibre } from './maplibre-integrity.js';
     import { createWikiSidebar } from './wiki-sidebar.js';
     import { createLayerBar } from './layer-bar.js';
     import { createPublicationLayers } from './publication-layers.js';
@@ -62,6 +66,15 @@
     import { createLandscapeLayers, LANDSCAPE_CATEGORIES, SPECIAL_PLACE_CATEGORIES } from './landscape-layers.js';
     import { fetchVectorData } from './vector-data.js';
     import { createPointEditor } from './point-editor.js';
+
+    let maplibregl;
+    try {
+      if (!globalThis.turf) throw new Error('Turf did not load');
+      maplibregl = await loadMapLibre();
+    } catch (error) {
+      document.getElementById('map').textContent = 'Die Kartenbibliotheken konnten nicht sicher geladen werden.';
+      throw error;
+    }
 
     const params = new URLSearchParams(window.location.search);
     const guiEnabled = params.get('gui')?.toLowerCase() !== 'false';
