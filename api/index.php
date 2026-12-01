@@ -147,16 +147,34 @@ try {
         $name = globus_text($input, 'username', 80, true);
         $password = $input['password'] ?? '';
         if (!is_string($password) || strlen($password) > 72) respond(['error' => 'Invalid credentials.'], 400);
-        $buckets = ['ip:' . hash('sha256', $_SERVER['REMOTE_ADDR'] ?? 'unknown'), 'user:' . hash('sha256', strtolower($name))];
-        // Count attempts atomically so parallel requests cannot bypass throttling.
+        $sourceBucket = 'ip:' . hash('sha256', $_SERVER['REMOTE_ADDR'] ?? 'unknown');
+        $accountBucket = 'user:' . hash('sha256', strtolower($name));
+        $recoveryBucket = 'recovery:' . hash('sha256', $sourceBucket . "\0" . $accountBucket);
+        // Reserve attempts atomically so parallel requests cannot bypass either limit.
         $db->exec('BEGIN IMMEDIATE');
         $db->prepare('DELETE FROM attempts WHERE at < ?')->execute([time() - 900]);
-        foreach ($buckets as $bucket) {
-            $count = $db->prepare('SELECT COUNT(*) FROM attempts WHERE bucket=?');
-            $count->execute([$bucket]);
-            if ((int)$count->fetchColumn() >= 10) { $db->exec('COMMIT'); respond(['error' => 'Too many login attempts. Try again in 15 minutes.'], 429); }
+        $count = $db->prepare('SELECT COUNT(*) FROM attempts WHERE bucket=?');
+        $count->execute([$sourceBucket]);
+        if ((int)$count->fetchColumn() >= 10) {
+            $db->exec('COMMIT');
+            respond(['error' => 'Too many login attempts. Try again in 15 minutes.'], 429);
         }
-        foreach ($buckets as $bucket) $db->prepare('INSERT INTO attempts(bucket,at) VALUES(?,?)')->execute([$bucket, time()]);
+        $count->execute([$accountBucket]);
+        $accountLimited = (int)$count->fetchColumn() >= 10;
+        $recoveryAttemptId = null;
+        if ($accountLimited) {
+            // An unaffected source gets one password check that can clear a poisoned account bucket.
+            $count->execute([$recoveryBucket]);
+            if ((int)$count->fetchColumn() >= 1) {
+                $db->exec('COMMIT');
+                respond(['error' => 'Too many login attempts. Try again in 15 minutes.'], 429);
+            }
+        }
+        $insert = $db->prepare('INSERT INTO attempts(bucket,at) VALUES(?,?)');
+        $insert->execute([$sourceBucket, time()]);
+        $attemptId = $db->lastInsertId();
+        $insert->execute([$accountLimited ? $recoveryBucket : $accountBucket, time()]);
+        if ($accountLimited) $recoveryAttemptId = $db->lastInsertId();
         $db->exec('COMMIT');
         $query = $db->prepare('SELECT hash, enabled FROM users WHERE name=?');
         $query->execute([$name]);
@@ -164,7 +182,10 @@ try {
         // Valid dummy hash gives unknown accounts the same password-verification work.
         $valid = password_verify($password, $account['hash'] ?? '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2uheWG/igi.');
         if (!$account || !$account['enabled'] || !$valid) respond(['error' => 'Username or password incorrect.'], 401);
-        $db->prepare('DELETE FROM attempts WHERE bucket=?')->execute([$buckets[1]]);
+        // Success clears account failures and only this request's source/recovery reservations.
+        $db->prepare('DELETE FROM attempts WHERE bucket=?')->execute([$accountBucket]);
+        $db->prepare('DELETE FROM attempts WHERE rowid=?')->execute([$attemptId]);
+        if ($recoveryAttemptId !== null) $db->prepare('DELETE FROM attempts WHERE rowid=?')->execute([$recoveryAttemptId]);
         if (session_status() === PHP_SESSION_ACTIVE) session_regenerate_id(true);
         else globus_start_new_session($sessionDir);
         $_SESSION['user'] = $name;
