@@ -1,4 +1,5 @@
 import { LANDSCAPE_CATEGORIES, SPECIAL_PLACE_CATEGORIES } from './landscape-layers.js';
+import { PUBLICATION_TYPES } from './publication-data.js';
 
 const icons = {
   cities: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21V10h6v11M9 21V3h7v18M16 21V8h5v13M1 21h22M5 13h1m-1 4h1m6-10h1m-1 4h1m-1 4h1m5-3h1m-1 4h1"/></svg>',
@@ -8,7 +9,7 @@ const icons = {
   landscape: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 21 7-14 6 14M12 21l5-9 5 9M17 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4"/></svg>'
 };
 
-export function createLayerBar({onCitiesChange, onBordersChange, onRoadsChange, onMoonPathsChange, onLandscapeChange, onSpecialPlacesChange}) {
+export function createLayerBar({onCitiesChange, onBordersChange, onRoadsChange, onMoonPathsChange, onLandscapeChange, onSpecialPlacesChange, onPublicationsChange, onFansChange, onPublicationPanel}) {
   const bar = document.createElement('nav');
   bar.className = 'layer-bar';
   bar.setAttribute('aria-label', 'Kartenebenen');
@@ -159,6 +160,7 @@ export function createLayerBar({onCitiesChange, onBordersChange, onRoadsChange, 
     render();
     group.append(master, expand);
     bar.append(group, panel);
+    if (id === 'publications') onPublicationPanel?.(panel);
     return setSelection;
   }
   const setLandscape = onLandscapeChange ? categoryGroup({onChange: onLandscapeChange,
@@ -168,9 +170,16 @@ export function createLayerBar({onCitiesChange, onBordersChange, onRoadsChange, 
     categories: SPECIAL_PLACE_CATEGORIES, id: 'special-places', label: 'Besondere Orte', title: 'Besondere Orte',
     helpText: 'Einzeln wählen oder alle gemeinsam schalten. Weiße Flecken werden dezent hervorgehoben.',
     icon: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 7 7 1-5 5 1 7-6-4-6 4 1-7-5-5 7-1Z"/></svg>'}) : null;
+  const bookIcon = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7l2 2 2-2h7v17h-7l-2 2-2-2H3ZM12 5v17"/></svg>';
+  const setPublications = onPublicationsChange ? categoryGroup({onChange: onPublicationsChange,
+    categories: PUBLICATION_TYPES, id: 'publications', label: 'Publikationen', title: 'Publikationen nach Basistyp',
+    helpText: 'Mehrere Typen kombinieren. Jede Publikation erscheint an allen zugeordneten Handlungsorten. Flächen werden durch einen Kartenpunkt vertreten.', icon: bookIcon}) : null;
+  icons.fans = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21 3 12a5 5 0 0 1 9-7 5 5 0 0 1 9 7Z"/></svg>';
+  const setFans = onFansChange ? toggle('fans', 'Fanmaterial', false, onFansChange,
+    'Nicht offizielle Publikationen zusätzlich anzeigen') : null;
   // Keep toolbar actions separate from any map click handlers.
   bar.addEventListener('click', event => event.stopPropagation());
   bar.append(status);
   document.body.append(bar);
-  return {setCities, setBorders, setRoads, setMoonPaths, setLandscape, setSpecialPlaces};
+  return {setCities, setBorders, setRoads, setMoonPaths, setLandscape, setSpecialPlaces, setPublications, setFans};
 }

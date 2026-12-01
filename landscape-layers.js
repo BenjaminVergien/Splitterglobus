@@ -1,3 +1,5 @@
+import {fetchVectorData} from './vector-data.js';
+
 export const LANDSCAPE_CATEGORIES = [
   {id: 'berge', label: 'Berge', color: '#995c48', path: 'm2 20 7-15 5 9 3-5 5 11ZM6 13l3 2 3-2'},
   {id: 'waelder', label: 'Wälder', color: '#397447', path: 'm12 2-6 8h3l-5 7h6v5h4v-5h6l-5-7h3Z'},
@@ -34,7 +36,7 @@ export function createLandscapeLayers(map, {bindWikiItem, turf, Marker, interact
   map.on('zoom', updateLabels);
 
   async function load() {
-    const response = await fetch(dataUrl, {signal: AbortSignal.timeout(18000)});
+    const response = await fetchVectorData(dataUrl, {signal: AbortSignal.timeout(18000)});
     if (!response.ok) throw new Error(`${name}: HTTP ${response.status}`);
     const data = await response.json();
     if (data.type !== 'FeatureCollection' || !Array.isArray(data.features)) throw new Error('Ungültige Landschaftsdaten');

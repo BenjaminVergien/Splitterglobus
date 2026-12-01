@@ -2,13 +2,20 @@
 /Lorakis/
 *.[kK][mM][lL]
 *.[kK][mM][zZ]
+/scripts/convert_*.py
 
-# Raster map tiles and tile archives (hosted separately).
-[Tt]iles/
-[Mm]aptiles/
-tile-cache/
-*.mbtiles
-*.pmtiles
+# Runtime map icons.
+/vektor/**/icons/
+
+# Raster map data, tiles, and tile archives.
+[Tt][iI][lL][eE][sS]/
+[Mm][aA][pP][tT][iI][lL][eE][sS]/
+[Tt][iI][lL][eE]-[Cc][aA][cC][hH][eE]/
+[Rr][aA][sS][tT][eE][rR]/
+*.[mM][bB][tT][iI][lL][eE][sS]
+*.[pP][mM][tT][iI][lL][eE][sS]
+*.[tT][iI][fF]
+*.[tT][iI][fF][fF]
 
 # Generated delivery archives.
 *.zip
@@ -22,3 +29,17 @@ __pycache__/
 *.log
 .DS_Store
 Thumbs.db
+
+# Contributor database/session backups must never be committed.
+*.[sS][qQ][lL][iI][tT][eE]
+*.[sS][qQ][lL][iI][tT][eE]3
+*.[sS][qQ][lL][iI][tT][eE]-*
+*.[sS][qQ][lL][iI][tT][eE]3-*
+*.[dD][bB]
+*.[dD][bB]3
+*.[dD][bB]-*
+*.[dD][bB]3-*
+*.[gG][pP][kK][gG]
+*.[gG][pP][kK][gG]-*
+/private/
+/.test-runtime/

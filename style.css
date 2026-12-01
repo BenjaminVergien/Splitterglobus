@@ -48,6 +48,28 @@
   }
 
 :root { --wiki-width: 420px; --wiki-ink: #302f29; --wiki-accent: #276c70; }
+.publication-marker { box-sizing: border-box; overflow: hidden; border: 1px solid #a58054; border-radius: 5px; background: #fff4db; color: #704622; padding: 1px; box-shadow: 0 2px 5px #0004; z-index: 3; }
+.publication-title { display: block; box-sizing: border-box; width: 100%; height: 20px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; border: 0; border-radius: 3px; padding: 3px 5px; background: transparent; color: inherit; text-align: left; font: 500 10px/1.3 system-ui, sans-serif; cursor: pointer; }
+.publication-count { display: block; width: 100%; height: 20px; border: 0; padding: 0; background: transparent; color: inherit; font: 600 12px/20px system-ui, sans-serif; cursor: pointer; }
+.publication-count:hover, .publication-count.is-selected { background: #f4dfac; }
+.publication-count:focus-visible { outline: 2px solid #b7791a; outline-offset: -2px; }
+.publication-title::before { content: '▤'; margin-right: 4px; }
+.publication-title + .publication-title { border-top: 1px solid #a5805433; }
+.publication-title:hover, .publication-title.is-selected { background: #f4dfac; }
+.publication-title:focus-visible { outline: 2px solid #b7791a; outline-offset: -2px; }
+.widget-mode .publication-marker { pointer-events: none; cursor: inherit; }
+.publication-grades { margin: 14px 0; padding: 10px; border: 1px solid #dbd6c9; border-radius: 6px; color: #40392e; }
+.publication-grades[hidden] { display: none; }
+.publication-grades legend { font-weight: 600; }
+.publication-grades label { display: inline-flex; align-items: center; gap: 4px; margin: 4px 9px 4px 0; cursor: pointer; }
+.publication-grades input { accent-color: #227976; }
+.publication-grades p { margin-bottom: 0; }
+#publications-panel .landscape-options { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.publication-report button { padding: 8px; background: #e0ede6; color: #276c70; border: 1px solid #9cbbb0; border-radius: 5px; cursor: pointer; }
+.publication-report { margin-top: 16px; color: #40392e; line-height: 1.5; }
+.publication-report summary { cursor: pointer; font-weight: 600; }
+.publication-report ul { padding-left: 20px; }
+.publication-report a { color: #276c70; }
 .layer-bar { position: absolute; top: 16px; left: 16px; z-index: 4; display: flex; gap: 6px; padding: 6px; background: #faf8f3f5; border: 1px solid #dbd6c9; border-radius: 12px; box-shadow: 0 3px 16px #0003; font: 12px/1.2 system-ui, sans-serif; }
 .layer-bar { flex-wrap: wrap; max-width: calc(100vw - 32px); box-sizing: border-box; }
 body.wiki-open .layer-bar { max-width: calc(100vw - var(--wiki-width) - 32px); }
@@ -147,3 +169,41 @@ body.wiki-open .maplibregl-ctrl-bottom-right { right: var(--wiki-width); }
   body.wiki-open .distance-container { right: 8px; }
   body.wiki-open .maplibregl-ctrl-bottom-right { right: 0; bottom: 62%; }
 }
+.contributor-toggle {
+  position: absolute; bottom: 46px; left: 10px; z-index: 6;
+  padding: 7px 12px; border: 1px solid #bfb7a4; border-radius: 5px;
+  background: #faf7ef; color: #354e48; cursor: pointer; font: 13px system-ui, sans-serif;
+}
+.point-editor {
+  position: absolute; bottom: 84px; left: 10px; z-index: 7;
+  width: min(350px, calc(100vw - 40px)); max-height: calc(100dvh - 180px);
+  overflow-y: auto; padding: 12px; box-sizing: border-box;
+  border: 1px solid #bfb7a4; border-radius: 7px; background: #faf7ef;
+  box-shadow: 0 4px 24px #0003; color: #253c36; font: 13px/1.4 system-ui, sans-serif;
+}
+.point-editor[hidden], .point-editor [hidden] { display: none !important; }
+.point-editor header, .editor-account, .editor-actions { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.point-editor header, .editor-account { justify-content: space-between; }
+.point-editor header strong { font-size: 16px; }
+.point-editor label { display: block; margin: 8px 0; }
+.point-editor label > span { display: block; margin-bottom: 3px; }
+.point-editor input, .point-editor select {
+  width: 100%; box-sizing: border-box; padding: 6px; border: 1px solid #bfb7a4;
+  border-radius: 3px; background: white; color: #253c36; font: inherit;
+}
+.point-editor button {
+  padding: 6px 9px; border: 1px solid #bfb7a4; border-radius: 4px;
+  background: #eee8da; color: #253c36; font: inherit; cursor: pointer;
+}
+.point-editor button[type=submit] { background: #236b60; color: white; border-color: #236b60; }
+.point-editor button:disabled { opacity: .5; cursor: wait; }
+.point-editor :focus-visible, .contributor-toggle:focus-visible { outline: 3px solid #008c9b; outline-offset: 2px; }
+.editor-status { padding: 8px; background: #e8eee8; border-radius: 3px; margin: 10px 0; }
+.editor-account, .editor-actions { margin: 9px 0; }
+.point-editor details { border-top: 1px solid #d1c9b8; padding-top: 10px; margin-top: 12px; }
+.point-editor details li { margin-bottom: 8px; overflow-wrap: anywhere; }
+.point-editor summary { cursor: pointer; }
+body.point-editing .marker-container, body.point-editing .landscape-label,
+body.point-editing .country-label, body.point-editing .moon-path-label,
+body.point-editing .publication-marker { pointer-events: none !important; }
+.widget-mode .contributor-toggle, .widget-mode .point-editor { display: none; }

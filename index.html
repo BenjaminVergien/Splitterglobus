@@ -57,7 +57,11 @@
     import * as maplibregl from 'https://unpkg.com/maplibre-gl@6.11.2/dist/maplibre-gl.mjs';
     import { createWikiSidebar } from './wiki-sidebar.js';
     import { createLayerBar } from './layer-bar.js';
+    import { createPublicationLayers } from './publication-layers.js';
+    import { PUBLICATION_TYPES } from './publication-data.js';
     import { createLandscapeLayers, LANDSCAPE_CATEGORIES, SPECIAL_PLACE_CATEGORIES } from './landscape-layers.js';
+    import { fetchVectorData } from './vector-data.js';
+    import { createPointEditor } from './point-editor.js';
 
     const params = new URLSearchParams(window.location.search);
     const guiEnabled = params.get('gui')?.toLowerCase() !== 'false';
@@ -128,6 +132,7 @@
       maxZoom: 10
     });
     const wikiSidebar = guiEnabled ? createWikiSidebar(map) : null;
+    let pointEditor;
 
     function bindWikiItem(element, title) {
       if (!guiEnabled) return;
@@ -136,9 +141,11 @@
       element.setAttribute('aria-label', `${title}: Informationen öffnen`);
       element.addEventListener('click', event => {
         event.stopPropagation();
+        if (pointEditor?.active) return;
         wikiSidebar.open(title, element);
       });
       element.addEventListener('keydown', event => {
+        if (pointEditor?.active) return;
         if (event.key === 'Enter' || event.key === ' ') {
           event.preventDefault();
           event.stopPropagation();
@@ -154,9 +161,14 @@ map.addControl(new maplibregl.ScaleControl({
 
 
 map.on('load', () => {
+  if (guiEnabled) pointEditor = createPointEditor(map, {Marker: maplibregl.Marker, onOpen: () => wikiSidebar.close()});
 
   let politicalLoad;
   let roadsLoad;
+  const publications = createPublicationLayers(map, {Marker: maplibregl.Marker,
+    turf, interactive: guiEnabled,
+    openWiki: (title, element) => wikiSidebar?.open(title, element),
+    openPublications: (names, rows, element) => wikiSidebar?.openPublications(names, rows, element)});
   const landscapeLayers = createLandscapeLayers(map, {bindWikiItem, turf,
     Marker: maplibregl.Marker, interactive: guiEnabled});
   const specialPlaces = createLandscapeLayers(map, {bindWikiItem, turf,
@@ -171,6 +183,9 @@ map.on('load', () => {
   let moonPathsVisible = false;
   map.on('zoom', updateMoonPathLabels);
   const layerSettings = {
+    onPublicationsChange: state => publications.set(state),
+    onFansChange: include => publications.setFans(include),
+    onPublicationPanel: panel => publications.attachPanel(panel),
     onSpecialPlacesChange(state) {
       return specialPlaces.set(state);
     },
@@ -202,6 +217,17 @@ map.on('load', () => {
     }
   };
   const layerBar = guiEnabled ? createLayerBar(layerSettings) : null;
+  if (params.get('fanmaterial') === 'true') {
+    if (layerBar) void layerBar.setFans(true);
+    else publications.setFans(true);
+  }
+  const publicationsParam = params.get('publikationen') || '';
+  if (publicationsParam) {
+    const selected = Object.fromEntries(PUBLICATION_TYPES.map(c => [c.id,
+      publicationsParam === 'true' || publicationsParam.split(',').includes(c.id)]));
+    if (layerBar) void layerBar.setPublications(selected);
+    else void publications.set(selected).catch(error => console.warn('Publikationen konnten nicht geladen werden:', error));
+  }
   const placesParam = params.get('orte') || '';
   if (placesParam) {
     const selected = Object.fromEntries(SPECIAL_PLACE_CATEGORIES.map(c => [c.id,
@@ -267,7 +293,7 @@ map.on('load', () => {
   }
 
   async function loadRoadLayers() {
-    const response = await fetch('vektor/strassen/alle.geojson', {signal: AbortSignal.timeout(18000)});
+    const response = await fetchVectorData('vektor/strassen/alle.geojson', {signal: AbortSignal.timeout(18000)});
     if (!response.ok) throw new Error(`Straßen: HTTP ${response.status}`);
     const data = await response.json();
     if (data.type !== 'FeatureCollection' || !Array.isArray(data.features)) throw new Error('Ungültige Straßen-Daten');
@@ -317,30 +343,25 @@ map.on('load', () => {
 
   async function loadPoliticalLayers() {
     async function readLayer(name) {
-      const urls = new Set([
-        new URL(`vektor/politisch/${name}.geojson`, window.location.href).href,
-        `https://maps.splitterwiki.de/vektor/politisch/${name}.geojson`
-      ]);
-      let lastError;
-      for (const url of urls) {
-        try {
-          const response = await fetch(url, {signal: AbortSignal.timeout(18000)});
-          if (!response.ok) throw new Error(`${name}: HTTP ${response.status}`);
-          const data = await response.json();
-          if (data.type !== 'FeatureCollection' || !Array.isArray(data.features)) {
-            throw new Error(`Ungueltiges GeoJSON: ${name}`);
-          }
-          return data;
-        } catch (error) { lastError = error; }
+      const response = await fetchVectorData(`vektor/politisch/${name}.geojson`, {signal: AbortSignal.timeout(18000)});
+      if (!response.ok) throw new Error(`${name}: HTTP ${response.status}`);
+      const data = await response.json();
+      if (data.type !== 'FeatureCollection' || !Array.isArray(data.features)) {
+        throw new Error(`Ungueltiges GeoJSON: ${name}`);
       }
-      throw lastError;
+      return data;
     }
     const [countries, selenia, farukan, zhoujiang] = await Promise.all([
       readLayer('laender'),
       readLayer('selenia'), readLayer('farukan'), readLayer('zhoujiang')
     ]);
     const subdivisions = {selenia, farukan, zhoujiang};
-    const parentNames = {selenia: 'Selenia', farukan: 'Farukan', zhoujiang: 'Zhoujiang'};
+    // Stable imported IDs keep subdivision replacement working after renaming.
+    const parentIds = {
+      selenia: ['Politischekarte/Dragorea/Dragorea.kml:0'],
+      farukan: ['Politischekarte/Pash Anar/Pash Anar.kml:1', 'Politischekarte/Pash Anar/Pash Anar.kml:2'],
+      zhoujiang: ['Politischekarte/Takasadu/Takasadu.kml:1']
+    };
     if (!map.getSource('politisch')) map.addSource('politisch', {
       type: 'geojson', data: countries,
       attribution: 'Politische Flaechen: Splitterglobus'
@@ -372,10 +393,10 @@ map.on('load', () => {
       const active = map.getZoom() >= 5.46 ? Object.keys(subdivisions) : (gliederung ? [gliederung] : []);
       const detail = active.join(',');
       if (detail === currentDetail) return;
-      const replacedNames = new Set(active.flatMap(name => [
-        parentNames[name], ...subdivisions[name].features.map(f => f.properties.name)
+      const replacedIds = new Set(active.flatMap(name => [
+        ...parentIds[name], ...subdivisions[name].features.map(f => f.id)
       ]));
-      const features = countries.features.filter(f => !replacedNames.has(f.properties.name));
+      const features = countries.features.filter(f => !replacedIds.has(f.id));
       for (const name of active) features.push(...subdivisions[name].features);
       // Replace parent fills, rather than blending province colours over them.
       map.getSource('politisch').setData({type: 'FeatureCollection', features});
@@ -450,7 +471,7 @@ map.on('zoom', () => {
   for (const {element, minZoom} of cityMarkers) element.hidden = zoom < minZoom;
 });
 function loadGeojsonLayer(url, style) {
-  fetch(url)
+  fetchVectorData(url)
     .then(res => {
       if (!res.ok) return;
       return res.json();
@@ -552,6 +573,7 @@ loadGeojsonLayer('vektor/citys/alle.geojson', {
   });
 
   map.on('click', (e) => {
+    if (pointEditor?.handleClick(e)) return;
     // Moon paths take precedence over any country underneath them.
     const moonPath = moonPathAt(e.point);
     const moonTitle = moonPath?.properties?.wiki_title || moonPath?.properties?.name;
@@ -619,6 +641,7 @@ loadGeojsonLayer('vektor/citys/alle.geojson', {
   });
 
   map.on('mousemove', (e) => {
+    if (pointEditor?.active) { map.getCanvas().style.cursor = 'crosshair'; return; }
     const features = map.queryRenderedFeatures(e.point, {
       layers: ['measure-points']
     });

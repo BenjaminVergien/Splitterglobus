@@ -1,0 +1,4 @@
+{
+  "description": "Handlungsorte: exakte Wiki-/GeoJSON-Namen werden automatisch zugeordnet. Manuelle Einträge in places: {\"Wiki-Ort\": {\"target\": \"GeoJSON-Wikititel\"}} oder {\"Wiki-Ort\": {\"coordinates\": [Längengrad, Breitengrad]}} oder {\"Wiki-Ort\": {\"ignore\": true}}. Keine geschätzten Koordinaten eintragen.",
+  "places": {}
+}

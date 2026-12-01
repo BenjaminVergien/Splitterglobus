@@ -1,7 +1,9 @@
+import {publicationLabel} from './publication-data.js';
+
 // Live Semantic MediaWiki data; no server or API key required.
 const API = 'https://splitterwiki.de/mediawiki/api.php';
 const properties = ['Kurzbeschreibung', 'Steckbrief', 'Profilbild', 'Vorschaubild',
-  'Rubrik', 'Hauptkategorie', 'GehörtZu', 'AngrenzendZu', 'Bevölkerungsanzahl',
+  'Rubrik', 'Hauptkategorie', 'Basistyp', 'Handlungsorte', 'Kanon', 'Heldengrad', 'Enthalten in', 'GehörtZu', 'AngrenzendZu', 'Bevölkerungsanzahl',
   'Bevölkerung', 'Oberhaupt', 'Herrschaftsform', 'Verkehr', 'Geburtsjahr', 'Hauptkarte'];
 const cache = new Map();
 const wikiUrl = title => `https://splitterwiki.de/wiki/${encodeURIComponent(title.replaceAll(' ', '_'))}`;
@@ -167,6 +169,10 @@ export function createWikiSidebar(map) {
   }
 
   async function open(title, marker = null) {
+    if (title && typeof title === 'object' && title.publications) {
+      openPublications(title.names, title.publications, marker);
+      return;
+    }
     if (!validTitle(title)) return;
     title = title.trim();
     controller?.abort();
@@ -208,6 +214,20 @@ export function createWikiSidebar(map) {
       }
       cache.set(title, row);
       const p = row.printouts;
+      if ((p.Hauptkategorie || []).some(item => value(item) === 'Publikation')) {
+        let anthologies = [];
+        const parents = (p['Enthalten in'] || []).map(value).filter(validTitle);
+        if ((p.Basistyp || []).some(item => value(item) === 'Abenteuer') && parents.length) {
+          try {
+            const parentRows = Object.values((await ask(`${parents.map(title => `[[${title}]]`).join(' OR ')}|?Basistyp`, signal)).results);
+            anthologies = parentRows.filter(parent => (parent.printouts.Basistyp || [])
+              .some(type => value(type) === 'Anthologie')).map(parent => parent.fulltext);
+          } catch (error) { if (!signal.aborted) console.warn('Anthologie nicht verfügbar:', error); }
+          if (signal.aborted) return;
+        }
+        heading.textContent = publicationLabel({title: row.fulltext, types: (p.Basistyp || []).map(value),
+          canon: (p.Kanon || []).map(value), heroGrades: (p.Heldengrad || []).map(value), anthologies});
+      }
       const tags = el('div', 'wiki-tags');
       for (const item of [...(p.Hauptkategorie || []), ...(p.Rubrik || [])]) tags.append(el('span', '', value(item)));
       const description = el('p', 'wiki-description', plain(p.Kurzbeschreibung?.[0] || ''));
@@ -216,7 +236,7 @@ export function createWikiSidebar(map) {
       article.insertBefore(description, source);
       if (overview.textContent && overview.textContent !== description.textContent) article.insertBefore(overview, source);
       const facts = el('dl', 'wiki-facts');
-      for (const [key, label] of [['GehörtZu', 'Liegt in'], ['Bevölkerungsanzahl', 'Einwohner'],
+      for (const [key, label] of [['Basistyp', 'Publikationstyp'], ['Kanon', 'Kanon'], ['Heldengrad', 'Heldengrad'], ['Enthalten in', 'Enthalten in'], ['Handlungsorte', 'Handlungsorte'], ['GehörtZu', 'Liegt in'], ['Bevölkerungsanzahl', 'Einwohner'],
         ['Bevölkerung', 'Bevölkerung'], ['Oberhaupt', 'Oberhaupt'], ['Herrschaftsform', 'Herrschaft'],
         ['Verkehr', 'Verkehr'], ['Geburtsjahr', 'Entstanden'], ['AngrenzendZu', 'Angrenzend']]) {
         if (!p[key]?.length) continue;
@@ -243,5 +263,34 @@ export function createWikiSidebar(map) {
       console.warn('Wiki-Abfrage fehlgeschlagen:', error);
     }
   }
-  return {open, close: closePanel};
+  function openPublications(names, publications, marker = null) {
+    controller?.abort();
+    if (marker) {
+      selectedMarker?.classList.remove('is-selected');
+      selectedMarker = originMarker = marker;
+      marker.classList.add('is-selected');
+      history = [];
+    }
+    history.push({names, publications});
+    back.hidden = history.length < 2;
+    panel.hidden = false;
+    document.body.classList.add('wiki-open');
+    const heading = el('h1', '', 'Publikationen');
+    heading.tabIndex = -1;
+    const article = el('article', 'wiki-article');
+    article.append(heading, el('p', 'wiki-description', names.join(' · ')),
+      el('p', '', `${publications.length} Publikationen an diesen Handlungsorten`));
+    const list = el('div', 'wiki-related-list');
+    for (const row of publications) {
+      const button = drill(row.title, publicationLabel(row));
+      button.append(el('small', '', [...row.types, ...(row.heroGrades || []), ...row.canon].join(' · ')));
+      list.append(button);
+    }
+    article.append(list);
+    content.replaceChildren(article);
+    content.scrollTop = 0;
+    heading.focus({preventScroll: true});
+    status.textContent = `${publications.length} Publikationen`;
+  }
+  return {open, openPublications, close: closePanel};
 }

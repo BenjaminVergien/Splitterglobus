@@ -1,16 +1,27 @@
 # Splitterglobus
 
-The existing MapLibre map now has a live Splitterwiki information sidebar.
-Click a settlement icon or label (or focus it and press Enter) to open it.
+Splitterglobus is an interactive MapLibre map of Lorakis with a Splitterwiki
+information sidebar. Click a settlement icon or label (or focus it and press
+Enter) to open the sidebar.
+
+## Raster basemap
+
+**Raster map data is not included in this repository.** The site loads the
+basemap tiles from `https://maps.splitterwiki.de/tiles/{z}/{x}/{y}.png`.
+The default setup needs access to that server. A standalone deployment needs
+its own raster tiles and must update the tile URL in `index.html`.
 
 ## Repository
 
-Git tracks the website, conversion scripts, generated vector data and manifests,
-and the runtime icons under `vektor/`. Legacy KML/KMZ files, the original
-`Lorakis/` source tree, raster tile directories/archives, generated ZIP packages,
-and development caches are ignored. The converter scripts require a local copy
-of the ignored legacy sources; the website runs from the committed GeoJSON.
-Raster tiles remain hosted at `https://maps.splitterwiki.de/tiles/`.
+Git tracks the website source, GeoJSON vector layers and their manifests.
+Committed GeoJSON files supply initial data and static previews. Map marker
+icons are supplied separately to each deployment.
+When contributor editing is configured, browser-edited datasets live in private
+SQLite storage; export those changes back into Git as described in
+[contributor server setup](CONTRIBUTING-SERVER.md).
+Legacy KML/KMZ files, the original `Lorakis/` source tree, raster tile
+directories and archives, runtime databases, generated ZIP packages, and
+development caches are ignored. The website needs no KML conversion step.
 
 ## Preview locally
 
@@ -26,13 +37,22 @@ because the scripts use ES modules.
 
 ## Deploy
 
-Upload `index.html`, `style.css`, `wiki-sidebar.js`, `layer-bar.js`, and `landscape-layers.js` together to the map's
-web directory, along with `vektor/citys/` (including its `icons/` directory)
-and `vektor/strassen/`, `vektor/landschaft/`, and `vektor/besondere-orte/`.
-No build step, API key, PHP, or backend is needed. Existing
+Upload `index.html`, `style.css`, `wiki-sidebar.js`, `layer-bar.js`, `landscape-layers.js`,
+`publication-data.js`, `publication-layout.js`, and `publication-layers.js` together to the map's
+web directory, along with `vektor/citys/`, `vektor/strassen/`,
+`vektor/landschaft/`, `vektor/besondere-orte/`,
+`vektor/politisch/`, and `vektor/publikationen/`.
+Supply the marker icons in `vektor/citys/icons/`, `vektor/landschaft/icons/`,
+and `vektor/besondere-orte/icons/`.
+No build step or API key is needed. Public browsing supports static hosting;
+contributor login and point editing use an optional PHP/SQLite backend.
+Deploy `point-editor.js`, `vector-data.js`, and `api/` with the site.
+See [contributor server setup](CONTRIBUTING-SERVER.md) for account creation,
+private storage, deployment, exports, and backup instructions. Existing
 tiles, markers, and political GeoJSON resources retain their current paths.
-Political GeoJSON loads from the local `vektor/politisch/` directory when
-available, with the existing map server as a fallback for downloaded copies.
+Political GeoJSON loads through the live API, with local `vektor/politisch/`
+files as the fallback on static hosting. Lines and areas support contributor
+edits to names, wiki links, and categories while retaining their geometry.
 
 ## Embedded wiki widget
 
@@ -99,72 +119,114 @@ stay unchanged. An explicit `gliederung=` keeps that region's provinces visible
 even below the threshold. Border toggling hides all political detail, and
 `gui=false` retains the automatic detail without wiki interactions.
 
-## Settlement conversion
+## Publications
 
-The map loads `vektor/citys/alle.geojson` from this installation. It contains
-588 markers from 590 source placemarks in 45 KML files, covering metropolises,
-large cities, towns, small towns, villages, fortresses, orc settlements, and
-moon gates. Original style icons are bundled in `vektor/citys/icons/`.
+Fan publications carry a ♡ in map titles and sidebar publication lists/headings.
+Count badges also carry a heart when they include fan material. Adventure titles
+include `(HG 2)` (or `(HG 1, 3)` for multiple grades); missing Heldengrad is shown
+as `(HG ?)`. Layout measures the full decorated title to preserve collision checks.
+Wiki navigation continues to use the original article title.
 
-Run `python scripts/convert_cities.py` to regenerate the data using only the
-Python standard library. Each original file also has a corresponding GeoJSON
-under `vektor/citys/legacy/`; these preserve all 590 records. Existing older
-GeoJSON files remain available but are no longer used by the marker loader.
+The Publikationen group selects one or more of eight wiki `Basistyp` values.
+Anthologien are excluded as standalone map entries; their individual adventures
+appear instead. Adventure labels use `Enthalten in` to append the containing
+anthology: `Auf Abwegen (HG 2) In Alter Friede - neuer Streit`. Containing
+publications are checked for `Basistyp = Anthologie` so magazines are not
+mistaken for anthology volumes.
+It starts off. The separate Fanmaterial switch in the top bar starts off:
+only publications with `Kanon = Offiziell` appear until it is enabled.
+This filter applies to publications; existing geographic layers have no
+publication-canon classification.
 
-`manifest.json` lists generated files and counts. `conversion-report.json`
-records duplicates, unnamed entries, and coordinate corrections. Only two
-identical markers are suppressed in the combined display file. Same-name
-entries at different locations are retained, including moon-gate endpoints.
-The six distinct unnamed markers remain visible without a wiki action.
+On first use, the browser queries Semantic MediaWiki at runtime:
 
-Three malformed coordinate tuples were corrected in the source KML files:
-Skadali and Seehus had missing commas; Winborn had extra decimal separators.
-`source-corrections.json` records the original and corrected values. The
-converter itself does not modify KML files or guess fixes for other malformed
-coordinates; unrecognised errors stop the conversion.
+```text
+[[Hauptkategorie::Publikation]]|?Basistyp|?Handlungsorte|?Kanon|?Heldengrad|?Enthalten in|limit=100|offset=0
+```
 
-## Special-place conversion
+Requests paginate until all results are loaded. No publication snapshot or
+build-time import is used. All Handlungsorte of each entry are matched separately;
+markers group publications at shared coordinates. Small publication titles
+appear directly on each marker; clicking a title opens its wiki information
+in the sidebar. Screen-space layout expands titles only if they fit without
+overlapping other publication markers, city/country labels, or the toolbar/sidebar.
+Otherwise it shows a clickable count. Nearby count badges merge, deduplicating
+publications across their locations. Counts open the publication list in the sidebar
+(or the article directly for a single publication). Back returns from an article
+to the list. No map marker has a scrolling list. Layout updates on pan, zoom,
+resize, and filter changes. Long titles retain a full hover tooltip. Region
+markers represent an anchor on the mapped geometry, not a precise adventure
+site. Geography need not be switched on for its publication markers to appear.
 
-Run `python scripts/convert_special_places.py` to regenerate the special-place
-GeoJSON. It uses the shared geometry helpers in `scripts/convert_landscape.py`.
-18 KML files provide 214 entries: 89 landmarks, 55 ruins, 5 monasteries, and
-65 white-spot polygons. Original names, coordinates, descriptions, styles,
-icons, and source references are preserved; source KML files are unchanged.
-The white-spot style map references a missing normal style, so its existing
-highlight style is used; the manifest records that fallback. Rendering limits
-white-spot fill opacity without changing its archived source colour values.
-Four unnamed ruins keep their icons without wiki actions. Same-name locations
-are kept separately. Checks cover all source geometries, deterministic conversion,
-individual/master switches, mutually exclusive panels, wiki marker actions,
-white-spot opacity, political layer order, default-off state, and widget subsets.
+With Abenteuer selected, the publication panel shows a Heldengrad filter:
+HG 1–4 and Ohne Angabe, all selected initially. Multiple grades combine with OR;
+an adventure with multiple Heldengrad values needs to match any selected grade.
+The filter only affects the Abenteuer selection; other selected publication types
+remain visible. Heldengrad is fetched live and shown in the sidebar.
 
-## Landscape data conversion
+Publication results are fetched on first use and kept in memory for the current
+page, including across filter changes and layer toggles. Reloading the page
+starts a fresh API request on next use. There is no timed/persistent browser
+cache and no user-facing refresh button. Failed requests can be retried by
+selecting the publication layer again; partial results are not cached.
 
-Run `python scripts/convert_landscape.py` to regenerate the landscape data.
-The 163 geometry-bearing files provide 483 features: 57 mountains, 92 forest
-features, 173 river features, 25 lake features, 18 swamp features, 12 desert
-features, 38 sea labels, and 68 other landmarks. Counts include separate area
-polygons and their original label Points. Source names, coordinates, source
-references, and KML colours are preserved. The two unclosed polygon rings
-(Nördliche Wälder and Maishi-See) receive a repeated starting coordinate in
-GeoJSON; `vektor/landschaft/manifest.json` records these normalizations.
-The KML sources are unchanged. Overview geometry is hidden at detail zoom
-only when a named regional replacement exists.
-Conversion checks compare every feature with its source geometry and name.
-DOM/map-stub checks cover independent forest/mountain switches, mixed master
-state, all on/off, one shared load, failure/retry, zoom visibility, wiki actions,
-layer ordering, URL selections, and display-only widgets. Visual browser QA
-remains unverified in this environment.
+`publikationen=true` enables all types; `publikationen=Abenteuer,Szenario`
+selects types by exact wiki name. `fanmaterial=true` includes fan publications.
+These parameters also work in `gui=false` widgets, with non-interactive titles.
 
-## Road data conversion
+The panel's Ortszuordnung section calculates the current list of unmatched or
+ambiguous places and exports **all** location assignments as JSON. It includes
+all publications regardless of selected type or fan filter, with source feature
+IDs/files and publication titles. New wiki places therefore appear in this list
+automatically.
 
-Run `python scripts/convert_roads.py` to regenerate the road GeoJSON using
-the Python standard library. The seven geometry-bearing KML files contain
-46 placemarks and 49 separate line parts. Each source file also has a GeoJSON
-copy under `vektor/strassen/legacy/`; `manifest.json` lists all outputs.
-Names, descriptions, multipart structure, every coordinate (including altitude),
-original style names, and source level-of-detail values are retained. KML ABGR
-colours are converted to CSS RGB plus opacity. Source KML files are unchanged.
+Maintain manual decisions in `vektor/publikationen/ortszuordnung.json`, under
+`places`, keyed by the exact wiki Handlungsort:
+
+```json
+{
+  "places": {
+    "Wiki spelling": {"target": "Existing GeoJSON wiki_title"},
+    "New mapped location": {"coordinates": [12.34, 45.67]},
+    "Intentionally unmapped": {"ignore": true}
+  }
+}
+```
+
+These are syntax examples, not actual location assignments. Coordinates use
+longitude, latitude. Automatic matching only normalizes whitespace, underscores,
+case, and Unicode; it does not guess similar names, parent regions, or coordinates.
+Add missing geometry directly to the relevant runtime GeoJSON when possible.
+Manual decisions are separate from publication data and never freeze wiki growth.
+
+Run `node --test scripts/test-publications.mjs` for pagination, page-session caching,
+retry behavior, location matching, multiple locations, type/fan/Heldengrad filtering,
+collision-free layout, count aggregation, and sidebar
+navigation checks.
+
+## Editing vector data
+
+Before enabling browser editing, GeoJSON files are maintained directly. Once
+a dataset has browser edits, the private SQLite store is authoritative and
+the files are seed snapshots; use the editor and export live data back into Git.
+Do not regenerate them from the old
+KML snapshot, as that would overwrite subsequent geocoding work.
+
+| Layer | Runtime data |
+| --- | --- |
+| Settlements | `vektor/citys/alle.geojson` |
+| Roads and moon paths | `vektor/strassen/alle.geojson` |
+| Landscape | `vektor/landschaft/alle.geojson` |
+| Special places | `vektor/besondere-orte/alle.geojson` |
+| Countries and provinces | `vektor/politisch/laender.geojson`, `selenia.geojson`, `farukan.geojson`, `zhoujiang.geojson` |
+
+GeoJSON coordinates use longitude first, then latitude; an optional third
+coordinate preserves altitude. Keep names, wiki titles, IDs, and display
+properties intact when adjusting geometry. Polygon rings must remain closed.
+
+The additional category files, `legacy/` snapshots, manifests, and correction
+reports document the initial import. They are not regenerated automatically;
+the map loads the runtime files listed above.
 
 ## Semantic wiki API
 
