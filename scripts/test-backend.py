@@ -74,21 +74,44 @@ class BackendTest(unittest.TestCase):
             return response.status, json.load(response), response.headers
 
     def test_contributor_lifecycle(self):
+        session_dir = Path(self.temp.name) / 'sessions'
+        # Repeated cookie-less status checks and attacker-chosen IDs stay stateless.
+        foreign_token = None
+        for supplied_cookie in [None, None, 'globus_contributor=' + 'a' * 32]:
+            request = urllib.request.Request(self.base + '?action=session')
+            if supplied_cookie:
+                request.add_header('Cookie', supplied_cookie)
+            with urllib.request.urlopen(request) as response:
+                anonymous = json.load(response)
+                self.assertIsNone(anonymous['user'])
+                foreign_token = anonymous['csrf']
+            self.assertFalse(session_dir.exists())
+
         code, session, headers = self.request('session')
         self.assertEqual(code, 200)
         self.assertIsNone(session['user'])
-        cookie = next(iter(self.cookies))
-        self.assertTrue(cookie.has_nonstandard_attr('HttpOnly'))
-        self.assertEqual(cookie.get_nonstandard_attr('SameSite'), 'Strict')
+        cookies = {cookie.name: cookie for cookie in self.cookies}
+        self.assertNotIn('globus_contributor', cookies)
+        self.assertIn('globus_login_csrf', cookies)
+        self.assertTrue(cookies['globus_login_csrf'].has_nonstandard_attr('HttpOnly'))
+        self.assertEqual(cookies['globus_login_csrf'].get_nonstandard_attr('SameSite'), 'Strict')
         token = session['csrf']
         self.assertEqual(self.request('save', {}, 'citys', token)[0], 401)
         self.assertEqual(self.request('login', {'username': 'tester', 'password': 'wrong'})[0], 403)
+        self.assertEqual(self.request('login', {'username': 'tester', 'password': 'wrong'}, csrf=foreign_token)[0], 403)
         self.assertEqual(self.request('login', {'username': 'tester', 'password': 'wrong'}, csrf=token)[0], 401)
+        self.assertFalse(session_dir.exists())
         code, session, _ = self.request('login', {'username': 'tester', 'password': 'test-password-1234'}, csrf=token)
         self.assertEqual(code, 200)
         self.assertNotEqual(session['csrf'], token)
         token = session['csrf']
         self.assertEqual(session['user'], 'tester')
+        cookies = {cookie.name: cookie for cookie in self.cookies}
+        self.assertNotIn('globus_login_csrf', cookies)
+        cookie = cookies['globus_contributor']
+        self.assertTrue(cookie.has_nonstandard_attr('HttpOnly'))
+        self.assertEqual(cookie.get_nonstandard_attr('SameSite'), 'Strict')
+        self.assertEqual(len(list(session_dir.glob('sess_*'))), 1)
         code, snapshot, _ = self.request('edit-data', dataset='citys')
         self.assertEqual(code, 200)
         self.assertEqual(snapshot['revision'], 0)
@@ -160,7 +183,22 @@ class BackendTest(unittest.TestCase):
         self.assertEqual(self.request('edit-data', dataset='../private')[0], 400)
         self.assertEqual(self.request('logout', {}, csrf=token)[0], 200)
         self.assertEqual(self.request('edit-data', dataset='citys')[0], 401)
+        self.assertFalse(any(session_dir.glob('sess_*')))
         _, anon, _ = self.request('session')
+        code, session, _ = self.request('login', {'username': 'tester', 'password': 'test-password-1234'}, csrf=anon['csrf'])
+        self.assertEqual(code, 200)
+        # Inactivity expiry destroys authenticated state and returns a stateless login token.
+        session_cookie = next(cookie for cookie in self.cookies if cookie.name == 'globus_contributor')
+        expired = subprocess.run(PHP + ['-r',
+            'session_save_path($argv[1]); session_name("globus_contributor"); session_id($argv[2]); '
+            'session_start(); $_SESSION["last_seen"]=time()-28801; session_write_close();',
+            str(session_dir), session_cookie.value], cwd=ROOT, env=self.env, capture_output=True, text=True)
+        self.assertEqual(expired.returncode, 0, expired.stderr)
+        code, anon, _ = self.request('session')
+        self.assertEqual(code, 200)
+        self.assertIsNone(anon['user'])
+        self.assertNotIn('globus_contributor', {cookie.name for cookie in self.cookies})
+        self.assertFalse(any(session_dir.glob('sess_*')))
         code, session, _ = self.request('login', {'username': 'tester', 'password': 'test-password-1234'}, csrf=anon['csrf'])
         self.assertEqual(code, 200)
         subprocess.run(PHP + ['scripts/globus-admin.php', 'disable', 'tester'], cwd=ROOT,

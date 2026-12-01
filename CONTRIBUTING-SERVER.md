@@ -98,7 +98,10 @@ Disabling an account revokes its sessions on their next API request. All
 enabled accounts can edit points and the metadata of existing lines/areas. Sessions expire after
 eight hours of inactivity. Login uses HttpOnly, Secure, SameSite=Strict session
 cookies, CSRF tokens, and per-IP/per-account attempt limits (10 attempts within
-15 minutes). HTTP is supported only for local tests with `GLOBUS_ALLOW_HTTP=1`.
+15 minutes). Signed-out status checks use a short-lived, host-bound CSRF cookie
+without allocating a server-side session; a file-backed session is created only
+after valid credentials. HTTP is supported only for local tests with
+`GLOBUS_ALLOW_HTTP=1`.
 
 ## Live data, deployments, Git, and backups
 
@@ -142,7 +145,8 @@ sqlite3 /var/lib/splitterglobus/globus.sqlite ".backup '/secure/backups/globus.s
 ```
 
 Keep backup files private. The database contains password hashes, live geometry,
-and history. Session files live in the same private directory under `sessions/`.
+and history. Authenticated session files live in the same private directory under
+`sessions/`; anonymous status and failed-login requests do not create files there.
 
 ## Local verification
 
@@ -155,7 +159,8 @@ The backend test creates an isolated temporary database, test account, and local
 HTTP server. It checks login/CSRF, authorization, validation, conflict rejection,
 point creation/update, metadata preservation, public readback, export, history,
 metadata edits across all seven line/area datasets, rejection of geometry/style
-tampering, logout, revocation, and rate limits. It never changes
+tampering, stateless signed-out status, session expiry, logout, revocation, and
+rate limits. It never changes
 committed GeoJSON. For manual previews, use a private directory outside the
 project, set `GLOBUS_PRIVATE_DIR` and `GLOBUS_ALLOW_HTTP=1`, create a local account,
 and run `php -S 127.0.0.1:8000 -t .`.
